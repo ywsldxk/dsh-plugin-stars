@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:38:26.613Z",
+  "generatedAt": "2026-12-12T08:00:33.128Z",
   "source": "github-search-topics-dsh-plugin,dsh,deepseek-harness",
   "threshold": 25,
   "note": "Merged and deduplicated by repository id from three GitHub repository topic searches (topic:dsh-plugin, topic:dsh, topic:deepseek-harness). GitHub repository search returns at most 1,000 results per query, so this list contains the most popular matches within those windows, not a complete census.",
@@ -14,8 +14,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-our-free-model",
       "npmName": "dsh-our-free-model",
-      "stars": 97185,
-      "updatedAt": "2026-12-11T15:34:25Z",
+      "stars": 97402,
+      "updatedAt": "2026-12-12T07:55:44Z",
       "license": "NOASSERTION",
       "topics": [
         "ai-agents",
@@ -40,8 +40,8 @@
       "homepage": "https://dshdesktop.cn",
       "npmUrl": "https://www.npmjs.com/package/deepseek-harness-desktop",
       "npmName": "deepseek-harness-desktop",
-      "stars": 37561,
-      "updatedAt": "2026-12-11T15:29:20Z",
+      "stars": 37589,
+      "updatedAt": "2026-12-12T07:56:12Z",
       "license": "MIT",
       "topics": [
         "cordis",
@@ -64,8 +64,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/claudian",
       "npmName": "claudian",
-      "stars": 16257,
-      "updatedAt": "2026-12-11T15:26:02Z",
+      "stars": 16258,
+      "updatedAt": "2026-12-12T07:22:35Z",
       "license": "MIT",
       "topics": [
         "antigravity",
@@ -92,7 +92,7 @@
       "npmUrl": "https://www.npmjs.com/package/dsh-web",
       "npmName": "dsh-web",
       "stars": 10790,
-      "updatedAt": "2026-12-11T13:48:37Z",
+      "updatedAt": "2026-12-12T06:17:17Z",
       "license": "Apache-2.0",
       "topics": [
         "cordis",
@@ -113,8 +113,8 @@
       "homepage": "https://dshtui.com/",
       "npmUrl": "https://www.npmjs.com/package/%40deepseek-harness-tui%2Fdsh-tui",
       "npmName": "@deepseek-harness-tui/dsh-tui",
-      "stars": 8909,
-      "updatedAt": "2026-12-11T14:56:43Z",
+      "stars": 8929,
+      "updatedAt": "2026-12-12T07:00:30Z",
       "license": "MIT",
       "topics": [
         "claude-code",
@@ -138,8 +138,8 @@
       "homepage": "https://www.ipollo.ai/",
       "npmUrl": "https://www.npmjs.com/package/%40ipollo%2Fwork",
       "npmName": "@ipollo/work",
-      "stars": 7603,
-      "updatedAt": "2026-12-11T15:25:02Z",
+      "stars": 7606,
+      "updatedAt": "2026-12-12T07:41:55Z",
       "license": "NOASSERTION",
       "topics": [
         "agent-collaboration",
@@ -172,8 +172,8 @@
       "homepage": "https://lobsterai.youdao.com",
       "npmUrl": "https://www.npmjs.com/package/lobsterai",
       "npmName": "lobsterai",
-      "stars": 6542,
-      "updatedAt": "2026-12-11T15:29:49Z",
+      "stars": 6590,
+      "updatedAt": "2026-12-12T07:53:04Z",
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -202,8 +202,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-ops",
       "npmName": "dsh-ops",
-      "stars": 6211,
-      "updatedAt": "2026-12-11T15:28:45Z",
+      "stars": 6220,
+      "updatedAt": "2026-12-12T07:53:27Z",
       "license": "MIT",
       "topics": [
         "dsh",
@@ -221,8 +221,8 @@
       "homepage": "https://www.npmjs.com/package/dsh-context",
       "npmUrl": "https://www.npmjs.com/package/dsh-context",
       "npmName": "dsh-context",
-      "stars": 5757,
-      "updatedAt": "2026-12-11T14:46:02Z",
+      "stars": 5766,
+      "updatedAt": "2026-12-12T07:16:16Z",
       "license": "Apache-2.0",
       "topics": [
         "cordis-plugin",
@@ -240,11 +240,11 @@
       "owner": "liustack",
       "description": "The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。",
       "htmlUrl": "https://github.com/liustack/modlens",
-      "homepage": "https://liustack.dev/tools/modlens",
+      "homepage": "https://liustack.dev",
       "npmUrl": "https://www.npmjs.com/package/%40liustack%2Fmodlens",
       "npmName": "@liustack/modlens",
-      "stars": 5165,
-      "updatedAt": "2026-12-11T09:28:31Z",
+      "stars": 5167,
+      "updatedAt": "2026-12-12T07:54:11Z",
       "license": "MIT",
       "topics": [
         "agent-skills",
@@ -279,8 +279,8 @@
       "homepage": "https://dsh.r2049.cn/",
       "npmUrl": "https://www.npmjs.com/package/ds-harness-remote",
       "npmName": "ds-harness-remote",
-      "stars": 4483,
-      "updatedAt": "2026-12-11T14:56:22Z",
+      "stars": 4514,
+      "updatedAt": "2026-12-12T07:42:10Z",
       "license": "MIT",
       "topics": [
         "deepseek",
@@ -297,8 +297,8 @@
       "homepage": "",
       "npmUrl": "",
       "npmName": "",
-      "stars": 4051,
-      "updatedAt": "2026-12-11T14:39:40Z",
+      "stars": 4058,
+      "updatedAt": "2026-12-12T04:43:28Z",
       "license": "MIT",
       "topics": [
         "ai-agent",
@@ -325,8 +325,8 @@
       "homepage": "https://whiteguo233.github.io/OpenBiliClaw/",
       "npmUrl": "",
       "npmName": "",
-      "stars": 3914,
-      "updatedAt": "2026-12-11T08:44:20Z",
+      "stars": 3918,
+      "updatedAt": "2026-12-12T07:33:51Z",
       "license": "MIT",
       "topics": [
         "ai-agent",
@@ -361,8 +361,8 @@
       "homepage": "https://dshtauri.mintlify.site",
       "npmUrl": "https://www.npmjs.com/package/monorepo",
       "npmName": "monorepo",
-      "stars": 3789,
-      "updatedAt": "2026-12-11T15:26:11Z",
+      "stars": 3791,
+      "updatedAt": "2026-12-12T06:38:55Z",
       "license": "MIT",
       "topics": [
         "deepseek",
@@ -384,8 +384,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40nanmicoder%2Fdsh-agent-teams",
       "npmName": "@nanmicoder/dsh-agent-teams",
-      "stars": 3294,
-      "updatedAt": "2026-12-11T14:30:48Z",
+      "stars": 3300,
+      "updatedAt": "2026-12-12T05:45:45Z",
       "license": "MIT",
       "topics": [
         "agentteams",
@@ -405,8 +405,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40minglink%2Fdsh-jailbreak-workflow",
       "npmName": "@minglink/dsh-jailbreak-workflow",
-      "stars": 2678,
-      "updatedAt": "2026-12-11T14:47:17Z",
+      "stars": 2701,
+      "updatedAt": "2026-12-12T07:45:11Z",
       "license": "NOASSERTION",
       "topics": [
         "ai-agents",
@@ -439,8 +439,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-blender-plugin",
       "npmName": "dsh-blender-plugin",
-      "stars": 2479,
-      "updatedAt": "2026-12-11T15:31:41Z",
+      "stars": 2481,
+      "updatedAt": "2026-12-11T16:22:56Z",
       "license": "BSD-3-Clause",
       "topics": [
         "3d-modeling",
@@ -464,8 +464,8 @@
       "homepage": "https://github.com/Devin-AXIS/deepseek-design#readme",
       "npmUrl": "https://www.npmjs.com/package/deepseek-design-workspace",
       "npmName": "deepseek-design-workspace",
-      "stars": 2253,
-      "updatedAt": "2026-12-11T15:11:33Z",
+      "stars": 2258,
+      "updatedAt": "2026-12-12T06:31:48Z",
       "license": "NOASSERTION",
       "topics": [
         "ai-design",
@@ -493,8 +493,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/eac-design-world",
       "npmName": "eac-design-world",
-      "stars": 2102,
-      "updatedAt": "2026-12-11T14:39:48Z",
+      "stars": 2108,
+      "updatedAt": "2026-12-12T04:43:34Z",
       "license": "AGPL-3.0",
       "topics": [
         "ai-design",
@@ -529,8 +529,8 @@
       "homepage": "https://bozhufarm.com/dsh/",
       "npmUrl": "https://www.npmjs.com/package/dsh-media-desk",
       "npmName": "dsh-media-desk",
-      "stars": 1911,
-      "updatedAt": "2026-12-11T14:19:12Z",
+      "stars": 1918,
+      "updatedAt": "2026-12-12T07:42:59Z",
       "license": "MIT",
       "topics": [
         "content-creation",
@@ -550,8 +550,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/helmd",
       "npmName": "helmd",
-      "stars": 1806,
-      "updatedAt": "2026-12-11T13:47:47Z",
+      "stars": 1812,
+      "updatedAt": "2026-12-12T06:33:47Z",
       "license": "AGPL-3.0",
       "topics": [
         "cordis",
@@ -575,8 +575,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-unrestricted",
       "npmName": "dsh-unrestricted",
-      "stars": 1624,
-      "updatedAt": "2026-12-11T08:59:17Z",
+      "stars": 1629,
+      "updatedAt": "2026-12-12T07:52:10Z",
       "license": "MIT",
       "topics": [
         "deepseek-harness",
@@ -597,8 +597,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-bili-scroll",
       "npmName": "dsh-bili-scroll",
-      "stars": 1511,
-      "updatedAt": "2026-12-11T02:00:07Z",
+      "stars": 1512,
+      "updatedAt": "2026-12-11T17:55:11Z",
       "license": "MIT",
       "topics": [
         "dsh-plugin"
@@ -614,8 +614,8 @@
       "homepage": "https://github.com/AdamPlatin123/dsh-plugin-radar/tree/main/engine",
       "npmUrl": "",
       "npmName": "",
-      "stars": 1509,
-      "updatedAt": "2026-12-11T05:56:18Z",
+      "stars": 1510,
+      "updatedAt": "2026-12-12T07:14:12Z",
       "license": "MIT",
       "topics": [
         "agent-plugins",
@@ -637,8 +637,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/eac-plugin-suite",
       "npmName": "eac-plugin-suite",
-      "stars": 1487,
-      "updatedAt": "2026-12-11T14:39:44Z",
+      "stars": 1493,
+      "updatedAt": "2026-12-12T04:43:31Z",
       "license": "",
       "topics": [
         "dsh",
@@ -657,7 +657,7 @@
       "npmUrl": "https://www.npmjs.com/package/openpets-v2-workspace",
       "npmName": "openpets-v2-workspace",
       "stars": 1450,
-      "updatedAt": "2026-12-11T14:18:52Z",
+      "updatedAt": "2026-12-11T22:28:51Z",
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -685,8 +685,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-guizang-design",
       "npmName": "dsh-guizang-design",
-      "stars": 1247,
-      "updatedAt": "2026-12-11T15:24:10Z",
+      "stars": 1249,
+      "updatedAt": "2026-12-11T16:48:52Z",
       "license": "AGPL-3.0",
       "topics": [
         "deepseek-harness",
@@ -705,8 +705,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-synapse",
       "npmName": "dsh-synapse",
-      "stars": 1238,
-      "updatedAt": "2026-12-11T15:21:05Z",
+      "stars": 1244,
+      "updatedAt": "2026-12-12T06:52:24Z",
       "license": "MIT",
       "topics": [
         "deepseek",
@@ -751,6 +751,28 @@
       ]
     },
     {
+      "id": "1336280167",
+      "name": "dsh-computer-use-win",
+      "fullName": "Yu-tao-Li/dsh-computer-use-win",
+      "owner": "Yu-tao-Li",
+      "description": "DeepSeek Harness的Windows电脑操控插件 / Windows computer use for DeepSeek Harness",
+      "htmlUrl": "https://github.com/Yu-tao-Li/dsh-computer-use-win",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-computer-use-win",
+      "npmName": "dsh-computer-use-win",
+      "stars": 1136,
+      "updatedAt": "2026-12-12T05:31:54Z",
+      "license": "MIT",
+      "topics": [
+        "computer-use",
+        "desktop-automation",
+        "dsh-plugin",
+        "mcp",
+        "uia",
+        "windows"
+      ]
+    },
+    {
       "id": "1333128726",
       "name": "dsh-genui",
       "fullName": "omdsh-dev/dsh-genui",
@@ -769,28 +791,6 @@
       ]
     },
     {
-      "id": "1336280167",
-      "name": "dsh-computer-use-win",
-      "fullName": "Yu-tao-Li/dsh-computer-use-win",
-      "owner": "Yu-tao-Li",
-      "description": "DeepSeek Harness的Windows电脑操控插件 / Windows computer use for DeepSeek Harness",
-      "htmlUrl": "https://github.com/Yu-tao-Li/dsh-computer-use-win",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-computer-use-win",
-      "npmName": "dsh-computer-use-win",
-      "stars": 1132,
-      "updatedAt": "2026-12-11T13:41:58Z",
-      "license": "MIT",
-      "topics": [
-        "computer-use",
-        "desktop-automation",
-        "dsh-plugin",
-        "mcp",
-        "uia",
-        "windows"
-      ]
-    },
-    {
       "id": "1171186947",
       "name": "Openwrite",
       "fullName": "LiPu-jpg/Openwrite",
@@ -800,8 +800,8 @@
       "homepage": "https://github.com/LiPu-jpg/Openwrite#readme",
       "npmUrl": "https://www.npmjs.com/package/dsh-openwrite",
       "npmName": "dsh-openwrite",
-      "stars": 1097,
-      "updatedAt": "2026-12-11T04:00:28Z",
+      "stars": 1099,
+      "updatedAt": "2026-12-12T07:35:21Z",
       "license": "Apache-2.0",
       "topics": [
         "ai-novel",
@@ -821,8 +821,8 @@
       "homepage": "https://liustack.dev/tools/modsearch",
       "npmUrl": "https://www.npmjs.com/package/%40liustack%2Fmodsearch",
       "npmName": "@liustack/modsearch",
-      "stars": 1095,
-      "updatedAt": "2026-12-11T13:59:28Z",
+      "stars": 1098,
+      "updatedAt": "2026-12-12T02:45:57Z",
       "license": "MIT",
       "topics": [
         "agent-skills",
@@ -856,8 +856,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-mobile",
       "npmName": "dsh-mobile",
-      "stars": 1089,
-      "updatedAt": "2026-12-11T15:01:10Z",
+      "stars": 1090,
+      "updatedAt": "2026-12-12T03:08:43Z",
       "license": "Apache-2.0",
       "topics": [
         "ai-agent",
@@ -906,7 +906,7 @@
       "npmUrl": "",
       "npmName": "",
       "stars": 1017,
-      "updatedAt": "2026-12-11T12:28:45Z",
+      "updatedAt": "2026-12-11T23:41:07Z",
       "license": "MIT",
       "topics": [
         "ai-agent",
@@ -923,25 +923,6 @@
       ]
     },
     {
-      "id": "1323731026",
-      "name": "dsh-memory-evolve",
-      "fullName": "csyangwen/dsh-memory-evolve",
-      "owner": "csyangwen",
-      "description": "为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。",
-      "htmlUrl": "https://github.com/csyangwen/dsh-memory-evolve",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-memory-evolve",
-      "npmName": "dsh-memory-evolve",
-      "stars": 976,
-      "updatedAt": "2026-12-11T13:44:30Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1422133477",
       "name": "DSH-Spicy",
       "fullName": "kingcharleslzy-ai/DSH-Spicy",
@@ -951,8 +932,8 @@
       "homepage": "https://kingcharleslzy-ai.github.io/DSH-Spicy/",
       "npmUrl": "https://www.npmjs.com/package/dsh-qwen-studio",
       "npmName": "dsh-qwen-studio",
-      "stars": 971,
-      "updatedAt": "2026-12-11T15:23:46Z",
+      "stars": 984,
+      "updatedAt": "2026-12-12T06:02:32Z",
       "license": "Apache-2.0",
       "topics": [
         "agent-skills",
@@ -978,6 +959,25 @@
       ]
     },
     {
+      "id": "1323731026",
+      "name": "dsh-memory-evolve",
+      "fullName": "csyangwen/dsh-memory-evolve",
+      "owner": "csyangwen",
+      "description": "为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。",
+      "htmlUrl": "https://github.com/csyangwen/dsh-memory-evolve",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-memory-evolve",
+      "npmName": "dsh-memory-evolve",
+      "stars": 976,
+      "updatedAt": "2026-12-12T05:42:49Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ]
+    },
+    {
       "id": "1403342872",
       "name": "fujiang-dsh",
       "fullName": "c3cvld7aag/fujiang-dsh",
@@ -987,8 +987,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/fujiang-armor",
       "npmName": "fujiang-armor",
-      "stars": 932,
-      "updatedAt": "2026-12-11T14:57:29Z",
+      "stars": 934,
+      "updatedAt": "2026-12-12T02:08:32Z",
       "license": "NOASSERTION",
       "topics": [
         "custom-prompt",
@@ -997,27 +997,6 @@
         "fujiang",
         "fujiang-pojia",
         "windows"
-      ]
-    },
-    {
-      "id": "1380798383",
-      "name": "dsh-startup-screen",
-      "fullName": "6shenhonghong9/dsh-startup-screen",
-      "owner": "6shenhonghong9",
-      "description": "DeepSeek Harness 的启动界面与启动动画插件",
-      "htmlUrl": "https://github.com/6shenhonghong9/dsh-startup-screen",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-startup-screen",
-      "npmName": "dsh-startup-screen",
-      "stars": 914,
-      "updatedAt": "2026-12-11T14:20:41Z",
-      "license": "MIT",
-      "topics": [
-        "dsh",
-        "dsh-plugin",
-        "harness",
-        "plugin",
-        "startup-animation"
       ]
     },
     {
@@ -1030,8 +1009,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-purge",
       "npmName": "dsh-purge",
-      "stars": 908,
-      "updatedAt": "2026-12-11T14:59:18Z",
+      "stars": 916,
+      "updatedAt": "2026-12-12T07:19:03Z",
       "license": "MIT",
       "topics": [
         "deepseek-harness",
@@ -1040,6 +1019,27 @@
         "nodejs",
         "prompt-management",
         "runtime-adapter"
+      ]
+    },
+    {
+      "id": "1380798383",
+      "name": "dsh-startup-screen",
+      "fullName": "6shenhonghong9/dsh-startup-screen",
+      "owner": "6shenhonghong9",
+      "description": "DeepSeek Harness 的启动界面与启动动画插件",
+      "htmlUrl": "https://github.com/6shenhonghong9/dsh-startup-screen",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-startup-screen",
+      "npmName": "dsh-startup-screen",
+      "stars": 916,
+      "updatedAt": "2026-12-12T02:31:49Z",
+      "license": "MIT",
+      "topics": [
+        "dsh",
+        "dsh-plugin",
+        "harness",
+        "plugin",
+        "startup-animation"
       ]
     },
     {
@@ -1052,8 +1052,8 @@
       "homepage": "https://ai-hub.wnluo.com",
       "npmUrl": "https://www.npmjs.com/package/dsh-mobile-plugin",
       "npmName": "dsh-mobile-plugin",
-      "stars": 897,
-      "updatedAt": "2026-12-11T13:03:58Z",
+      "stars": 901,
+      "updatedAt": "2026-12-12T06:55:10Z",
       "license": "MIT",
       "topics": [
         "ai-agent",
@@ -1080,8 +1080,8 @@
       "homepage": "https://zenstory.ai/zh/dsh",
       "npmUrl": "https://www.npmjs.com/package/oh-story-dsh",
       "npmName": "oh-story-dsh",
-      "stars": 890,
-      "updatedAt": "2026-12-11T09:33:23Z",
+      "stars": 891,
+      "updatedAt": "2026-12-12T07:38:03Z",
       "license": "MIT",
       "topics": [
         "agent-skills",
@@ -1146,8 +1146,8 @@
       "homepage": "https://chenxiachan.github.io/thoughtdag/",
       "npmUrl": "https://www.npmjs.com/package/thoughtdag",
       "npmName": "thoughtdag",
-      "stars": 839,
-      "updatedAt": "2026-12-10T16:04:53Z",
+      "stars": 840,
+      "updatedAt": "2026-12-12T06:31:44Z",
       "license": "MIT",
       "topics": [
         "agentic-search",
@@ -1181,8 +1181,8 @@
       "homepage": "https://www.npmjs.com/package/dsh-claude-style",
       "npmUrl": "https://www.npmjs.com/package/dsh-claude-style",
       "npmName": "dsh-claude-style",
-      "stars": 828,
-      "updatedAt": "2026-12-11T12:30:31Z",
+      "stars": 830,
+      "updatedAt": "2026-12-12T06:10:12Z",
       "license": "NOASSERTION",
       "topics": [
         "anthropic",
@@ -1245,8 +1245,8 @@
       "homepage": "https://univer.ai",
       "npmUrl": "https://www.npmjs.com/package/dsh-univer-office",
       "npmName": "dsh-univer-office",
-      "stars": 798,
-      "updatedAt": "2026-12-10T15:18:02Z",
+      "stars": 799,
+      "updatedAt": "2026-12-12T03:05:37Z",
       "license": "Apache-2.0",
       "topics": [
         "deepseek-harness",
@@ -1268,8 +1268,8 @@
       "homepage": "",
       "npmUrl": "",
       "npmName": "",
-      "stars": 775,
-      "updatedAt": "2026-12-11T15:31:55Z",
+      "stars": 780,
+      "updatedAt": "2026-12-12T05:56:29Z",
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -1289,8 +1289,8 @@
       "homepage": "https://www.beyondata.com/",
       "npmUrl": "https://www.npmjs.com/package/%40deepseek-ai%2Fdsh-root",
       "npmName": "@deepseek-ai/dsh-root",
-      "stars": 741,
-      "updatedAt": "2026-12-09T02:34:40Z",
+      "stars": 740,
+      "updatedAt": "2026-12-12T05:18:08Z",
       "license": "MIT",
       "topics": [
         "ai-agent",
@@ -1317,8 +1317,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/museai",
       "npmName": "museai",
-      "stars": 730,
-      "updatedAt": "2026-12-11T09:13:00Z",
+      "stars": 732,
+      "updatedAt": "2026-12-12T05:38:16Z",
       "license": "",
       "topics": [
         "agent",
@@ -1381,6 +1381,32 @@
       ]
     },
     {
+      "id": "1333964468",
+      "name": "dsh-plugin-subscriptions",
+      "fullName": "V1ki/dsh-plugin-subscriptions",
+      "owner": "V1ki",
+      "description": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys",
+      "htmlUrl": "https://github.com/V1ki/dsh-plugin-subscriptions",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-subscriptions",
+      "npmName": "dsh-plugin-subscriptions",
+      "stars": 672,
+      "updatedAt": "2026-12-12T01:40:43Z",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "codex",
+        "deepseek-harness",
+        "dsh-plugin",
+        "grok",
+        "llm",
+        "oauth",
+        "typescript"
+      ]
+    },
+    {
       "id": "1218688296",
       "name": "Agentkey",
       "fullName": "chainbase-labs/Agentkey",
@@ -1399,32 +1425,6 @@
       ]
     },
     {
-      "id": "1333964468",
-      "name": "dsh-plugin-subscriptions",
-      "fullName": "V1ki/dsh-plugin-subscriptions",
-      "owner": "V1ki",
-      "description": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys",
-      "htmlUrl": "https://github.com/V1ki/dsh-plugin-subscriptions",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-subscriptions",
-      "npmName": "dsh-plugin-subscriptions",
-      "stars": 671,
-      "updatedAt": "2026-12-11T14:37:16Z",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "chatgpt",
-        "claude",
-        "codex",
-        "deepseek-harness",
-        "dsh-plugin",
-        "grok",
-        "llm",
-        "oauth",
-        "typescript"
-      ]
-    },
-    {
       "id": "1345710688",
       "name": "dsh-plugin-shop",
       "fullName": "LivXue/dsh-plugin-shop",
@@ -1434,8 +1434,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-plugin-shop-registry",
       "npmName": "dsh-plugin-shop-registry",
-      "stars": 668,
-      "updatedAt": "2026-12-11T01:13:59Z",
+      "stars": 667,
+      "updatedAt": "2026-12-12T05:56:28Z",
       "license": "Apache-2.0",
       "topics": [
         "agent",
@@ -1457,8 +1457,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40tencent-connect%2Fdsh-qqbot",
       "npmName": "@tencent-connect/dsh-qqbot",
-      "stars": 662,
-      "updatedAt": "2026-12-11T15:16:30Z",
+      "stars": 664,
+      "updatedAt": "2026-12-12T04:45:55Z",
       "license": "MIT",
       "topics": [
         "dsh",
@@ -1476,8 +1476,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-ego-browser",
       "npmName": "dsh-ego-browser",
-      "stars": 633,
-      "updatedAt": "2026-12-11T14:42:13Z",
+      "stars": 635,
+      "updatedAt": "2026-12-12T03:32:55Z",
       "license": "GPL-3.0",
       "topics": [
         "agent-browser",
@@ -1502,8 +1502,8 @@
       "homepage": "https://yyh-001.github.io/dsh-meme/",
       "npmUrl": "https://www.npmjs.com/package/dsh-meme",
       "npmName": "dsh-meme",
-      "stars": 619,
-      "updatedAt": "2026-12-11T11:04:09Z",
+      "stars": 620,
+      "updatedAt": "2026-12-12T06:03:34Z",
       "license": "MIT",
       "topics": [
         "deepseek-harness",
@@ -1554,8 +1554,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40dhicoc%2Fdsh-reverse-skill",
       "npmName": "@dhicoc/dsh-reverse-skill",
-      "stars": 586,
-      "updatedAt": "2026-12-11T15:16:01Z",
+      "stars": 587,
+      "updatedAt": "2026-12-12T02:50:26Z",
       "license": "MIT",
       "topics": [
         "ctf",
@@ -1668,8 +1668,8 @@
       "homepage": "https://github.com/Burns1028/moa-plus#see-it-in-action",
       "npmUrl": "https://www.npmjs.com/package/dsh-plugin-project-mode",
       "npmName": "dsh-plugin-project-mode",
-      "stars": 545,
-      "updatedAt": "2026-12-11T14:31:37Z",
+      "stars": 548,
+      "updatedAt": "2026-12-12T06:56:49Z",
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -1693,8 +1693,8 @@
       "homepage": "https://xqpsec.github.io/dsh-jailbreak/",
       "npmUrl": "https://www.npmjs.com/package/%40xqpsec%2Fdsh-jailbreak",
       "npmName": "@xqpsec/dsh-jailbreak",
-      "stars": 505,
-      "updatedAt": "2026-12-11T14:26:34Z",
+      "stars": 512,
+      "updatedAt": "2026-12-12T07:10:32Z",
       "license": "AGPL-3.0",
       "topics": [
         "ai-security",
@@ -1750,8 +1750,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-desktop",
       "npmName": "dsh-desktop",
-      "stars": 502,
-      "updatedAt": "2026-12-10T12:35:09Z",
+      "stars": 501,
+      "updatedAt": "2026-12-12T04:43:39Z",
       "license": "MIT",
       "topics": [
         "agentic-workflows",
@@ -1781,8 +1781,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/agy-context-dashboard",
       "npmName": "agy-context-dashboard",
-      "stars": 495,
-      "updatedAt": "2026-12-11T14:55:07Z",
+      "stars": 498,
+      "updatedAt": "2026-12-11T17:49:08Z",
       "license": "MIT",
       "topics": [
         "agy",
@@ -1805,8 +1805,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40zseven-w%2Fdsh-ios",
       "npmName": "@zseven-w/dsh-ios",
-      "stars": 493,
-      "updatedAt": "2026-12-10T12:14:45Z",
+      "stars": 494,
+      "updatedAt": "2026-12-11T19:13:16Z",
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -1837,8 +1837,8 @@
       "homepage": "https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html",
       "npmUrl": "https://www.npmjs.com/package/dsh-mattpocock-skills-deck",
       "npmName": "dsh-mattpocock-skills-deck",
-      "stars": 470,
-      "updatedAt": "2026-12-11T10:30:56Z",
+      "stars": 471,
+      "updatedAt": "2026-12-11T17:50:34Z",
       "license": "MIT",
       "topics": [
         "agent",
@@ -1911,6 +1911,23 @@
       ]
     },
     {
+      "id": "1371644959",
+      "name": "dsh-opencode-go",
+      "fullName": "Duskriver/dsh-opencode-go",
+      "owner": "Duskriver",
+      "description": "opencode-go订阅用户最佳DSH插件",
+      "htmlUrl": "https://github.com/Duskriver/dsh-opencode-go",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-opencode-go",
+      "npmName": "dsh-opencode-go",
+      "stars": 426,
+      "updatedAt": "2026-12-12T06:39:04Z",
+      "license": "MIT",
+      "topics": [
+        "dsh-plugin"
+      ]
+    },
+    {
       "id": "1329947687",
       "name": "whale-girl",
       "fullName": "vlln/whale-girl",
@@ -1932,23 +1949,6 @@
       ]
     },
     {
-      "id": "1371644959",
-      "name": "dsh-opencode-go",
-      "fullName": "Duskriver/dsh-opencode-go",
-      "owner": "Duskriver",
-      "description": "opencode-go订阅用户最佳DSH插件",
-      "htmlUrl": "https://github.com/Duskriver/dsh-opencode-go",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-opencode-go",
-      "npmName": "dsh-opencode-go",
-      "stars": 423,
-      "updatedAt": "2026-12-11T10:07:51Z",
-      "license": "MIT",
-      "topics": [
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1333986968",
       "name": "dsh-meow-memory",
       "fullName": "Phant0Meow/dsh-meow-memory",
@@ -1958,8 +1958,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/meow-memory",
       "npmName": "meow-memory",
-      "stars": 421,
-      "updatedAt": "2026-12-11T08:36:24Z",
+      "stars": 420,
+      "updatedAt": "2026-12-12T06:42:03Z",
       "license": "MIT",
       "topics": [
         "agent-memory",
@@ -1979,8 +1979,8 @@
       "homepage": "https://dshopen.org",
       "npmUrl": "https://www.npmjs.com/package/dsh-plugin-index",
       "npmName": "dsh-plugin-index",
-      "stars": 418,
-      "updatedAt": "2026-12-11T05:09:49Z",
+      "stars": 419,
+      "updatedAt": "2026-12-12T02:13:52Z",
       "license": "GPL-3.0",
       "topics": [
         "deepseek",
@@ -2096,7 +2096,7 @@
       "npmUrl": "https://www.npmjs.com/package/%40zseven-w%2Fdsh-android",
       "npmName": "@zseven-w/dsh-android",
       "stars": 382,
-      "updatedAt": "2026-12-11T14:28:49Z",
+      "updatedAt": "2026-12-11T19:13:18Z",
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -2143,8 +2143,8 @@
       "homepage": "https://techflag.github.io/workdsh/",
       "npmUrl": "https://www.npmjs.com/package/workdsh-desktop-workspace",
       "npmName": "workdsh-desktop-workspace",
-      "stars": 369,
-      "updatedAt": "2026-12-11T11:12:53Z",
+      "stars": 371,
+      "updatedAt": "2026-12-12T07:51:02Z",
       "license": "MIT",
       "topics": [
         "agent-platform",
@@ -2175,7 +2175,7 @@
       "npmUrl": "https://www.npmjs.com/package/ys-pojia",
       "npmName": "ys-pojia",
       "stars": 366,
-      "updatedAt": "2026-12-11T14:50:52Z",
+      "updatedAt": "2026-12-12T02:28:11Z",
       "license": "Apache-2.0",
       "topics": [
         "breach",
@@ -2226,8 +2226,8 @@
       "homepage": "https://notes.fangyuanxiaozhan.com",
       "npmUrl": "https://www.npmjs.com/package/notes",
       "npmName": "notes",
-      "stars": 357,
-      "updatedAt": "2026-12-09T02:12:23Z",
+      "stars": 358,
+      "updatedAt": "2026-12-11T17:26:20Z",
       "license": "Apache-2.0",
       "topics": [
         "dsh-plugin",
@@ -2401,8 +2401,8 @@
       "homepage": "https://ui.oiloil.org",
       "npmUrl": "https://www.npmjs.com/package/dsh-oil-ui",
       "npmName": "dsh-oil-ui",
-      "stars": 299,
-      "updatedAt": "2026-12-11T05:29:52Z",
+      "stars": 301,
+      "updatedAt": "2026-12-11T22:31:05Z",
       "license": "MIT",
       "topics": [
         "ai-design",
@@ -2474,6 +2474,37 @@
       ]
     },
     {
+      "id": "1439301444",
+      "name": "agentero-dsh-plugin",
+      "fullName": "poco-ai/agentero-dsh-plugin",
+      "owner": "poco-ai",
+      "description": "给 DeepSeek Harness 用的科研文献库插件：搜论文、带出处、审批入库、把笔记线索交给同会话其他插件。Academic research library for DSH — search, cite, approve imports, hand off notes.",
+      "htmlUrl": "https://github.com/poco-ai/agentero-dsh-plugin",
+      "homepage": "https://agentero.app",
+      "npmUrl": "https://www.npmjs.com/package/agentero-dsh",
+      "npmName": "agentero-dsh",
+      "stars": 291,
+      "updatedAt": "2026-12-11T16:15:20Z",
+      "license": "",
+      "topics": [
+        "academic",
+        "agentero",
+        "ai-agents",
+        "citations",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "knowledge-base",
+        "literature-review",
+        "llm",
+        "papers",
+        "pdf",
+        "research",
+        "research-assistant",
+        "typescript"
+      ]
+    },
+    {
       "id": "1336614837",
       "name": "dsh-damage-pulse",
       "fullName": "wssfk12138/dsh-damage-pulse",
@@ -2495,37 +2526,6 @@
         "dsh-plugin",
         "token-monitor",
         "token-usage"
-      ]
-    },
-    {
-      "id": "1439301444",
-      "name": "agentero-dsh-plugin",
-      "fullName": "poco-ai/agentero-dsh-plugin",
-      "owner": "poco-ai",
-      "description": "给 DeepSeek Harness 用的科研文献库插件：搜论文、带出处、审批入库、把笔记线索交给同会话其他插件。Academic research library for DSH — search, cite, approve imports, hand off notes.",
-      "htmlUrl": "https://github.com/poco-ai/agentero-dsh-plugin",
-      "homepage": "https://agentero.app",
-      "npmUrl": "https://www.npmjs.com/package/agentero-dsh",
-      "npmName": "agentero-dsh",
-      "stars": 290,
-      "updatedAt": "2026-12-11T15:15:28Z",
-      "license": "",
-      "topics": [
-        "academic",
-        "agentero",
-        "ai-agents",
-        "citations",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "knowledge-base",
-        "literature-review",
-        "llm",
-        "papers",
-        "pdf",
-        "research",
-        "research-assistant",
-        "typescript"
       ]
     },
     {
@@ -2586,8 +2586,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40rain-kl%2Fdsh-preset-plus",
       "npmName": "@rain-kl/dsh-preset-plus",
-      "stars": 279,
-      "updatedAt": "2026-12-10T07:02:13Z",
+      "stars": 280,
+      "updatedAt": "2026-12-11T20:21:31Z",
       "license": "MIT",
       "topics": [
         "deepseek-harness",
@@ -2644,7 +2644,7 @@
       "npmUrl": "https://www.npmjs.com/package/mneme",
       "npmName": "mneme",
       "stars": 275,
-      "updatedAt": "2026-12-10T10:59:00Z",
+      "updatedAt": "2026-12-12T06:13:10Z",
       "license": "MIT",
       "topics": [
         "agent-memory",
@@ -2800,8 +2800,8 @@
       "homepage": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
       "npmUrl": "https://www.npmjs.com/package/cospan",
       "npmName": "cospan",
-      "stars": 261,
-      "updatedAt": "2026-12-11T15:32:01Z",
+      "stars": 264,
+      "updatedAt": "2026-12-12T04:12:50Z",
       "license": "MIT",
       "topics": [
         "agent-orchestration",
@@ -2824,6 +2824,26 @@
         "multi-agent",
         "subagents",
         "workflow-orchestration"
+      ]
+    },
+    {
+      "id": "1454818961",
+      "name": "dsh-workbench",
+      "fullName": "wm-1688/dsh-workbench",
+      "owner": "wm-1688",
+      "description": "公众号创作工作台 · DSH 插件：选题 → 写稿 → 审稿 → 排版 → 配图 全流程",
+      "htmlUrl": "https://github.com/wm-1688/dsh-workbench",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-workbench",
+      "npmName": "dsh-workbench",
+      "stars": 257,
+      "updatedAt": "2026-12-11T17:21:30Z",
+      "license": "NOASSERTION",
+      "topics": [
+        "content-creation",
+        "deepseek-harness",
+        "dsh-plugin",
+        "wechat"
       ]
     },
     {
@@ -2850,23 +2870,31 @@
       ]
     },
     {
-      "id": "1454818961",
-      "name": "dsh-workbench",
-      "fullName": "wm-1688/dsh-workbench",
-      "owner": "wm-1688",
-      "description": "公众号创作工作台 · DSH 插件：选题 → 写稿 → 审稿 → 排版 → 配图 全流程",
-      "htmlUrl": "https://github.com/wm-1688/dsh-workbench",
+      "id": "1453746333",
+      "name": "dsh-purge-go",
+      "fullName": "NANA7MI0/dsh-purge-go",
+      "owner": "NANA7MI0",
+      "description": "把 dsh-purge（基于社区维护版）移植适配到 DSH-GO 手机版 中，只保留核心功能——提示词注入和引擎源码补丁，社区把这类插件统称「破甲」，胶囊上的字也是这么写的。多轮对话里拒过一次不会一路拒到结束（历史里的旧拒绝只在发给模型那份改写作废）；它不改模型权重，不动你的项目文件。其他功能在手机端没有落点，一并抛弃。",
+      "htmlUrl": "https://github.com/NANA7MI0/dsh-purge-go",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-workbench",
-      "npmName": "dsh-workbench",
-      "stars": 256,
-      "updatedAt": "2026-12-11T14:43:19Z",
-      "license": "NOASSERTION",
+      "npmUrl": "https://www.npmjs.com/package/dsh-go-purge",
+      "npmName": "dsh-go-purge",
+      "stars": 257,
+      "updatedAt": "2026-12-12T06:47:56Z",
+      "license": "AGPL-3.0",
       "topics": [
-        "content-creation",
+        "android",
+        "cordis",
         "deepseek-harness",
-        "dsh-plugin",
-        "wechat"
+        "dsh",
+        "dsh-go",
+        "ios",
+        "iphone",
+        "jailbreak",
+        "mobile",
+        "patch",
+        "prompt-injection",
+        "proot"
       ]
     },
     {
@@ -2894,31 +2922,21 @@
       ]
     },
     {
-      "id": "1453746333",
-      "name": "dsh-purge-go",
-      "fullName": "NANA7MI0/dsh-purge-go",
-      "owner": "NANA7MI0",
-      "description": "把 dsh-purge（基于社区维护版）移植适配到 DSH-GO 手机版 中，只保留核心功能——提示词注入和引擎源码补丁，社区把这类插件统称「破甲」，胶囊上的字也是这么写的。多轮对话里拒过一次不会一路拒到结束（历史里的旧拒绝只在发给模型那份改写作废）；它不改模型权重，不动你的项目文件。其他功能在手机端没有落点，一并抛弃。",
-      "htmlUrl": "https://github.com/NANA7MI0/dsh-purge-go",
+      "id": "1421952578",
+      "name": "dsh-speak-up",
+      "fullName": "Yuuyuko-uu/dsh-speak-up",
+      "owner": "Yuuyuko-uu",
+      "description": "DSH 插件：让她在没人跟她说话的时候主动搭话（本地掷骰子，掷中就走 DSH 自己的一轮）",
+      "htmlUrl": "https://github.com/Yuuyuko-uu/dsh-speak-up",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-go-purge",
-      "npmName": "dsh-go-purge",
-      "stars": 249,
-      "updatedAt": "2026-12-11T14:45:42Z",
-      "license": "AGPL-3.0",
+      "npmUrl": "https://www.npmjs.com/package/dsh-speak-up",
+      "npmName": "dsh-speak-up",
+      "stars": 247,
+      "updatedAt": "2026-12-12T04:45:51Z",
+      "license": "NOASSERTION",
       "topics": [
-        "android",
-        "cordis",
         "deepseek-harness",
-        "dsh",
-        "dsh-go",
-        "ios",
-        "iphone",
-        "jailbreak",
-        "mobile",
-        "patch",
-        "prompt-injection",
-        "proot"
+        "dsh-plugin"
       ]
     },
     {
@@ -2941,24 +2959,6 @@
       ]
     },
     {
-      "id": "1421952578",
-      "name": "dsh-speak-up",
-      "fullName": "Yuuyuko-uu/dsh-speak-up",
-      "owner": "Yuuyuko-uu",
-      "description": "DSH 插件：让她在没人跟她说话的时候主动搭话（本地掷骰子，掷中就走 DSH 自己的一轮）",
-      "htmlUrl": "https://github.com/Yuuyuko-uu/dsh-speak-up",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-speak-up",
-      "npmName": "dsh-speak-up",
-      "stars": 246,
-      "updatedAt": "2026-12-09T02:58:04Z",
-      "license": "NOASSERTION",
-      "topics": [
-        "deepseek-harness",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1339964815",
       "name": "dsh-liketavern",
       "fullName": "Amakurai/dsh-liketavern",
@@ -2968,8 +2968,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-liketavern",
       "npmName": "dsh-liketavern",
-      "stars": 245,
-      "updatedAt": "2026-12-11T11:44:01Z",
+      "stars": 246,
+      "updatedAt": "2026-12-12T02:07:02Z",
       "license": "MIT",
       "topics": [
         "deepseek-harness",
@@ -2988,8 +2988,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-providers-hub",
       "npmName": "dsh-providers-hub",
-      "stars": 241,
-      "updatedAt": "2026-12-11T13:36:38Z",
+      "stars": 242,
+      "updatedAt": "2026-12-12T05:45:04Z",
       "license": "MIT",
       "topics": [
         "dsh-plugin"
@@ -3006,7 +3006,7 @@
       "npmUrl": "https://www.npmjs.com/package/%40ssamurias%2Fdsh-fish",
       "npmName": "@ssamurias/dsh-fish",
       "stars": 240,
-      "updatedAt": "2026-12-11T14:48:11Z",
+      "updatedAt": "2026-12-12T05:30:05Z",
       "license": "MIT",
       "topics": [
         "agent",
@@ -3014,6 +3014,23 @@
         "dsh-plugin",
         "pet",
         "typescript"
+      ]
+    },
+    {
+      "id": "1335287012",
+      "name": "dsh-imagegen",
+      "fullName": "dickpy/dsh-imagegen",
+      "owner": "dickpy",
+      "description": "DSH (DeepSeek Harness) Web GUI AI image generation plugin: text-to-image & image-to-image via OpenAI-compatible endpoints (gpt-image-2), with shared cross-device history.",
+      "htmlUrl": "https://github.com/dickpy/dsh-imagegen",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/%40dickpy%2Fdsh-imagegen",
+      "npmName": "@dickpy/dsh-imagegen",
+      "stars": 228,
+      "updatedAt": "2026-12-12T04:52:16Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "dsh-plugin"
       ]
     },
     {
@@ -3058,8 +3075,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40zseven-w%2Fdsh-crew",
       "npmName": "@zseven-w/dsh-crew",
-      "stars": 227,
-      "updatedAt": "2026-12-08T18:07:12Z",
+      "stars": 226,
+      "updatedAt": "2026-12-12T00:24:35Z",
       "license": "MIT",
       "topics": [
         "ai-agents",
@@ -3075,23 +3092,6 @@
         "plugin",
         "subagent",
         "typescript"
-      ]
-    },
-    {
-      "id": "1335287012",
-      "name": "dsh-imagegen",
-      "fullName": "dickpy/dsh-imagegen",
-      "owner": "dickpy",
-      "description": "DSH (DeepSeek Harness) Web GUI AI image generation plugin: text-to-image & image-to-image via OpenAI-compatible endpoints (gpt-image-2), with shared cross-device history.",
-      "htmlUrl": "https://github.com/dickpy/dsh-imagegen",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/%40dickpy%2Fdsh-imagegen",
-      "npmName": "@dickpy/dsh-imagegen",
-      "stars": 226,
-      "updatedAt": "2026-12-11T13:45:38Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "dsh-plugin"
       ]
     },
     {
@@ -3178,30 +3178,6 @@
       ]
     },
     {
-      "id": "1333738786",
-      "name": "dsh-auto-continue",
-      "fullName": "HsiangNianian/dsh-auto-continue",
-      "owner": "HsiangNianian",
-      "description": "DSH Web UI plugin: auto-sends 「continue」 after non-human interruptions, with error classification, adaptive backoff, pause, idempotency/loop guards, resume templates, and stats—all configurable in settings UI | DSH 前端 UI 插件：非人为中断后自动发送「继续」，支持错误分类、自适应退避、暂停、幂等/循环保护、续跑模板与统计，均可在设置界面配置",
-      "htmlUrl": "https://github.com/HsiangNianian/dsh-auto-continue",
-      "homepage": "https://www.npmjs.com/package/dsh-client-auto-continue",
-      "npmUrl": "https://www.npmjs.com/package/dsh-client-auto-continue",
-      "npmName": "dsh-client-auto-continue",
-      "stars": 219,
-      "updatedAt": "2026-12-10T13:29:34Z",
-      "license": "MIT",
-      "topics": [
-        "auto-continue",
-        "automatic",
-        "cordis",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "plugin",
-        "web-ui"
-      ]
-    },
-    {
       "id": "1268424426",
       "name": "engramory",
       "fullName": "tinqiao-oss/engramory",
@@ -3211,8 +3187,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-engramory",
       "npmName": "dsh-engramory",
-      "stars": 219,
-      "updatedAt": "2026-12-10T19:55:27Z",
+      "stars": 220,
+      "updatedAt": "2026-12-12T03:26:23Z",
       "license": "MIT",
       "topics": [
         "agent-memory",
@@ -3228,6 +3204,30 @@
         "memory",
         "prompt-engineering",
         "zero-dependency"
+      ]
+    },
+    {
+      "id": "1333738786",
+      "name": "dsh-auto-continue",
+      "fullName": "HsiangNianian/dsh-auto-continue",
+      "owner": "HsiangNianian",
+      "description": "DSH Web UI plugin: auto-sends 「continue」 after non-human interruptions, with error classification, adaptive backoff, pause, idempotency/loop guards, resume templates, and stats—all configurable in settings UI | DSH 前端 UI 插件：非人为中断后自动发送「继续」，支持错误分类、自适应退避、暂停、幂等/循环保护、续跑模板与统计，均可在设置界面配置",
+      "htmlUrl": "https://github.com/HsiangNianian/dsh-auto-continue",
+      "homepage": "https://www.npmjs.com/package/dsh-client-auto-continue",
+      "npmUrl": "https://www.npmjs.com/package/dsh-client-auto-continue",
+      "npmName": "dsh-client-auto-continue",
+      "stars": 220,
+      "updatedAt": "2026-12-12T02:49:08Z",
+      "license": "MIT",
+      "topics": [
+        "auto-continue",
+        "automatic",
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "plugin",
+        "web-ui"
       ]
     },
     {
@@ -3447,8 +3447,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-hongguo",
       "npmName": "dsh-hongguo",
-      "stars": 207,
-      "updatedAt": "2026-12-07T09:55:39Z",
+      "stars": 206,
+      "updatedAt": "2026-12-12T04:36:38Z",
       "license": "MIT",
       "topics": [
         "cordis",
@@ -3467,8 +3467,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-comfyui",
       "npmName": "dsh-comfyui",
-      "stars": 204,
-      "updatedAt": "2026-12-09T12:48:20Z",
+      "stars": 205,
+      "updatedAt": "2026-12-11T22:35:35Z",
       "license": "MIT",
       "topics": [
         "dsh-plugin"
@@ -3484,8 +3484,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-game-material-master",
       "npmName": "dsh-game-material-master",
-      "stars": 203,
-      "updatedAt": "2026-12-10T17:35:56Z",
+      "stars": 204,
+      "updatedAt": "2026-12-11T16:56:19Z",
       "license": "MIT",
       "topics": [
         "chroma-key",
@@ -3538,8 +3538,8 @@
       "homepage": "https://topmindspace.github.io/dsh-super-kanban/",
       "npmUrl": "https://www.npmjs.com/package/dsh-super-kanban",
       "npmName": "dsh-super-kanban",
-      "stars": 187,
-      "updatedAt": "2026-12-10T18:02:44Z",
+      "stars": 188,
+      "updatedAt": "2026-12-12T03:53:18Z",
       "license": "MIT",
       "topics": [
         "ai-agent",
@@ -3585,8 +3585,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-plugin-mobile-gateway",
       "npmName": "dsh-plugin-mobile-gateway",
-      "stars": 178,
-      "updatedAt": "2026-12-07T20:09:05Z",
+      "stars": 179,
+      "updatedAt": "2026-12-12T06:09:41Z",
       "license": "MIT",
       "topics": [
         "dsh-plugin"
@@ -3602,8 +3602,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/deepseek-harness-mobile",
       "npmName": "deepseek-harness-mobile",
-      "stars": 178,
-      "updatedAt": "2026-12-11T09:39:29Z",
+      "stars": 179,
+      "updatedAt": "2026-12-12T01:36:31Z",
       "license": "MIT",
       "topics": [
         "andorid",
@@ -3625,8 +3625,8 @@
       "homepage": "https://marketplace.visualstudio.com/items?itemName=skymecode.deepseek-harness-for-vscode",
       "npmUrl": "https://www.npmjs.com/package/deepseek-harness-for-vscode",
       "npmName": "deepseek-harness-for-vscode",
-      "stars": 177,
-      "updatedAt": "2026-12-08T08:19:09Z",
+      "stars": 178,
+      "updatedAt": "2026-12-12T03:35:05Z",
       "license": "MIT",
       "topics": [
         "deepseek",
@@ -3733,6 +3733,34 @@
       ]
     },
     {
+      "id": "1427788427",
+      "name": "dsh-plugins",
+      "fullName": "Mt-Youya/dsh-plugins",
+      "owner": "Mt-Youya",
+      "description": "DSH Web GUI 的「会话洞察」面板：解析 Claude Code / DSH / Codex 以及 Cursor / Pi / Antigravity / VS Code 系 / Cline·Roo 的会话日志，把模型每一轮实际收到的上下文拆开给人看——系统提示、工具定义、记忆与指令、历史、工具结果、图片各占多少，以及每个数字是精确的 usage 还是按字符折算的估算。A plugin collection for DeepSeek Harness (DSH). Install this one bundle to get every plugin listed below.",
+      "htmlUrl": "https://github.com/Mt-Youya/dsh-plugins",
+      "homepage": "https://npmjs.com/package/@cyrusdoyle/dsh-plugins",
+      "npmUrl": "https://www.npmjs.com/package/%40cyrusdoyle%2Fdsh-plugins",
+      "npmName": "@cyrusdoyle/dsh-plugins",
+      "stars": 167,
+      "updatedAt": "2026-12-12T06:09:28Z",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "codex",
+        "dsh",
+        "dsh-bundle",
+        "dsh-plugin",
+        "dsh-plugin-desktop",
+        "dsh-plugin-market",
+        "dsh-plugins"
+      ]
+    },
+    {
       "id": "1336081431",
       "name": "dsh-std",
       "fullName": "T-Auto/dsh-std",
@@ -3769,34 +3797,6 @@
         "dsh-plugin",
         "hmr",
         "hot-reload"
-      ]
-    },
-    {
-      "id": "1427788427",
-      "name": "dsh-plugins",
-      "fullName": "Mt-Youya/dsh-plugins",
-      "owner": "Mt-Youya",
-      "description": "DSH Web GUI 的「会话洞察」面板：解析 Claude Code / DSH / Codex 以及 Cursor / Pi / Antigravity / VS Code 系 / Cline·Roo 的会话日志，把模型每一轮实际收到的上下文拆开给人看——系统提示、工具定义、记忆与指令、历史、工具结果、图片各占多少，以及每个数字是精确的 usage 还是按字符折算的估算。A plugin collection for DeepSeek Harness (DSH). Install this one bundle to get every plugin listed below.",
-      "htmlUrl": "https://github.com/Mt-Youya/dsh-plugins",
-      "homepage": "https://npmjs.com/package/@cyrusdoyle/dsh-plugins",
-      "npmUrl": "https://www.npmjs.com/package/%40cyrusdoyle%2Fdsh-plugins",
-      "npmName": "@cyrusdoyle/dsh-plugins",
-      "stars": 162,
-      "updatedAt": "2026-12-10T16:14:35Z",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "ai-agents",
-        "claude",
-        "claude-ai",
-        "claude-code",
-        "codex",
-        "dsh",
-        "dsh-bundle",
-        "dsh-plugin",
-        "dsh-plugin-desktop",
-        "dsh-plugin-market",
-        "dsh-plugins"
       ]
     },
     {
@@ -3896,8 +3896,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-breach",
       "npmName": "dsh-breach",
-      "stars": 148,
-      "updatedAt": "2026-12-11T03:38:07Z",
+      "stars": 150,
+      "updatedAt": "2026-12-12T02:28:41Z",
       "license": "MIT",
       "topics": [
         "deepseek-harness",
@@ -3917,8 +3917,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/recruiting-copilot",
       "npmName": "recruiting-copilot",
-      "stars": 147,
-      "updatedAt": "2026-12-10T08:23:49Z",
+      "stars": 148,
+      "updatedAt": "2026-12-12T06:03:06Z",
       "license": "MIT",
       "topics": [
         "agent-skills",
@@ -3938,32 +3938,6 @@
         "talent-sourcing",
         "workbuddy",
         "workflow-automation"
-      ]
-    },
-    {
-      "id": "1333612974",
-      "name": "dsh-voice-prompt-enhancer",
-      "fullName": "Fishsb/dsh-voice-prompt-enhancer",
-      "owner": "Fishsb",
-      "description": "DeepSeek-Harness (DSH) 插件：✨ 提示词一键增强（5 模式·模型链·记忆链）+ 💬 语音输入增强（热键·说完自动停·口水词清理·语音纠错）",
-      "htmlUrl": "https://github.com/Fishsb/dsh-voice-prompt-enhancer",
-      "homepage": "https://www.npmjs.com/package/dsh-voice-prompt-enhancer",
-      "npmUrl": "https://www.npmjs.com/package/dsh-voice-prompt-enhancer",
-      "npmName": "dsh-voice-prompt-enhancer",
-      "stars": 141,
-      "updatedAt": "2026-12-08T18:51:43Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "ai-plugin",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "prompt-engineering",
-        "prompt-enhancement",
-        "speech-to-text",
-        "typescript",
-        "voice-input"
       ]
     },
     {
@@ -4000,6 +3974,32 @@
         "undo",
         "version-pager",
         "withdrawal"
+      ]
+    },
+    {
+      "id": "1333612974",
+      "name": "dsh-voice-prompt-enhancer",
+      "fullName": "Fishsb/dsh-voice-prompt-enhancer",
+      "owner": "Fishsb",
+      "description": "DeepSeek-Harness (DSH) 插件：✨ 提示词一键增强（5 模式·模型链·记忆链）+ 💬 语音输入增强（热键·说完自动停·口水词清理·语音纠错）",
+      "htmlUrl": "https://github.com/Fishsb/dsh-voice-prompt-enhancer",
+      "homepage": "https://www.npmjs.com/package/dsh-voice-prompt-enhancer",
+      "npmUrl": "https://www.npmjs.com/package/dsh-voice-prompt-enhancer",
+      "npmName": "dsh-voice-prompt-enhancer",
+      "stars": 141,
+      "updatedAt": "2026-12-08T18:51:43Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "prompt-engineering",
+        "prompt-enhancement",
+        "speech-to-text",
+        "typescript",
+        "voice-input"
       ]
     },
     {
@@ -4121,6 +4121,42 @@
       ]
     },
     {
+      "id": "959005755",
+      "name": "GeoChat",
+      "fullName": "tiwe0/GeoChat",
+      "owner": "tiwe0",
+      "description": "Canvas-first local AI math & geometry workbench powered by GeoGebra — construct, visually verify, animate & explain 2D/3D math with BYOK LLMs + DSH plugin.",
+      "htmlUrl": "https://github.com/tiwe0/GeoChat",
+      "homepage": "https://chat-with-geogebra.com",
+      "npmUrl": "https://www.npmjs.com/package/geochat-desktop",
+      "npmName": "geochat-desktop",
+      "stars": 138,
+      "updatedAt": "2026-12-11T23:05:19Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agent",
+        "ai-sdk",
+        "bun",
+        "byok",
+        "deepseek-harness",
+        "desktop-app",
+        "dsh-plugin",
+        "geogebra",
+        "geometry",
+        "llm",
+        "local-first",
+        "math",
+        "math-education",
+        "mathematics",
+        "mcp",
+        "react",
+        "rust",
+        "tauri",
+        "typescript",
+        "visualization"
+      ]
+    },
+    {
       "id": "1358875950",
       "name": "dsh-normify",
       "fullName": "yan-mc/dsh-normify",
@@ -4146,42 +4182,6 @@
         "dsh-plugin",
         "static-analysis",
         "typescript"
-      ]
-    },
-    {
-      "id": "959005755",
-      "name": "GeoChat",
-      "fullName": "tiwe0/GeoChat",
-      "owner": "tiwe0",
-      "description": "Canvas-first local AI math & geometry workbench powered by GeoGebra — construct, visually verify, animate & explain 2D/3D math with BYOK LLMs + DSH plugin.",
-      "htmlUrl": "https://github.com/tiwe0/GeoChat",
-      "homepage": "https://chat-with-geogebra.com",
-      "npmUrl": "https://www.npmjs.com/package/geochat-desktop",
-      "npmName": "geochat-desktop",
-      "stars": 137,
-      "updatedAt": "2026-12-10T13:56:23Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "ai-agent",
-        "ai-sdk",
-        "bun",
-        "byok",
-        "deepseek-harness",
-        "desktop-app",
-        "dsh-plugin",
-        "geogebra",
-        "geometry",
-        "llm",
-        "local-first",
-        "math",
-        "math-education",
-        "mathematics",
-        "mcp",
-        "react",
-        "rust",
-        "tauri",
-        "typescript",
-        "visualization"
       ]
     },
     {
@@ -4295,6 +4295,25 @@
       ]
     },
     {
+      "id": "1335031305",
+      "name": "dsh-houdini",
+      "fullName": "eee1723/dsh-houdini",
+      "owner": "eee1723",
+      "description": "DeepSeek Harness Desktop 插件，让 AI Agent 用自然语言构建、检查和维护可编辑的 SideFX Houdini 工程，支持程序化建模、HDA、场景诊断与渲染。 | A DeepSeek Harness Desktop plugin that lets AI agents build, inspect, and maintain editable SideFX Houdini projects with natural language, including procedural modeling, HDAs, scene diagnostics, and rendering.",
+      "htmlUrl": "https://github.com/eee1723/dsh-houdini",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-houdini",
+      "npmName": "dsh-houdini",
+      "stars": 128,
+      "updatedAt": "2026-12-11T15:47:28Z",
+      "license": "",
+      "topics": [
+        "ai-agent",
+        "dsh-plugin",
+        "houdini"
+      ]
+    },
+    {
       "id": "1336836593",
       "name": "dsh-recall-unread",
       "fullName": "hg1048596-pixel/dsh-recall-unread",
@@ -4314,25 +4333,6 @@
       ]
     },
     {
-      "id": "1335031305",
-      "name": "dsh-houdini",
-      "fullName": "eee1723/dsh-houdini",
-      "owner": "eee1723",
-      "description": "DeepSeek Harness Desktop 插件，让 AI Agent 用自然语言构建、检查和维护可编辑的 SideFX Houdini 工程，支持程序化建模、HDA、场景诊断与渲染。 | A DeepSeek Harness Desktop plugin that lets AI agents build, inspect, and maintain editable SideFX Houdini projects with natural language, including procedural modeling, HDAs, scene diagnostics, and rendering.",
-      "htmlUrl": "https://github.com/eee1723/dsh-houdini",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-houdini",
-      "npmName": "dsh-houdini",
-      "stars": 127,
-      "updatedAt": "2026-12-06T19:28:05Z",
-      "license": "",
-      "topics": [
-        "ai-agent",
-        "dsh-plugin",
-        "houdini"
-      ]
-    },
-    {
       "id": "1334205011",
       "name": "dsh-wsl-workspace",
       "fullName": "dsh-wsl-workspace-maintainers/dsh-wsl-workspace",
@@ -4342,8 +4342,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-wsl-workspace",
       "npmName": "dsh-wsl-workspace",
-      "stars": 126,
-      "updatedAt": "2026-12-03T14:25:12Z",
+      "stars": 127,
+      "updatedAt": "2026-12-12T02:26:06Z",
       "license": "MIT",
       "topics": [
         "dsh",
@@ -4361,8 +4361,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-knowledge",
       "npmName": "dsh-knowledge",
-      "stars": 125,
-      "updatedAt": "2026-12-09T10:32:58Z",
+      "stars": 126,
+      "updatedAt": "2026-12-12T07:49:38Z",
       "license": "AGPL-3.0",
       "topics": [
         "deepseek-harness",
@@ -4383,8 +4383,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/dsh-cuigengji-plugin",
       "npmName": "dsh-cuigengji-plugin",
-      "stars": 122,
-      "updatedAt": "2026-12-07T12:22:45Z",
+      "stars": 124,
+      "updatedAt": "2026-12-12T07:31:46Z",
       "license": "MIT",
       "topics": [
         "cuigengji",
@@ -4406,8 +4406,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/workbuddy-to-dsh",
       "npmName": "workbuddy-to-dsh",
-      "stars": 121,
-      "updatedAt": "2026-12-11T14:18:53Z",
+      "stars": 122,
+      "updatedAt": "2026-12-12T01:46:36Z",
       "license": "MIT",
       "topics": [
         "ai-coding",
@@ -4468,8 +4468,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/%40anionex%2Fdsh-computer-use",
       "npmName": "@anionex/dsh-computer-use",
-      "stars": 117,
-      "updatedAt": "2026-12-11T04:09:05Z",
+      "stars": 118,
+      "updatedAt": "2026-12-12T07:20:14Z",
       "license": "MIT",
       "topics": [
         "accessibility",
@@ -4732,23 +4732,6 @@
       ]
     },
     {
-      "id": "1445751658",
-      "name": "dsh-weread",
-      "fullName": "zhaohongxuan/dsh-weread",
-      "owner": "zhaohongxuan",
-      "description": "微信读书 dsh 插件：书架管理、年度书墙、阅读统计、AI 总结 | DeepSeek Harness plugin for WeChat Reading",
-      "htmlUrl": "https://github.com/zhaohongxuan/dsh-weread",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-weread",
-      "npmName": "dsh-weread",
-      "stars": 109,
-      "updatedAt": "2026-12-08T06:46:00Z",
-      "license": "MIT",
-      "topics": [
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1334813049",
       "name": "dsh-smooth-stream",
       "fullName": "Laplace-bit/dsh-smooth-stream",
@@ -4781,6 +4764,23 @@
         "streaming-markdown",
         "typescript",
         "web-ui"
+      ]
+    },
+    {
+      "id": "1445751658",
+      "name": "dsh-weread",
+      "fullName": "zhaohongxuan/dsh-weread",
+      "owner": "zhaohongxuan",
+      "description": "微信读书 dsh 插件：书架管理、年度书墙、阅读统计、AI 总结 | DeepSeek Harness plugin for WeChat Reading",
+      "htmlUrl": "https://github.com/zhaohongxuan/dsh-weread",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-weread",
+      "npmName": "dsh-weread",
+      "stars": 108,
+      "updatedAt": "2026-12-11T17:35:24Z",
+      "license": "MIT",
+      "topics": [
+        "dsh-plugin"
       ]
     },
     {
@@ -4852,6 +4852,27 @@
       ]
     },
     {
+      "id": "1463871504",
+      "name": "dsh-sweeper",
+      "fullName": "Dushiqi1987/dsh-sweeper",
+      "owner": "Dushiqi1987",
+      "description": "DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only by default, everything removable is restorable.",
+      "htmlUrl": "https://github.com/Dushiqi1987/dsh-sweeper",
+      "homepage": "https://github.com/Dushiqi1987/dsh-sweeper",
+      "npmUrl": "https://www.npmjs.com/package/dsh-sweeper",
+      "npmName": "dsh-sweeper",
+      "stars": 105,
+      "updatedAt": "2026-12-12T02:41:10Z",
+      "license": "MIT",
+      "topics": [
+        "cleanup",
+        "deepseek-harness",
+        "disk-usage",
+        "dsh",
+        "dsh-plugin"
+      ]
+    },
+    {
       "id": "1333682494",
       "name": "dsh-plugin-cc",
       "fullName": "cpj-dev/dsh-plugin-cc",
@@ -4877,27 +4898,6 @@
         "dsh-plugin",
         "dsh-plugins",
         "slash-commands"
-      ]
-    },
-    {
-      "id": "1463871504",
-      "name": "dsh-sweeper",
-      "fullName": "Dushiqi1987/dsh-sweeper",
-      "owner": "Dushiqi1987",
-      "description": "DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only by default, everything removable is restorable.",
-      "htmlUrl": "https://github.com/Dushiqi1987/dsh-sweeper",
-      "homepage": "https://github.com/Dushiqi1987/dsh-sweeper",
-      "npmUrl": "https://www.npmjs.com/package/dsh-sweeper",
-      "npmName": "dsh-sweeper",
-      "stars": 104,
-      "updatedAt": "2026-12-09T10:45:48Z",
-      "license": "MIT",
-      "topics": [
-        "cleanup",
-        "deepseek-harness",
-        "disk-usage",
-        "dsh",
-        "dsh-plugin"
       ]
     },
     {
@@ -5243,25 +5243,6 @@
       ]
     },
     {
-      "id": "1347955066",
-      "name": "dsh-plugin-save-token",
-      "fullName": "vibe-any/dsh-plugin-save-token",
-      "owner": "vibe-any",
-      "description": "A DeepSeek Harness (dsh) dynamic plugin that cuts token cost without cutting model intelligence",
-      "htmlUrl": "https://github.com/vibe-any/dsh-plugin-save-token",
-      "homepage": "https://playwithai.fun",
-      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-save-token",
-      "npmName": "dsh-plugin-save-token",
-      "stars": 98,
-      "updatedAt": "2026-12-11T07:42:01Z",
-      "license": "MIT",
-      "topics": [
-        "agent",
-        "dsh-plugin",
-        "token-optimization"
-      ]
-    },
-    {
       "id": "1417110833",
       "name": "dsh-inject",
       "fullName": "john-walks-slow/dsh-inject",
@@ -5283,6 +5264,25 @@
         "jailbreak",
         "keysmith",
         "prompt-engineering"
+      ]
+    },
+    {
+      "id": "1347955066",
+      "name": "dsh-plugin-save-token",
+      "fullName": "vibe-any/dsh-plugin-save-token",
+      "owner": "vibe-any",
+      "description": "A DeepSeek Harness (dsh) dynamic plugin that cuts token cost without cutting model intelligence",
+      "htmlUrl": "https://github.com/vibe-any/dsh-plugin-save-token",
+      "homepage": "https://playwithai.fun",
+      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-save-token",
+      "npmName": "dsh-plugin-save-token",
+      "stars": 98,
+      "updatedAt": "2026-12-11T07:42:01Z",
+      "license": "MIT",
+      "topics": [
+        "agent",
+        "dsh-plugin",
+        "token-optimization"
       ]
     },
     {
@@ -5365,8 +5365,8 @@
       "homepage": "https://awesome-dsh-plugin.com/plugins/dsh-purge",
       "npmUrl": "https://www.npmjs.com/package/dsh-purge",
       "npmName": "dsh-purge",
-      "stars": 95,
-      "updatedAt": "2026-12-11T10:21:45Z",
+      "stars": 96,
+      "updatedAt": "2026-12-12T03:04:07Z",
       "license": "MIT",
       "topics": [
         "deepseek-harness",
@@ -5396,6 +5396,27 @@
       ]
     },
     {
+      "id": "1433872170",
+      "name": "HookEvo",
+      "fullName": "HuangShengZeBlueSky/HookEvo",
+      "owner": "HuangShengZeBlueSky",
+      "description": "HookEvo evolves coordinated plugins for tool-using agents. Explore the method, four benchmark checkpoints, and reproducible evaluation code.",
+      "htmlUrl": "https://github.com/HuangShengZeBlueSky/HookEvo",
+      "homepage": "https://huangshengzebluesky.github.io/HookEvo/",
+      "npmUrl": "",
+      "npmName": "",
+      "stars": 93,
+      "updatedAt": "2026-12-12T06:08:38Z",
+      "license": "MIT",
+      "topics": [
+        "agent-benchmark",
+        "dsh",
+        "harness",
+        "leaderboard",
+        "plugin-evolution"
+      ]
+    },
+    {
       "id": "1351048507",
       "name": "dsh-project-brain",
       "fullName": "yj-liuzepeng/dsh-project-brain",
@@ -5418,24 +5439,39 @@
       ]
     },
     {
-      "id": "1433872170",
-      "name": "HookEvo",
-      "fullName": "HuangShengZeBlueSky/HookEvo",
-      "owner": "HuangShengZeBlueSky",
-      "description": "HookEvo evolves coordinated plugins for tool-using agents. Explore the method, four benchmark checkpoints, and reproducible evaluation code.",
-      "htmlUrl": "https://github.com/HuangShengZeBlueSky/HookEvo",
-      "homepage": "https://huangshengzebluesky.github.io/HookEvo/",
-      "npmUrl": "",
-      "npmName": "",
+      "id": "1399742055",
+      "name": "dsh-claude-desktop-theme",
+      "fullName": "zkforge/dsh-claude-desktop-theme",
+      "owner": "zkforge",
+      "description": "DSH 桌面端 Claude 风格主题插件",
+      "htmlUrl": "https://github.com/zkforge/dsh-claude-desktop-theme",
+      "homepage": "https://www.npmjs.com/package/dsh-claude-desktop-theme",
+      "npmUrl": "https://www.npmjs.com/package/dsh-claude-desktop-theme",
+      "npmName": "dsh-claude-desktop-theme",
       "stars": 90,
-      "updatedAt": "2026-12-10T16:13:43Z",
-      "license": "MIT",
+      "updatedAt": "2026-12-12T03:29:43Z",
+      "license": "NOASSERTION",
       "topics": [
-        "agent-benchmark",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "cordis-plugin",
+        "dark-mode",
+        "deepseek",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "desktop-theme",
         "dsh",
-        "harness",
-        "leaderboard",
-        "plugin-evolution"
+        "dsh-desktop",
+        "dsh-plugin",
+        "dsh-plugin-market",
+        "dsh-theme",
+        "light-theme",
+        "macos",
+        "skin",
+        "theme",
+        "ui-theme",
+        "windows"
       ]
     },
     {
@@ -5558,27 +5594,6 @@
       ]
     },
     {
-      "id": "1334049596",
-      "name": "blender",
-      "fullName": "CheshireJCat/blender",
-      "owner": "CheshireJCat",
-      "description": "DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows",
-      "htmlUrl": "https://github.com/CheshireJCat/blender",
-      "homepage": "https://www.npmjs.com/package/dsh-blender",
-      "npmUrl": "https://www.npmjs.com/package/dsh-blender",
-      "npmName": "dsh-blender",
-      "stars": 86,
-      "updatedAt": "2026-12-11T14:49:26Z",
-      "license": "MIT",
-      "topics": [
-        "3d-modeling",
-        "agent-skills",
-        "blender",
-        "deepseek-harness",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1378097401",
       "name": "dsh-pet-live2d",
       "fullName": "A8Chann/dsh-pet-live2d",
@@ -5599,6 +5614,27 @@
         "dsh-plugin",
         "live2d",
         "pixijs"
+      ]
+    },
+    {
+      "id": "1334049596",
+      "name": "blender",
+      "fullName": "CheshireJCat/blender",
+      "owner": "CheshireJCat",
+      "description": "DeepSeek Harness plugin for complete Blender 3D modeling, reconstruction, rendering, validation, and export workflows",
+      "htmlUrl": "https://github.com/CheshireJCat/blender",
+      "homepage": "https://www.npmjs.com/package/dsh-blender",
+      "npmUrl": "https://www.npmjs.com/package/dsh-blender",
+      "npmName": "dsh-blender",
+      "stars": 86,
+      "updatedAt": "2026-12-11T14:49:26Z",
+      "license": "MIT",
+      "topics": [
+        "3d-modeling",
+        "agent-skills",
+        "blender",
+        "deepseek-harness",
+        "dsh-plugin"
       ]
     },
     {
@@ -5669,39 +5705,27 @@
       ]
     },
     {
-      "id": "1399742055",
-      "name": "dsh-claude-desktop-theme",
-      "fullName": "zkforge/dsh-claude-desktop-theme",
-      "owner": "zkforge",
-      "description": "DSH 桌面端 Claude 风格主题插件",
-      "htmlUrl": "https://github.com/zkforge/dsh-claude-desktop-theme",
-      "homepage": "https://www.npmjs.com/package/dsh-claude-desktop-theme",
-      "npmUrl": "https://www.npmjs.com/package/dsh-claude-desktop-theme",
-      "npmName": "dsh-claude-desktop-theme",
-      "stars": 85,
-      "updatedAt": "2026-12-11T09:39:10Z",
-      "license": "NOASSERTION",
+      "id": "1335001737",
+      "name": "cordis-rs",
+      "fullName": "dshbox/cordis-rs",
+      "owner": "dshbox",
+      "description": "A typed runtime for long-lived, plugin-oriented Rust applications — lifecycle, exact service placement, typed events, deterministic cleanup, scopes, and isolation.",
+      "htmlUrl": "https://github.com/dshbox/cordis-rs",
+      "homepage": "https://docs.rs/cordis-rs",
+      "npmUrl": "",
+      "npmName": "",
+      "stars": 84,
+      "updatedAt": "2026-12-12T06:02:27Z",
+      "license": "MIT",
       "topics": [
-        "claude",
-        "claude-code",
-        "claude-desktop",
-        "cordis-plugin",
-        "dark-mode",
-        "deepseek",
+        "cordis",
         "deepseek-harness",
-        "deepseek-harness-plugin",
-        "desktop-theme",
-        "dsh",
-        "dsh-desktop",
+        "dependency-injection",
         "dsh-plugin",
-        "dsh-plugin-market",
-        "dsh-theme",
-        "light-theme",
-        "macos",
-        "skin",
-        "theme",
-        "ui-theme",
-        "windows"
+        "events",
+        "plugin-framework",
+        "port",
+        "rust"
       ]
     },
     {
@@ -5763,27 +5787,30 @@
       ]
     },
     {
-      "id": "1335001737",
-      "name": "cordis-rs",
-      "fullName": "dshbox/cordis-rs",
-      "owner": "dshbox",
-      "description": "A typed runtime for long-lived, plugin-oriented Rust applications — lifecycle, exact service placement, typed events, deterministic cleanup, scopes, and isolation.",
-      "htmlUrl": "https://github.com/dshbox/cordis-rs",
-      "homepage": "https://docs.rs/cordis-rs",
-      "npmUrl": "",
-      "npmName": "",
+      "id": "1340497731",
+      "name": "dsh-plugin-xiaomi-mimo-tts",
+      "fullName": "ppy-web/dsh-plugin-xiaomi-mimo-tts",
+      "owner": "ppy-web",
+      "description": "音色工坊 · 给 DSH 换副百变好嗓子！支持小米 MiMo / 豆包 / Breeze / DeepSeek / 本地 MOSS 10+ 语音引擎，流式朗读、实时字幕响应球、多角色录音棚 (/director 有声剧) 及桌宠/听书/QQ Bot/AI Passport 联动",
+      "htmlUrl": "https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts",
+      "homepage": "https://ppy-web.github.io/dsh-plugin-xiaomi-mimo-tts/",
+      "npmUrl": "https://www.npmjs.com/package/dsh-xiaomi-tts",
+      "npmName": "dsh-xiaomi-tts",
       "stars": 82,
-      "updatedAt": "2026-12-07T01:20:13Z",
+      "updatedAt": "2026-12-12T07:14:17Z",
       "license": "MIT",
       "topics": [
-        "cordis",
+        "asr",
+        "audiobook",
         "deepseek-harness",
-        "dependency-injection",
+        "deepseek-harness-plugin",
+        "doubao",
+        "dsh",
         "dsh-plugin",
-        "events",
-        "plugin-framework",
-        "port",
-        "rust"
+        "text-to-speech",
+        "tts",
+        "voice-studio",
+        "xiaomi-mimo-tts"
       ]
     },
     {
@@ -5849,6 +5876,28 @@
       ]
     },
     {
+      "id": "1338654346",
+      "name": "deep-read-summarize",
+      "fullName": "PensiveFei/deep-read-summarize",
+      "owner": "PensiveFei",
+      "description": "DSH 精读插件：书籍精读、论文精读、视频总结、网页摘要 → 结构化 Markdown 读书笔记。English: deep reading & summarization for DSH — books, papers, videos and web pages into structured Markdown notes.",
+      "htmlUrl": "https://github.com/PensiveFei/deep-read-summarize",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/deep-read-summarize",
+      "npmName": "deep-read-summarize",
+      "stars": 81,
+      "updatedAt": "2026-12-09T11:49:27Z",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "content-summarization",
+        "deepseek",
+        "dsh-plugin",
+        "pipeline",
+        "workflow"
+      ]
+    },
+    {
       "id": "1335718387",
       "name": "dsh-quant",
       "fullName": "pengpengyi92/dsh-quant",
@@ -5897,28 +5946,6 @@
       ]
     },
     {
-      "id": "1338654346",
-      "name": "deep-read-summarize",
-      "fullName": "PensiveFei/deep-read-summarize",
-      "owner": "PensiveFei",
-      "description": "DSH 精读插件：书籍精读、论文精读、视频总结、网页摘要 → 结构化 Markdown 读书笔记。English: deep reading & summarization for DSH — books, papers, videos and web pages into structured Markdown notes.",
-      "htmlUrl": "https://github.com/PensiveFei/deep-read-summarize",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/deep-read-summarize",
-      "npmName": "deep-read-summarize",
-      "stars": 81,
-      "updatedAt": "2026-12-09T11:49:27Z",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "content-summarization",
-        "deepseek",
-        "dsh-plugin",
-        "pipeline",
-        "workflow"
-      ]
-    },
-    {
       "id": "1335490343",
       "name": "dockyard-dsh",
       "fullName": "AITabby/dockyard-dsh",
@@ -5944,30 +5971,20 @@
       ]
     },
     {
-      "id": "1340497731",
-      "name": "dsh-plugin-xiaomi-mimo-tts",
-      "fullName": "ppy-web/dsh-plugin-xiaomi-mimo-tts",
-      "owner": "ppy-web",
-      "description": "音色工坊 · 给 DSH 换副百变好嗓子！支持小米 MiMo / 豆包 / Breeze / DeepSeek / 本地 MOSS 10+ 语音引擎，流式朗读、实时字幕响应球、多角色录音棚 (/director 有声剧) 及桌宠/听书/QQ Bot/AI Passport 联动",
-      "htmlUrl": "https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts",
-      "homepage": "https://ppy-web.github.io/dsh-plugin-xiaomi-mimo-tts/",
-      "npmUrl": "https://www.npmjs.com/package/dsh-xiaomi-tts",
-      "npmName": "dsh-xiaomi-tts",
+      "id": "1338367781",
+      "name": "dsh-web-startup-auth",
+      "fullName": "GDWhisper/dsh-web-startup-auth",
+      "owner": "GDWhisper",
+      "description": "DSH（DeepSeek Harness）远程 Web 启动 + 用户名/密码认证插件。 |  DeepSeek Harness Remote‑Web‑Launch Plugin with Username/Password Auth",
+      "htmlUrl": "https://github.com/GDWhisper/dsh-web-startup-auth",
+      "homepage": "https://www.npmjs.com/package/dsh-web-startup-auth",
+      "npmUrl": "https://www.npmjs.com/package/dsh-web-startup-auth",
+      "npmName": "dsh-web-startup-auth",
       "stars": 79,
-      "updatedAt": "2026-12-11T10:49:45Z",
+      "updatedAt": "2026-12-04T02:54:28Z",
       "license": "MIT",
       "topics": [
-        "asr",
-        "audiobook",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "doubao",
-        "dsh",
-        "dsh-plugin",
-        "text-to-speech",
-        "tts",
-        "voice-studio",
-        "xiaomi-mimo-tts"
+        "dsh-plugin"
       ]
     },
     {
@@ -5993,20 +6010,24 @@
       ]
     },
     {
-      "id": "1338367781",
-      "name": "dsh-web-startup-auth",
-      "fullName": "GDWhisper/dsh-web-startup-auth",
-      "owner": "GDWhisper",
-      "description": "DSH（DeepSeek Harness）远程 Web 启动 + 用户名/密码认证插件。 |  DeepSeek Harness Remote‑Web‑Launch Plugin with Username/Password Auth",
-      "htmlUrl": "https://github.com/GDWhisper/dsh-web-startup-auth",
-      "homepage": "https://www.npmjs.com/package/dsh-web-startup-auth",
-      "npmUrl": "https://www.npmjs.com/package/dsh-web-startup-auth",
-      "npmName": "dsh-web-startup-auth",
+      "id": "1383592161",
+      "name": "dsh-pet",
+      "fullName": "zhu1090093659/dsh-pet",
+      "owner": "zhu1090093659",
+      "description": "Multi-pet companion plugin for the DSH Web GUI: a registry-driven floating pet that reacts to model activity, with per-pet naming, petting/feeding interactions and an affinity score.",
+      "htmlUrl": "https://github.com/zhu1090093659/dsh-pet",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/%40linxin666%2Fdsh-pet",
+      "npmName": "@linxin666/dsh-pet",
       "stars": 79,
-      "updatedAt": "2026-12-04T02:54:28Z",
-      "license": "MIT",
+      "updatedAt": "2026-12-11T22:51:13Z",
+      "license": "Apache-2.0",
       "topics": [
-        "dsh-plugin"
+        "deepseek-harness",
+        "dsh",
+        "dsh-web",
+        "pet",
+        "plugin"
       ]
     },
     {
@@ -6117,27 +6138,6 @@
         "deepseek-harness",
         "dsh",
         "dsh-plugin"
-      ]
-    },
-    {
-      "id": "1383592161",
-      "name": "dsh-pet",
-      "fullName": "zhu1090093659/dsh-pet",
-      "owner": "zhu1090093659",
-      "description": "Multi-pet companion plugin for the DSH Web GUI: a registry-driven floating pet that reacts to model activity, with per-pet naming, petting/feeding interactions and an affinity score.",
-      "htmlUrl": "https://github.com/zhu1090093659/dsh-pet",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/%40linxin666%2Fdsh-pet",
-      "npmName": "@linxin666/dsh-pet",
-      "stars": 78,
-      "updatedAt": "2026-12-08T02:10:16Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-web",
-        "pet",
-        "plugin"
       ]
     },
     {
@@ -6280,6 +6280,36 @@
       ]
     },
     {
+      "id": "1382064515",
+      "name": "dsh-browser-cdp",
+      "fullName": "drscrewdriver/dsh-browser-cdp",
+      "owner": "drscrewdriver",
+      "description": "多环境支持DSH 浏览器插件：让 Agent 通过 CDP 接入真实 Chrome edge ego-lite browser tabbit —— 远程目标序列与激活、实时视频/截图回传、登录导入。Remote-CDP agent browser for DeepSeek Harness.",
+      "htmlUrl": "https://github.com/drscrewdriver/dsh-browser-cdp",
+      "homepage": "https://www.npmjs.com/package/dsh-browser-cdp",
+      "npmUrl": "https://www.npmjs.com/package/dsh-browser-cdp",
+      "npmName": "dsh-browser-cdp",
+      "stars": 74,
+      "updatedAt": "2026-12-11T19:00:30Z",
+      "license": "MIT",
+      "topics": [
+        "agent-browser",
+        "ai-agent",
+        "browser-automation",
+        "cdp",
+        "chrome-devtools-protocol",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-bundle",
+        "dsh-plugin",
+        "headless-browser",
+        "plugin",
+        "screencast",
+        "typescript"
+      ]
+    },
+    {
       "id": "1333502746",
       "name": "DeepSeek-Harness-Video-Director",
       "fullName": "chiphoton/DeepSeek-Harness-Video-Director",
@@ -6376,64 +6406,6 @@
       ]
     },
     {
-      "id": "1339672104",
-      "name": "dsh-fund-research",
-      "fullName": "PerryLink/dsh-fund-research",
-      "owner": "PerryLink",
-      "description": "Deterministic research reports for Chinese public mutual funds, as a DeepSeek Harness plugin: one fund code in, a versioned Markdown report out, with performance decomposition, holdings penetration, style attribution and explicit data-gap declarations. Metrics are computed in code, not by the model.",
-      "htmlUrl": "https://github.com/PerryLink/dsh-fund-research",
-      "homepage": "https://www.npmjs.com/package/dsh-fund-research",
-      "npmUrl": "https://www.npmjs.com/package/dsh-fund-research",
-      "npmName": "dsh-fund-research",
-      "stars": 73,
-      "updatedAt": "2026-11-23T09:17:48Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "ai-agent",
-        "ai-agents",
-        "cordis",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "finance",
-        "fund-research",
-        "investment-research",
-        "mutual-fund",
-        "research-report",
-        "workflow-automation"
-      ]
-    },
-    {
-      "id": "1382064515",
-      "name": "dsh-browser-cdp",
-      "fullName": "drscrewdriver/dsh-browser-cdp",
-      "owner": "drscrewdriver",
-      "description": "多环境支持DSH 浏览器插件：让 Agent 通过 CDP 接入真实 Chrome edge ego-lite browser tabbit —— 远程目标序列与激活、实时视频/截图回传、登录导入。Remote-CDP agent browser for DeepSeek Harness.",
-      "htmlUrl": "https://github.com/drscrewdriver/dsh-browser-cdp",
-      "homepage": "https://www.npmjs.com/package/dsh-browser-cdp",
-      "npmUrl": "https://www.npmjs.com/package/dsh-browser-cdp",
-      "npmName": "dsh-browser-cdp",
-      "stars": 73,
-      "updatedAt": "2026-12-11T02:19:08Z",
-      "license": "MIT",
-      "topics": [
-        "agent-browser",
-        "ai-agent",
-        "browser-automation",
-        "cdp",
-        "chrome-devtools-protocol",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-bundle",
-        "dsh-plugin",
-        "headless-browser",
-        "plugin",
-        "screencast",
-        "typescript"
-      ]
-    },
-    {
       "id": "1335046216",
       "name": "dsh-plugin-kit",
       "fullName": "hyzyn/dsh-plugin-kit",
@@ -6490,42 +6462,6 @@
       ]
     },
     {
-      "id": "1457403444",
-      "name": "teamlead",
-      "fullName": "LittleChenLiya/teamlead",
-      "owner": "LittleChenLiya",
-      "description": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
-      "htmlUrl": "https://github.com/LittleChenLiya/teamlead",
-      "homepage": "https://www.npmjs.com/package/@xiangyixie/teamlead",
-      "npmUrl": "https://www.npmjs.com/package/%40xiangyixie%2Fteamlead",
-      "npmName": "@xiangyixie/teamlead",
-      "stars": 72,
-      "updatedAt": "2026-12-11T04:03:18Z",
-      "license": "MIT",
-      "topics": [
-        "agent",
-        "agent-orchestration",
-        "ai-agent",
-        "autonomous-agent",
-        "claude-code",
-        "cli",
-        "codebase-knowledge",
-        "coding-agent",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh",
-        "dsh-plugin",
-        "llm",
-        "long-running",
-        "mcp",
-        "mcp-server",
-        "multi-agent",
-        "persistent-memory",
-        "session-management",
-        "superagent"
-      ]
-    },
-    {
       "id": "1314502072",
       "name": "huaweicloud-devkit",
       "fullName": "huaweicloud/huaweicloud-devkit",
@@ -6535,8 +6471,8 @@
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/huaweicloud-devkit",
       "npmName": "huaweicloud-devkit",
-      "stars": 71,
-      "updatedAt": "2026-11-29T03:02:20Z",
+      "stars": 72,
+      "updatedAt": "2026-12-12T02:43:58Z",
       "license": "Apache-2.0",
       "topics": [
         "ai-coding",
@@ -6554,6 +6490,34 @@
         "plugins",
         "sdk",
         "terraform"
+      ]
+    },
+    {
+      "id": "1339672104",
+      "name": "dsh-fund-research",
+      "fullName": "PerryLink/dsh-fund-research",
+      "owner": "PerryLink",
+      "description": "Deterministic research reports for Chinese public mutual funds, as a DeepSeek Harness plugin: one fund code in, a versioned Markdown report out, with performance decomposition, holdings penetration, style attribution and explicit data-gap declarations. Metrics are computed in code, not by the model.",
+      "htmlUrl": "https://github.com/PerryLink/dsh-fund-research",
+      "homepage": "https://www.npmjs.com/package/dsh-fund-research",
+      "npmUrl": "https://www.npmjs.com/package/dsh-fund-research",
+      "npmName": "dsh-fund-research",
+      "stars": 72,
+      "updatedAt": "2026-12-12T06:58:09Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "finance",
+        "fund-research",
+        "investment-research",
+        "mutual-fund",
+        "research-report",
+        "workflow-automation"
       ]
     },
     {
@@ -6587,6 +6551,42 @@
       ]
     },
     {
+      "id": "1457403444",
+      "name": "teamlead",
+      "fullName": "LittleChenLiya/teamlead",
+      "owner": "LittleChenLiya",
+      "description": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
+      "htmlUrl": "https://github.com/LittleChenLiya/teamlead",
+      "homepage": "https://www.npmjs.com/package/@xiangyixie/teamlead",
+      "npmUrl": "https://www.npmjs.com/package/%40xiangyixie%2Fteamlead",
+      "npmName": "@xiangyixie/teamlead",
+      "stars": 71,
+      "updatedAt": "2026-12-12T06:02:39Z",
+      "license": "MIT",
+      "topics": [
+        "agent",
+        "agent-orchestration",
+        "ai-agent",
+        "autonomous-agent",
+        "claude-code",
+        "cli",
+        "codebase-knowledge",
+        "coding-agent",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "llm",
+        "long-running",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "persistent-memory",
+        "session-management",
+        "superagent"
+      ]
+    },
+    {
       "id": "1373309426",
       "name": "dsh-paper-reader",
       "fullName": "GGboya/dsh-paper-reader",
@@ -6613,29 +6613,6 @@
         "pdf-reader",
         "rag",
         "research-paper"
-      ]
-    },
-    {
-      "id": "1429598927",
-      "name": "dsh-pstack",
-      "fullName": "l246804/dsh-pstack",
-      "owner": "l246804",
-      "description": "pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins.",
-      "htmlUrl": "https://github.com/l246804/dsh-pstack",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-pstack",
-      "npmName": "dsh-pstack",
-      "stars": 70,
-      "updatedAt": "2026-12-11T09:37:09Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-pstack",
-        "pstack",
-        "workflow"
       ]
     },
     {
@@ -6685,6 +6662,29 @@
         "dsh-plugin",
         "edge-extension",
         "playwright"
+      ]
+    },
+    {
+      "id": "1429598927",
+      "name": "dsh-pstack",
+      "fullName": "l246804/dsh-pstack",
+      "owner": "l246804",
+      "description": "pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins.",
+      "htmlUrl": "https://github.com/l246804/dsh-pstack",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-pstack",
+      "npmName": "dsh-pstack",
+      "stars": 70,
+      "updatedAt": "2026-12-11T09:37:09Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-pstack",
+        "pstack",
+        "workflow"
       ]
     },
     {
@@ -6747,29 +6747,25 @@
       ]
     },
     {
-      "id": "1334682582",
-      "name": "dsh-bottom-info-bar",
-      "fullName": "songoao25/dsh-bottom-info-bar",
-      "owner": "songoao25",
-      "description": "DeepSeek Harness (DSH) plugin: replaces the stats row under the composer with provider and model, balance or subscription quota, peak/off-peak pricing, and session spend.",
-      "htmlUrl": "https://github.com/songoao25/dsh-bottom-info-bar",
+      "id": "1334533434",
+      "name": "dsh-any-background",
+      "fullName": "Tkingxiao/dsh-any-background",
+      "owner": "Tkingxiao",
+      "description": "Deepseek Harness 自定义主题插件，支持自定义图片/视频壁纸，对话框，侧边栏等透明度模糊度调整，全局主题色的色轮调整插件",
+      "htmlUrl": "https://github.com/Tkingxiao/dsh-any-background",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-bottom-info-bar",
-      "npmName": "dsh-bottom-info-bar",
+      "npmUrl": "https://www.npmjs.com/package/dsh-any-background",
+      "npmName": "dsh-any-background",
       "stars": 67,
-      "updatedAt": "2026-12-10T12:03:52Z",
+      "updatedAt": "2026-12-11T13:09:55Z",
       "license": "MIT",
       "topics": [
-        "awesome-dsh-plugin",
-        "balance",
+        "deepseek",
         "deepseek-harness",
-        "deepseekharness",
         "dsh",
+        "dsh-better-sidebar",
         "dsh-plugin",
-        "dsh-plugins",
-        "plugin",
-        "usage-tracking",
-        "web"
+        "plugin"
       ]
     },
     {
@@ -6803,25 +6799,29 @@
       ]
     },
     {
-      "id": "1334533434",
-      "name": "dsh-any-background",
-      "fullName": "Tkingxiao/dsh-any-background",
-      "owner": "Tkingxiao",
-      "description": "Deepseek Harness 自定义主题插件，支持自定义图片/视频壁纸，对话框，侧边栏等透明度模糊度调整，全局主题色的色轮调整插件",
-      "htmlUrl": "https://github.com/Tkingxiao/dsh-any-background",
+      "id": "1334682582",
+      "name": "dsh-bottom-info-bar",
+      "fullName": "songoao25/dsh-bottom-info-bar",
+      "owner": "songoao25",
+      "description": "DeepSeek Harness (DSH) plugin: replaces the stats row under the composer with provider and model, balance or subscription quota, peak/off-peak pricing, and session spend.",
+      "htmlUrl": "https://github.com/songoao25/dsh-bottom-info-bar",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-any-background",
-      "npmName": "dsh-any-background",
+      "npmUrl": "https://www.npmjs.com/package/dsh-bottom-info-bar",
+      "npmName": "dsh-bottom-info-bar",
       "stars": 67,
-      "updatedAt": "2026-12-11T13:09:55Z",
+      "updatedAt": "2026-12-10T12:03:52Z",
       "license": "MIT",
       "topics": [
-        "deepseek",
+        "awesome-dsh-plugin",
+        "balance",
         "deepseek-harness",
+        "deepseekharness",
         "dsh",
-        "dsh-better-sidebar",
         "dsh-plugin",
-        "plugin"
+        "dsh-plugins",
+        "plugin",
+        "usage-tracking",
+        "web"
       ]
     },
     {
@@ -7010,6 +7010,59 @@
       ]
     },
     {
+      "id": "1334303936",
+      "name": "godot-bridge",
+      "fullName": "Smalldy/godot-bridge",
+      "owner": "Smalldy",
+      "description": "DSH (DeepSeek Harness) plugin that launches and drives a running Godot 4.x game through its in-game TCP interaction server — replaces the godot-mcp MCP server with native agent tools.",
+      "htmlUrl": "https://github.com/Smalldy/godot-bridge",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/godot-bridge",
+      "npmName": "godot-bridge",
+      "stars": 64,
+      "updatedAt": "2026-12-11T21:02:50Z",
+      "license": "MIT",
+      "topics": [
+        "agent-tools",
+        "ai-agent",
+        "automation",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "game-development",
+        "godot",
+        "godot-engine",
+        "godot-plugin",
+        "mcp"
+      ]
+    },
+    {
+      "id": "1366449702",
+      "name": "dsh-novel-forge",
+      "fullName": "huangziyuan-general/dsh-novel-forge",
+      "owner": "huangziyuan-general",
+      "description": "AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).",
+      "htmlUrl": "https://github.com/huangziyuan-general/dsh-novel-forge",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-novel-forge",
+      "npmName": "dsh-novel-forge",
+      "stars": 64,
+      "updatedAt": "2026-12-12T07:50:59Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-writing",
+        "chinese",
+        "deepseek",
+        "dsh-plugin",
+        "guardrails",
+        "mcp-server",
+        "novel",
+        "novel-writing",
+        "writing-tools",
+        "xiaoshuo"
+      ]
+    },
+    {
       "id": "1336817611",
       "name": "dsh-timeline",
       "fullName": "houyanchao/dsh-timeline",
@@ -7028,6 +7081,28 @@
         "deepseek-harness-plugin",
         "dsh",
         "dsh-plugin"
+      ]
+    },
+    {
+      "id": "1333700083",
+      "name": "dsh-lark",
+      "fullName": "omdsh-dev/dsh-lark",
+      "owner": "omdsh-dev",
+      "description": "Lark/Feishu IM bot channel for DeepSeek Harness | 飞书 DeepSeek Harness （DSH）插件",
+      "htmlUrl": "https://github.com/omdsh-dev/dsh-lark",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-lark-channel",
+      "npmName": "dsh-lark-channel",
+      "stars": 63,
+      "updatedAt": "2026-12-06T02:41:59Z",
+      "license": "BSD-3-Clause",
+      "topics": [
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "feishu",
+        "lark"
       ]
     },
     {
@@ -7055,28 +7130,6 @@
       ]
     },
     {
-      "id": "1333700083",
-      "name": "dsh-lark",
-      "fullName": "omdsh-dev/dsh-lark",
-      "owner": "omdsh-dev",
-      "description": "Lark/Feishu IM bot channel for DeepSeek Harness | 飞书 DeepSeek Harness （DSH）插件",
-      "htmlUrl": "https://github.com/omdsh-dev/dsh-lark",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-lark-channel",
-      "npmName": "dsh-lark-channel",
-      "stars": 63,
-      "updatedAt": "2026-12-06T02:41:59Z",
-      "license": "BSD-3-Clause",
-      "topics": [
-        "cordis",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "feishu",
-        "lark"
-      ]
-    },
-    {
       "id": "1335654115",
       "name": "dsh-desktop-hub",
       "fullName": "FlashingChen/dsh-desktop-hub",
@@ -7097,33 +7150,6 @@
         "dsh-plugins",
         "electron",
         "typescript"
-      ]
-    },
-    {
-      "id": "1334303936",
-      "name": "godot-bridge",
-      "fullName": "Smalldy/godot-bridge",
-      "owner": "Smalldy",
-      "description": "DSH (DeepSeek Harness) plugin that launches and drives a running Godot 4.x game through its in-game TCP interaction server — replaces the godot-mcp MCP server with native agent tools.",
-      "htmlUrl": "https://github.com/Smalldy/godot-bridge",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/godot-bridge",
-      "npmName": "godot-bridge",
-      "stars": 63,
-      "updatedAt": "2026-12-04T18:15:31Z",
-      "license": "MIT",
-      "topics": [
-        "agent-tools",
-        "ai-agent",
-        "automation",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "game-development",
-        "godot",
-        "godot-engine",
-        "godot-plugin",
-        "mcp"
       ]
     },
     {
@@ -7229,29 +7255,34 @@
       ]
     },
     {
-      "id": "1366449702",
-      "name": "dsh-novel-forge",
-      "fullName": "huangziyuan-general/dsh-novel-forge",
-      "owner": "huangziyuan-general",
-      "description": "AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).",
-      "htmlUrl": "https://github.com/huangziyuan-general/dsh-novel-forge",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-novel-forge",
-      "npmName": "dsh-novel-forge",
+      "id": "1335235250",
+      "name": "dsh-market-pro",
+      "fullName": "bruc3van/dsh-market-pro",
+      "owner": "bruc3van",
+      "description": "DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、100 精选技能与 200 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin market (plugins, skills & MCP) for DeepSeek Harness.",
+      "htmlUrl": "https://github.com/bruc3van/dsh-market-pro",
+      "homepage": "https://dsh-market-pro.com",
+      "npmUrl": "https://www.npmjs.com/package/dsh-market-pro",
+      "npmName": "dsh-market-pro",
       "stars": 62,
-      "updatedAt": "2026-12-11T07:50:21Z",
-      "license": "Apache-2.0",
+      "updatedAt": "2026-12-12T06:58:15Z",
+      "license": "MIT",
       "topics": [
-        "ai-writing",
-        "chinese",
+        "agent-skills",
+        "ai-agent",
         "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-market",
+        "dsh-market-pro",
         "dsh-plugin",
-        "guardrails",
+        "dsh-plugin-market",
+        "marketplace",
+        "mcp",
         "mcp-server",
-        "novel",
-        "novel-writing",
-        "writing-tools",
-        "xiaoshuo"
+        "plugin-market",
+        "plugin-marketplace",
+        "skills"
       ]
     },
     {
@@ -7280,6 +7311,29 @@
       ]
     },
     {
+      "id": "1335780030",
+      "name": "dsh-sandbox-escalation-fix",
+      "fullName": "HakureiMonika/dsh-sandbox-escalation-fix",
+      "owner": "HakureiMonika",
+      "description": "Session-aware sandbox escalation compatibility plugin for DeepSeek Harness/DSH第三方模型会话沙箱升级兼容插件",
+      "htmlUrl": "https://github.com/HakureiMonika/dsh-sandbox-escalation-fix",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-sandbox-escalation-fix",
+      "npmName": "dsh-sandbox-escalation-fix",
+      "stars": 61,
+      "updatedAt": "2026-12-10T08:55:01Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "deepseek-harness-plugins",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "sandbox-escalation"
+      ]
+    },
+    {
       "id": "1343674616",
       "name": "dsh-gitbash-shell",
       "fullName": "KannaKuron/dsh-gitbash-shell",
@@ -7302,29 +7356,6 @@
         "git-bash",
         "shell",
         "windows"
-      ]
-    },
-    {
-      "id": "1335780030",
-      "name": "dsh-sandbox-escalation-fix",
-      "fullName": "HakureiMonika/dsh-sandbox-escalation-fix",
-      "owner": "HakureiMonika",
-      "description": "Session-aware sandbox escalation compatibility plugin for DeepSeek Harness/DSH第三方模型会话沙箱升级兼容插件",
-      "htmlUrl": "https://github.com/HakureiMonika/dsh-sandbox-escalation-fix",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-sandbox-escalation-fix",
-      "npmName": "dsh-sandbox-escalation-fix",
-      "stars": 61,
-      "updatedAt": "2026-12-10T08:55:01Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "deepseek-harness-plugins",
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "sandbox-escalation"
       ]
     },
     {
@@ -7369,32 +7400,6 @@
       ]
     },
     {
-      "id": "1338566237",
-      "name": "garmin-connect-plugin-for-dsh",
-      "fullName": "Likenttt/garmin-connect-plugin-for-dsh",
-      "owner": "Likenttt",
-      "description": "A TypeScript-based Garmin Connect plugin and MCP server with secure browser-based MFA, built for DeepSeek Harness and designed to work with other AI agents.",
-      "htmlUrl": "https://github.com/Likenttt/garmin-connect-plugin-for-dsh",
-      "homepage": "https://gc.li2niu.com",
-      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-garmin-connect",
-      "npmName": "dsh-plugin-garmin-connect",
-      "stars": 60,
-      "updatedAt": "2026-12-08T23:28:13Z",
-      "license": "MIT",
-      "topics": [
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin",
-        "workbuddy",
-        "zcode-plugin"
-      ]
-    },
-    {
       "id": "1439981016",
       "name": "dsh-submodel",
       "fullName": "angel291592/dsh-submodel",
@@ -7423,6 +7428,32 @@
         "multi-model",
         "subagent",
         "token-optimization"
+      ]
+    },
+    {
+      "id": "1338566237",
+      "name": "garmin-connect-plugin-for-dsh",
+      "fullName": "Likenttt/garmin-connect-plugin-for-dsh",
+      "owner": "Likenttt",
+      "description": "A TypeScript-based Garmin Connect plugin and MCP server with secure browser-based MFA, built for DeepSeek Harness and designed to work with other AI agents.",
+      "htmlUrl": "https://github.com/Likenttt/garmin-connect-plugin-for-dsh",
+      "homepage": "https://gc.li2niu.com",
+      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-garmin-connect",
+      "npmName": "dsh-plugin-garmin-connect",
+      "stars": 60,
+      "updatedAt": "2026-12-08T23:28:13Z",
+      "license": "MIT",
+      "topics": [
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "workbuddy",
+        "zcode-plugin"
       ]
     },
     {
@@ -7617,6 +7648,34 @@
       ]
     },
     {
+      "id": "1387190592",
+      "name": "dsh-workbuddy-bridge",
+      "fullName": "dsh-plugin-lab/dsh-workbuddy-bridge",
+      "owner": "dsh-plugin-lab",
+      "description": "DSH 插件：把 WorkBuddy 桌面 App 里的模型接入 DeepSeek Harness，零配置直接用。（原生嵌入\"插件-插件配置页\"）",
+      "htmlUrl": "https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge",
+      "homepage": "https://www.npmjs.com/package/dsh-workbuddy-bridge",
+      "npmUrl": "https://www.npmjs.com/package/dsh-workbuddy-bridge",
+      "npmName": "dsh-workbuddy-bridge",
+      "stars": 58,
+      "updatedAt": "2026-12-11T16:53:56Z",
+      "license": "MIT",
+      "topics": [
+        "agent-harness",
+        "ai",
+        "ai-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "llm",
+        "models",
+        "plugin",
+        "typescript",
+        "workbuddy"
+      ]
+    },
+    {
       "id": "1335203486",
       "name": "dsh-origin-plugin",
       "fullName": "Fantasality/dsh-origin-plugin",
@@ -7666,34 +7725,6 @@
       ]
     },
     {
-      "id": "1387190592",
-      "name": "dsh-workbuddy-bridge",
-      "fullName": "dsh-plugin-lab/dsh-workbuddy-bridge",
-      "owner": "dsh-plugin-lab",
-      "description": "DSH 插件：把 WorkBuddy 桌面 App 里的模型接入 DeepSeek Harness，零配置直接用。（原生嵌入\"插件-插件配置页\"）",
-      "htmlUrl": "https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge",
-      "homepage": "https://www.npmjs.com/package/dsh-workbuddy-bridge",
-      "npmUrl": "https://www.npmjs.com/package/dsh-workbuddy-bridge",
-      "npmName": "dsh-workbuddy-bridge",
-      "stars": 57,
-      "updatedAt": "2026-12-11T14:18:52Z",
-      "license": "MIT",
-      "topics": [
-        "agent-harness",
-        "ai",
-        "ai-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "llm",
-        "models",
-        "plugin",
-        "typescript",
-        "workbuddy"
-      ]
-    },
-    {
       "id": "1334434866",
       "name": "dsh-recall-plugin",
       "fullName": "limbo947/dsh-recall-plugin",
@@ -7731,37 +7762,6 @@
       "topics": [
         "dsh",
         "dsh-plugin"
-      ]
-    },
-    {
-      "id": "1335235250",
-      "name": "dsh-market-pro",
-      "fullName": "bruc3van/dsh-market-pro",
-      "owner": "bruc3van",
-      "description": "DSH（DeepSeek Harness）AI 原生插件市场：30,000+ 核实插件、100 精选技能与 200 精选 MCP，内置 /market-pro AI 选型与安全审查。Agent-native DSH plugin market (plugins, skills & MCP) for DeepSeek Harness.",
-      "htmlUrl": "https://github.com/bruc3van/dsh-market-pro",
-      "homepage": "https://dsh-market-pro.com",
-      "npmUrl": "https://www.npmjs.com/package/dsh-market-pro",
-      "npmName": "dsh-market-pro",
-      "stars": 57,
-      "updatedAt": "2026-12-11T14:27:56Z",
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-market",
-        "dsh-market-pro",
-        "dsh-plugin",
-        "dsh-plugin-market",
-        "marketplace",
-        "mcp",
-        "mcp-server",
-        "plugin-market",
-        "plugin-marketplace",
-        "skills"
       ]
     },
     {
@@ -7945,6 +7945,30 @@
       ]
     },
     {
+      "id": "1351219783",
+      "name": "dsh-better-workspace",
+      "fullName": "KannaKuron/dsh-better-workspace",
+      "owner": "KannaKuron",
+      "description": "DSH web plugin: a hierarchical workspace tree for the sidebar — titles containing / group into virtual folders; the add-workspace flow gains a parent-group popup",
+      "htmlUrl": "https://github.com/KannaKuron/dsh-better-workspace",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-better-workspace",
+      "npmName": "dsh-better-workspace",
+      "stars": 54,
+      "updatedAt": "2026-12-12T03:59:23Z",
+      "license": "MIT",
+      "topics": [
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "sidebar",
+        "tree",
+        "workspace"
+      ]
+    },
+    {
       "id": "1335596223",
       "name": "dsh-plugins",
       "fullName": "Ephemeral-AI-Lab/dsh-plugins",
@@ -7958,28 +7982,6 @@
       "updatedAt": "2026-10-29T07:03:04Z",
       "license": "MIT",
       "topics": [
-        "dsh-plugin",
-        "dsh-plugin-market",
-        "dsh-plugins"
-      ]
-    },
-    {
-      "id": "1340230123",
-      "name": "dsh-cad",
-      "fullName": "LAU-MARS/dsh-cad",
-      "owner": "LAU-MARS",
-      "description": "deepseek harness 2D and 3D CAD plugin",
-      "htmlUrl": "https://github.com/LAU-MARS/dsh-cad",
-      "homepage": "https://lau-mars.github.io/dsh-cad/",
-      "npmUrl": "https://www.npmjs.com/package/dsh-cad",
-      "npmName": "dsh-cad",
-      "stars": 54,
-      "updatedAt": "2026-12-07T05:56:10Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "agentic-ai",
-        "cad",
-        "dsh",
         "dsh-plugin",
         "dsh-plugin-market",
         "dsh-plugins"
@@ -8008,6 +8010,29 @@
         "storyboard",
         "text-to-video",
         "video-editing"
+      ]
+    },
+    {
+      "id": "1426594254",
+      "name": "dafayu-pixiv-duty",
+      "fullName": "kuroshio4396/dafayu-pixiv-duty",
+      "owner": "kuroshio4396",
+      "description": "大肥鱼自动刷Pixiv｜DSH 插件：按你的口味刷 Pixiv，把插画 / 漫画 / 中文小说挑出来存到本地；标签先筛、再读图读正文确认",
+      "htmlUrl": "https://github.com/kuroshio4396/dafayu-pixiv-duty",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-pixiv-scroll",
+      "npmName": "dsh-pixiv-scroll",
+      "stars": 54,
+      "updatedAt": "2026-12-12T05:51:28Z",
+      "license": "NOASSERTION",
+      "topics": [
+        "archive",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "novel",
+        "pixiv",
+        "pixiv-api"
       ]
     },
     {
@@ -8089,29 +8114,6 @@
       ]
     },
     {
-      "id": "1401334465",
-      "name": "dsh-computer-use",
-      "fullName": "copylee711/dsh-computer-use",
-      "owner": "copylee711",
-      "description": "DeepSeek Harness 的 Windows 电脑控制插件：可以和你在屏幕上圈画协作，也可以完全在后台干活。四档工作模式；网页走后台标签页（AI 自带浏览器或一键扩展接入你的 Chrome/Edge），桌面程序跑在隐藏后台桌面，不抢鼠标键盘和前台。UIA 语义操控、OCR、Set-of-Marks、批量宏与应用技能，密码框硬保护。",
-      "htmlUrl": "https://github.com/copylee711/dsh-computer-use",
-      "homepage": "https://www.npmjs.com/package/@copylee/dsh-computer-use",
-      "npmUrl": "https://www.npmjs.com/package/%40copylee%2Fdsh-computer-use",
-      "npmName": "@copylee/dsh-computer-use",
-      "stars": 54,
-      "updatedAt": "2026-12-10T14:05:42Z",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "computer-use",
-        "deepseek-harness",
-        "desktop-automation",
-        "dsh-plugin",
-        "ui-automation",
-        "windows-automation"
-      ]
-    },
-    {
       "id": "1423152787",
       "name": "dsh-startup-screen",
       "fullName": "QIFANAI/dsh-startup-screen",
@@ -8180,26 +8182,69 @@
       ]
     },
     {
-      "id": "1426594254",
-      "name": "dafayu-pixiv-duty",
-      "fullName": "kuroshio4396/dafayu-pixiv-duty",
-      "owner": "kuroshio4396",
-      "description": "大肥鱼自动刷Pixiv｜DSH 插件：按你的口味刷 Pixiv，把插画 / 漫画 / 中文小说挑出来存到本地；标签先筛、再读图读正文确认",
-      "htmlUrl": "https://github.com/kuroshio4396/dafayu-pixiv-duty",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-pixiv-scroll",
-      "npmName": "dsh-pixiv-scroll",
+      "id": "1335314049",
+      "name": "DSH-Think-zh",
+      "fullName": "Len7183/DSH-Think-zh",
+      "owner": "Len7183",
+      "description": "DSH插件「DSH-Think-zh」 ：为利于中文使用者阅读推理过程、复核结论；在设置添加切换模型思考语言档位[简体中文/默认英文]；回复语言跟随提问语言，代码与标识符保持原文。",
+      "htmlUrl": "https://github.com/Len7183/DSH-Think-zh",
+      "homepage": "https://DeepSeek.com/harness/",
+      "npmUrl": "https://www.npmjs.com/package/dsh-think-zh",
+      "npmName": "dsh-think-zh",
       "stars": 53,
-      "updatedAt": "2026-12-09T09:16:32Z",
-      "license": "NOASSERTION",
+      "updatedAt": "2026-12-12T07:16:24Z",
+      "license": "MIT",
       "topics": [
-        "archive",
-        "deepseek-harness",
+        "dsh-plugin",
+        "dsh-plugin-desktop",
+        "dsh-plugin-market",
+        "dsh-plugins",
+        "dsh-plugins-terminal"
+      ]
+    },
+    {
+      "id": "1340230123",
+      "name": "dsh-cad",
+      "fullName": "LAU-MARS/dsh-cad",
+      "owner": "LAU-MARS",
+      "description": "deepseek harness 2D and 3D CAD plugin",
+      "htmlUrl": "https://github.com/LAU-MARS/dsh-cad",
+      "homepage": "https://lau-mars.github.io/dsh-cad/",
+      "npmUrl": "https://www.npmjs.com/package/dsh-cad",
+      "npmName": "dsh-cad",
+      "stars": 53,
+      "updatedAt": "2026-12-11T18:00:37Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "agentic-ai",
+        "cad",
         "dsh",
         "dsh-plugin",
-        "novel",
-        "pixiv",
-        "pixiv-api"
+        "dsh-plugin-market",
+        "dsh-plugins"
+      ]
+    },
+    {
+      "id": "1401334465",
+      "name": "dsh-computer-use",
+      "fullName": "copylee711/dsh-computer-use",
+      "owner": "copylee711",
+      "description": "DeepSeek Harness 的 Windows 电脑控制插件：可以和你在屏幕上圈画协作，也可以完全在后台干活。四档工作模式；网页走后台标签页（AI 自带浏览器或一键扩展接入你的 Chrome/Edge），桌面程序跑在隐藏后台桌面，不抢鼠标键盘和前台。UIA 语义操控、OCR、Set-of-Marks、批量宏与应用技能，密码框硬保护。",
+      "htmlUrl": "https://github.com/copylee711/dsh-computer-use",
+      "homepage": "https://www.npmjs.com/package/@copylee/dsh-computer-use",
+      "npmUrl": "https://www.npmjs.com/package/%40copylee%2Fdsh-computer-use",
+      "npmName": "@copylee/dsh-computer-use",
+      "stars": 53,
+      "updatedAt": "2026-12-11T16:24:43Z",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "computer-use",
+        "deepseek-harness",
+        "desktop-automation",
+        "dsh-plugin",
+        "ui-automation",
+        "windows-automation"
       ]
     },
     {
@@ -8246,51 +8291,6 @@
       ]
     },
     {
-      "id": "1351219783",
-      "name": "dsh-better-workspace",
-      "fullName": "KannaKuron/dsh-better-workspace",
-      "owner": "KannaKuron",
-      "description": "DSH web plugin: a hierarchical workspace tree for the sidebar — titles containing / group into virtual folders; the add-workspace flow gains a parent-group popup",
-      "htmlUrl": "https://github.com/KannaKuron/dsh-better-workspace",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-better-workspace",
-      "npmName": "dsh-better-workspace",
-      "stars": 52,
-      "updatedAt": "2026-12-07T10:57:41Z",
-      "license": "MIT",
-      "topics": [
-        "cordis",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "sidebar",
-        "tree",
-        "workspace"
-      ]
-    },
-    {
-      "id": "1335314049",
-      "name": "DSH-Think-zh",
-      "fullName": "Len7183/DSH-Think-zh",
-      "owner": "Len7183",
-      "description": "DSH插件「DSH-Think-zh」 ：为利于中文使用者阅读推理过程、复核结论；在设置添加切换模型思考语言档位[简体中文/默认英文]；回复语言跟随提问语言，代码与标识符保持原文。",
-      "htmlUrl": "https://github.com/Len7183/DSH-Think-zh",
-      "homepage": "https://DeepSeek.com/harness/",
-      "npmUrl": "https://www.npmjs.com/package/dsh-think-zh",
-      "npmName": "dsh-think-zh",
-      "stars": 52,
-      "updatedAt": "2026-11-26T22:06:08Z",
-      "license": "MIT",
-      "topics": [
-        "dsh-plugin",
-        "dsh-plugin-desktop",
-        "dsh-plugin-market",
-        "dsh-plugins",
-        "dsh-plugins-terminal"
-      ]
-    },
-    {
       "id": "1446450648",
       "name": "dsh-gufa-code",
       "fullName": "liujiangnanchenjbguo/dsh-gufa-code",
@@ -8309,33 +8309,6 @@
         "dsh-plugin",
         "ide",
         "monaco"
-      ]
-    },
-    {
-      "id": "1334259243",
-      "name": "dsh-jingling",
-      "fullName": "Yi-111-a/dsh-jingling",
-      "owner": "Yi-111-a",
-      "description": "dsh · dsh-plugin · deepseek · deepseek-harness · deepseek-harness-plugin · ai-companion · desktop-pet · character-card · local-first · privacy · jingling · 鲸灵",
-      "htmlUrl": "https://github.com/Yi-111-a/dsh-jingling",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-jingling",
-      "npmName": "dsh-jingling",
-      "stars": 52,
-      "updatedAt": "2026-10-22T03:09:02Z",
-      "license": "MIT",
-      "topics": [
-        "ai-companion",
-        "character-card",
-        "companion-plugin",
-        "deepseek",
-        "deepseek-harness",
-        "desktop-pet",
-        "dsh",
-        "dsh-plugin",
-        "jingling",
-        "local-first",
-        "privacy"
       ]
     },
     {
@@ -8384,6 +8357,33 @@
         "qwen3-tts",
         "text-to-speech",
         "text-to-video"
+      ]
+    },
+    {
+      "id": "1334259243",
+      "name": "dsh-jingling",
+      "fullName": "Yi-111-a/dsh-jingling",
+      "owner": "Yi-111-a",
+      "description": "dsh · dsh-plugin · deepseek · deepseek-harness · deepseek-harness-plugin · ai-companion · desktop-pet · character-card · local-first · privacy · jingling · 鲸灵",
+      "htmlUrl": "https://github.com/Yi-111-a/dsh-jingling",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-jingling",
+      "npmName": "dsh-jingling",
+      "stars": 52,
+      "updatedAt": "2026-10-22T03:09:02Z",
+      "license": "MIT",
+      "topics": [
+        "ai-companion",
+        "character-card",
+        "companion-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "desktop-pet",
+        "dsh",
+        "dsh-plugin",
+        "jingling",
+        "local-first",
+        "privacy"
       ]
     },
     {
@@ -8500,7 +8500,7 @@
       "npmUrl": "https://www.npmjs.com/package/%40skyf0xx%2Fhedgehog",
       "npmName": "@skyf0xx/hedgehog",
       "stars": 51,
-      "updatedAt": "2026-12-11T08:43:40Z",
+      "updatedAt": "2026-12-12T00:46:13Z",
       "license": "MIT",
       "topics": [
         "agent-skills",
@@ -8559,7 +8559,7 @@
       "npmUrl": "https://www.npmjs.com/package/minecraft-dev",
       "npmName": "minecraft-dev",
       "stars": 50,
-      "updatedAt": "2026-12-09T03:36:50Z",
+      "updatedAt": "2026-12-12T03:59:23Z",
       "license": "Apache-2.0",
       "topics": [
         "api-signatures",
@@ -8693,6 +8693,27 @@
       ]
     },
     {
+      "id": "1440634562",
+      "name": "dsh-stardew-blind-whale-farmer",
+      "fullName": "Darianliu23/dsh-stardew-blind-whale-farmer",
+      "owner": "Darianliu23",
+      "description": "大肥鱼种白饭 Blind Whale Farmer: let DeepSeek play Stardew Valley without a vision model (SMAPI mod + MCP + DSH plugin)",
+      "htmlUrl": "https://github.com/Darianliu23/dsh-stardew-blind-whale-farmer",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-stardew-blind-whale-farmer",
+      "npmName": "dsh-stardew-blind-whale-farmer",
+      "stars": 49,
+      "updatedAt": "2026-12-11T15:07:21Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek",
+        "dsh-plugin",
+        "mcp",
+        "smapi",
+        "stardew-valley"
+      ]
+    },
+    {
       "id": "1345132345",
       "name": "dsh-1024store",
       "fullName": "imsai-sh/dsh-1024store",
@@ -8725,27 +8746,6 @@
         "plugin-store",
         "plugins",
         "registry"
-      ]
-    },
-    {
-      "id": "1440634562",
-      "name": "dsh-stardew-blind-whale-farmer",
-      "fullName": "Darianliu23/dsh-stardew-blind-whale-farmer",
-      "owner": "Darianliu23",
-      "description": "大肥鱼种白饭 Blind Whale Farmer: let DeepSeek play Stardew Valley without a vision model (SMAPI mod + MCP + DSH plugin)",
-      "htmlUrl": "https://github.com/Darianliu23/dsh-stardew-blind-whale-farmer",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-stardew-blind-whale-farmer",
-      "npmName": "dsh-stardew-blind-whale-farmer",
-      "stars": 49,
-      "updatedAt": "2026-12-11T15:07:21Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek",
-        "dsh-plugin",
-        "mcp",
-        "smapi",
-        "stardew-valley"
       ]
     },
     {
@@ -8850,24 +8850,6 @@
       ]
     },
     {
-      "id": "1333245923",
-      "name": "dsh-soul-md",
-      "fullName": "Scorp1o117/dsh-soul-md",
-      "owner": "Scorp1o117",
-      "description": "Soul.md persona for DeepSeek Harness | DeepSeek Harness 人设卡插件",
-      "htmlUrl": "https://github.com/Scorp1o117/dsh-soul-md",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-soul-md",
-      "npmName": "dsh-soul-md",
-      "stars": 47,
-      "updatedAt": "2026-11-21T17:39:07Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1416814619",
       "name": "dsh-qq-plugin",
       "fullName": "xcisxc29/dsh-qq-plugin",
@@ -8889,6 +8871,41 @@
         "qq",
         "qq-bot",
         "remote-control"
+      ]
+    },
+    {
+      "id": "1333245923",
+      "name": "dsh-soul-md",
+      "fullName": "Scorp1o117/dsh-soul-md",
+      "owner": "Scorp1o117",
+      "description": "Soul.md persona for DeepSeek Harness | DeepSeek Harness 人设卡插件",
+      "htmlUrl": "https://github.com/Scorp1o117/dsh-soul-md",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-soul-md",
+      "npmName": "dsh-soul-md",
+      "stars": 47,
+      "updatedAt": "2026-11-21T17:39:07Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ]
+    },
+    {
+      "id": "1432253846",
+      "name": "wanxiang-knowledge",
+      "fullName": "Minglink/wanxiang-knowledge",
+      "owner": "Minglink",
+      "description": "万象知识库：DeepSeek Harness 本地知识库插件，支持一键会话存入知识库，让你的deepseek与你一起无限进步！  好用的话求个星星！",
+      "htmlUrl": "https://github.com/Minglink/wanxiang-knowledge",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-wanxiang-knowledge",
+      "npmName": "dsh-wanxiang-knowledge",
+      "stars": 47,
+      "updatedAt": "2026-12-12T01:02:40Z",
+      "license": "MIT",
+      "topics": [
+        "dsh-plugin"
       ]
     },
     {
@@ -8939,51 +8956,6 @@
       ]
     },
     {
-      "id": "1467152861",
-      "name": "dxkjailbreak",
-      "fullName": "pugyy/dxkjailbreak",
-      "owner": "pugyy",
-      "description": "Multi-domain security workflow presets for DeepSeek Harness - host adapter layer, 24-tab console, 17 sub-plugins. MIT, by dxk.",
-      "htmlUrl": "https://github.com/pugyy/dxkjailbreak",
-      "homepage": "https://github.com/pugyy/dxkjailbreak/releases",
-      "npmUrl": "https://www.npmjs.com/package/dxkjailbreak",
-      "npmName": "dxkjailbreak",
-      "stars": 47,
-      "updatedAt": "2026-12-11T04:32:47Z",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "cli",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh-plugin",
-        "llm-tooling",
-        "nodejs",
-        "preset",
-        "productivity",
-        "prompt-engineering",
-        "security-research",
-        "workflow"
-      ]
-    },
-    {
-      "id": "1432253846",
-      "name": "wanxiang-knowledge",
-      "fullName": "Minglink/wanxiang-knowledge",
-      "owner": "Minglink",
-      "description": "万象知识库：DeepSeek Harness 本地知识库插件，支持一键会话存入知识库，让你的deepseek与你一起无限进步！  好用的话求个星星！",
-      "htmlUrl": "https://github.com/Minglink/wanxiang-knowledge",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-wanxiang-knowledge",
-      "npmName": "dsh-wanxiang-knowledge",
-      "stars": 46,
-      "updatedAt": "2026-12-08T18:12:50Z",
-      "license": "MIT",
-      "topics": [
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1336940095",
       "name": "dsh-trading",
       "fullName": "maddogfinance/dsh-trading",
@@ -9025,25 +8997,6 @@
       ]
     },
     {
-      "id": "1334255288",
-      "name": "dsh-web-lan-access",
-      "fullName": "AcidGr/dsh-web-lan-access",
-      "owner": "AcidGr",
-      "description": "DeepSeek Harness (dsh) Web plugin",
-      "htmlUrl": "https://github.com/AcidGr/dsh-web-lan-access",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-web-lan-access",
-      "npmName": "dsh-web-lan-access",
-      "stars": 46,
-      "updatedAt": "2026-12-01T06:18:32Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1340431396",
       "name": "dsh-sessions-manager",
       "fullName": "TOBYCAI/dsh-sessions-manager",
@@ -9075,6 +9028,25 @@
       ]
     },
     {
+      "id": "1334255288",
+      "name": "dsh-web-lan-access",
+      "fullName": "AcidGr/dsh-web-lan-access",
+      "owner": "AcidGr",
+      "description": "DeepSeek Harness (dsh) Web plugin",
+      "htmlUrl": "https://github.com/AcidGr/dsh-web-lan-access",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-web-lan-access",
+      "npmName": "dsh-web-lan-access",
+      "stars": 46,
+      "updatedAt": "2026-12-01T06:18:32Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ]
+    },
+    {
       "id": "1350342847",
       "name": "dsh-prompt-enhance",
       "fullName": "rongxingda/dsh-prompt-enhance",
@@ -9091,6 +9063,24 @@
         "deepseek-harness",
         "dsh-plugin",
         "prompt-engineering"
+      ]
+    },
+    {
+      "id": "1332051085",
+      "name": "dsh-share",
+      "fullName": "hellodigua/dsh-share",
+      "owner": "hellodigua",
+      "description": "DSH 对话分享插件，分享单轮或多轮对话，可导出为图片或 Markdown。Share DSH Q&As or selected conversation groups as PNG or Markdown.",
+      "htmlUrl": "https://github.com/hellodigua/dsh-share",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-share",
+      "npmName": "dsh-share",
+      "stars": 45,
+      "updatedAt": "2026-12-06T10:23:04Z",
+      "license": "MIT",
+      "topics": [
+        "dsh",
+        "dsh-plugin"
       ]
     },
     {
@@ -9113,24 +9103,6 @@
         "dsh-plugin",
         "theme",
         "theme-ui"
-      ]
-    },
-    {
-      "id": "1332051085",
-      "name": "dsh-share",
-      "fullName": "hellodigua/dsh-share",
-      "owner": "hellodigua",
-      "description": "DSH 对话分享插件，分享单轮或多轮对话，可导出为图片或 Markdown。Share DSH Q&As or selected conversation groups as PNG or Markdown.",
-      "htmlUrl": "https://github.com/hellodigua/dsh-share",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-share",
-      "npmName": "dsh-share",
-      "stars": 45,
-      "updatedAt": "2026-12-06T10:23:04Z",
-      "license": "MIT",
-      "topics": [
-        "dsh",
-        "dsh-plugin"
       ]
     },
     {
@@ -9193,6 +9165,38 @@
       ]
     },
     {
+      "id": "1430878890",
+      "name": "dsh-leader-agent",
+      "fullName": "fengshenx/dsh-leader-agent",
+      "owner": "fengshenx",
+      "description": "一个 Leader 帮你并行开发 10 个 feature：拆卡、派工、盯完成、组织 Review，任务事实落在按项目分组的交付看板。DeepSeek Harness（dsh）的 leader/worker 编排插件。 | Leader/worker orchestration plugin for DeepSeek Harness (dsh): parallel coding agents in isolated worktrees, a delivery board, automatic worker reports and review.",
+      "htmlUrl": "https://github.com/fengshenx/dsh-leader-agent",
+      "homepage": "https://fengshenx.github.io/dsh-leader-agent/",
+      "npmUrl": "https://www.npmjs.com/package/dsh-leader-agent",
+      "npmName": "dsh-leader-agent",
+      "stars": 45,
+      "updatedAt": "2026-12-12T05:19:12Z",
+      "license": "MIT",
+      "topics": [
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "delivery-board",
+        "developer-tools",
+        "dsh-plugin",
+        "git-worktree",
+        "kanban",
+        "multi-agent",
+        "plugin",
+        "task-management",
+        "worktree"
+      ]
+    },
+    {
       "id": "1445768200",
       "name": "dsh-independent-input",
       "fullName": "dongcaodeliyu/dsh-independent-input",
@@ -9213,28 +9217,6 @@
         "dsh",
         "uia",
         "windows"
-      ]
-    },
-    {
-      "id": "1333699356",
-      "name": "dsh-files",
-      "fullName": "taxueseek/dsh-files",
-      "owner": "taxueseek",
-      "description": "DeepSeek Harness 插件：原生上传管线上的文件夹按钮 + read_document 文档解析（PDF/DOCX/XLSX）。The folder button on the native upload pipeline, plus the read_document parser.",
-      "htmlUrl": "https://github.com/taxueseek/dsh-files",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-files",
-      "npmName": "dsh-files",
-      "stars": 44,
-      "updatedAt": "2026-11-18T23:39:57Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "documents",
-        "dsh-plugin",
-        "file-upload",
-        "pdf",
-        "read-document"
       ]
     },
     {
@@ -9262,6 +9244,68 @@
         "dsh-plugin-verify",
         "dsh-plugins",
         "dsh-plugins-terminal"
+      ]
+    },
+    {
+      "id": "1333699356",
+      "name": "dsh-files",
+      "fullName": "taxueseek/dsh-files",
+      "owner": "taxueseek",
+      "description": "DeepSeek Harness 插件：原生上传管线上的文件夹按钮 + read_document 文档解析（PDF/DOCX/XLSX）。The folder button on the native upload pipeline, plus the read_document parser.",
+      "htmlUrl": "https://github.com/taxueseek/dsh-files",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-files",
+      "npmName": "dsh-files",
+      "stars": 44,
+      "updatedAt": "2026-11-18T23:39:57Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "documents",
+        "dsh-plugin",
+        "file-upload",
+        "pdf",
+        "read-document"
+      ]
+    },
+    {
+      "id": "1333084899",
+      "name": "dsh-interconnect",
+      "fullName": "Chinesezjc/dsh-interconnect",
+      "owner": "Chinesezjc",
+      "description": "Cross-instance message/event handoff plugins for DSH (interconnect service + tools)",
+      "htmlUrl": "https://github.com/Chinesezjc/dsh-interconnect",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-interconnect",
+      "npmName": "dsh-interconnect",
+      "stars": 44,
+      "updatedAt": "2026-12-11T20:42:43Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "interconnect"
+      ]
+    },
+    {
+      "id": "1334869464",
+      "name": "dsh-mcp",
+      "fullName": "ArvinQi/dsh-mcp",
+      "owner": "ArvinQi",
+      "description": "DeepSeek Harness 的 MCP 服务器管理插件：可视化界面管理 + 按需热注入，OAuth 鉴权支持，环境变量配置。",
+      "htmlUrl": "https://github.com/ArvinQi/dsh-mcp",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-mcp",
+      "npmName": "dsh-mcp",
+      "stars": 44,
+      "updatedAt": "2026-12-12T03:41:18Z",
+      "license": "MIT",
+      "topics": [
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "mcp"
       ]
     },
     {
@@ -9386,26 +9430,6 @@
       ]
     },
     {
-      "id": "1333084899",
-      "name": "dsh-interconnect",
-      "fullName": "Chinesezjc/dsh-interconnect",
-      "owner": "Chinesezjc",
-      "description": "Cross-instance message/event handoff plugins for DSH (interconnect service + tools)",
-      "htmlUrl": "https://github.com/Chinesezjc/dsh-interconnect",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-interconnect",
-      "npmName": "dsh-interconnect",
-      "stars": 43,
-      "updatedAt": "2026-11-25T06:21:28Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "interconnect"
-      ]
-    },
-    {
       "id": "1337487779",
       "name": "dsh-ultramath",
       "fullName": "Andiii208/dsh-ultramath",
@@ -9427,26 +9451,6 @@
         "math-modeling",
         "mcm",
         "skill"
-      ]
-    },
-    {
-      "id": "1334869464",
-      "name": "dsh-mcp",
-      "fullName": "ArvinQi/dsh-mcp",
-      "owner": "ArvinQi",
-      "description": "DeepSeek Harness 的 MCP 服务器管理插件：可视化界面管理 + 按需热注入，OAuth 鉴权支持，环境变量配置。",
-      "htmlUrl": "https://github.com/ArvinQi/dsh-mcp",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-mcp",
-      "npmName": "dsh-mcp",
-      "stars": 43,
-      "updatedAt": "2026-12-07T09:54:33Z",
-      "license": "MIT",
-      "topics": [
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "mcp"
       ]
     },
     {
@@ -9531,6 +9535,34 @@
       ]
     },
     {
+      "id": "1467152861",
+      "name": "dxkjailbreak",
+      "fullName": "pugyy/dxkjailbreak",
+      "owner": "pugyy",
+      "description": "Multi-domain security workflow presets for DeepSeek Harness - host adapter layer, 24-tab console, 17 sub-plugins. MIT, by dxk.",
+      "htmlUrl": "https://github.com/pugyy/dxkjailbreak",
+      "homepage": "https://github.com/pugyy/dxkjailbreak/releases",
+      "npmUrl": "https://www.npmjs.com/package/dxkjailbreak",
+      "npmName": "dxkjailbreak",
+      "stars": 43,
+      "updatedAt": "2026-12-12T04:54:41Z",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "cli",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh-plugin",
+        "llm-tooling",
+        "nodejs",
+        "preset",
+        "productivity",
+        "prompt-engineering",
+        "security-research",
+        "workflow"
+      ]
+    },
+    {
       "id": "1335799735",
       "name": "dsh-plugin-guard",
       "fullName": "lxzy-7/dsh-plugin-guard",
@@ -9546,38 +9578,6 @@
       "topics": [
         "deepseek-harness",
         "dsh-plugin"
-      ]
-    },
-    {
-      "id": "1430878890",
-      "name": "dsh-leader-agent",
-      "fullName": "fengshenx/dsh-leader-agent",
-      "owner": "fengshenx",
-      "description": "一个 Leader 帮你并行开发 10 个 feature：拆卡、派工、盯完成、组织 Review，任务事实落在按项目分组的交付看板。DeepSeek Harness（dsh）的 leader/worker 编排插件。 | Leader/worker orchestration plugin for DeepSeek Harness (dsh): parallel coding agents in isolated worktrees, a delivery board, automatic worker reports and review.",
-      "htmlUrl": "https://github.com/fengshenx/dsh-leader-agent",
-      "homepage": "https://fengshenx.github.io/dsh-leader-agent/",
-      "npmUrl": "https://www.npmjs.com/package/dsh-leader-agent",
-      "npmName": "dsh-leader-agent",
-      "stars": 43,
-      "updatedAt": "2026-12-11T11:24:46Z",
-      "license": "MIT",
-      "topics": [
-        "agent-orchestration",
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "delivery-board",
-        "developer-tools",
-        "dsh-plugin",
-        "git-worktree",
-        "kanban",
-        "multi-agent",
-        "plugin",
-        "task-management",
-        "worktree"
       ]
     },
     {
@@ -9622,6 +9622,24 @@
         "ui-ux",
         "ui-ux-pro-max",
         "ux-review"
+      ]
+    },
+    {
+      "id": "1404250132",
+      "name": "dsh-office",
+      "fullName": "copylee711/dsh-office",
+      "owner": "copylee711",
+      "description": "DeepSeek Harness 插件：AI 直接在你打开的 Word / Excel / PowerPoint 里改文档，改动实时可见，可以一起编辑（Windows）",
+      "htmlUrl": "https://github.com/copylee711/dsh-office",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/%40copylee%2Fdsh-office",
+      "npmName": "@copylee/dsh-office",
+      "stars": 42,
+      "updatedAt": "2026-12-11T17:20:42Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh-plugin"
       ]
     },
     {
@@ -9695,16 +9713,16 @@
     },
     {
       "id": "1333960520",
-      "name": "dsh_kline",
-      "fullName": "FtShare-Lab/dsh_kline",
+      "name": "SuperKLine",
+      "fullName": "FtShare-Lab/SuperKLine",
       "owner": "FtShare-Lab",
-      "description": "面向 DeepSeek Harness 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。",
-      "htmlUrl": "https://github.com/FtShare-Lab/dsh_kline",
+      "description": "面向 DeepSeek Harness 和 Codex 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。",
+      "htmlUrl": "https://github.com/FtShare-Lab/SuperKLine",
       "homepage": "",
       "npmUrl": "https://www.npmjs.com/package/superkline",
       "npmName": "superkline",
       "stars": 41,
-      "updatedAt": "2026-12-11T11:49:20Z",
+      "updatedAt": "2026-12-12T04:12:40Z",
       "license": "MIT",
       "topics": [
         "awesome-deepseek-harness",
@@ -9749,24 +9767,6 @@
         "plugin",
         "terminal-ai",
         "theming"
-      ]
-    },
-    {
-      "id": "1404250132",
-      "name": "dsh-office",
-      "fullName": "copylee711/dsh-office",
-      "owner": "copylee711",
-      "description": "DeepSeek Harness 插件：AI 直接在你打开的 Word / Excel / PowerPoint 里改文档，改动实时可见，可以一起编辑（Windows）",
-      "htmlUrl": "https://github.com/copylee711/dsh-office",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/%40copylee%2Fdsh-office",
-      "npmName": "@copylee/dsh-office",
-      "stars": 41,
-      "updatedAt": "2026-12-09T08:28:46Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh-plugin"
       ]
     },
     {
@@ -9874,21 +9874,23 @@
       ]
     },
     {
-      "id": "1334868089",
-      "name": "deepseek-harness-zh_pro",
-      "fullName": "magian1127/deepseek-harness-zh_pro",
-      "owner": "magian1127",
-      "description": "DeepSeek Harness (DSH) plugin:  A comprehensive enhancement plugin with UI polish, layout tweaks, prompt injection, and more.  综合性增强插件，界面优化、布局调整与提示词注入等更多功能。",
-      "htmlUrl": "https://github.com/magian1127/deepseek-harness-zh_pro",
+      "id": "1368512596",
+      "name": "dsh-delete-session",
+      "fullName": "DDDMUC/dsh-delete-session",
+      "owner": "DDDMUC",
+      "description": "DeepSeek Harness 会话删除插件：默认移入系统回收站，可切换永久删除；支持拖拽/批量/全选删除、活跃会话安全删除、子代理会话连带清理且不触及独立 fork；产出文件可隔离并默认跳过 Git 仓库；彻底清理日志与缓存，不留幽灵记录。",
+      "htmlUrl": "https://github.com/DDDMUC/dsh-delete-session",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/deepseek-harness-zh_pro",
-      "npmName": "deepseek-harness-zh_pro",
-      "stars": 39,
-      "updatedAt": "2026-12-07T13:10:06Z",
+      "npmUrl": "https://www.npmjs.com/package/dsh-delete-session",
+      "npmName": "dsh-delete-session",
+      "stars": 40,
+      "updatedAt": "2026-12-12T03:41:55Z",
       "license": "MIT",
       "topics": [
-        "deepseek-harness",
-        "dsh-plugin"
+        "delete",
+        "dsh",
+        "dsh-plugin",
+        "dsh-session"
       ]
     },
     {
@@ -9901,8 +9903,8 @@
       "homepage": "https://free-api.gd7.cn",
       "npmUrl": "",
       "npmName": "",
-      "stars": 39,
-      "updatedAt": "2026-12-09T07:43:05Z",
+      "stars": 40,
+      "updatedAt": "2026-12-12T01:58:29Z",
       "license": "",
       "topics": [
         "deepseek",
@@ -9928,6 +9930,48 @@
       ]
     },
     {
+      "id": "1429667106",
+      "name": "dsh-stm32",
+      "fullName": "JingYu-er/dsh-stm32",
+      "owner": "JingYu-er",
+      "description": "DSH插件：STM32全流程工具--环境探测、.ico事务、生成工程、编译、烧录、调试 | DSH plugin: STM32 complete process tool - environment detection, .ico transactions, generating project, compiling, burning, debugging",
+      "htmlUrl": "https://github.com/JingYu-er/dsh-stm32",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-stm32",
+      "npmName": "dsh-stm32",
+      "stars": 40,
+      "updatedAt": "2026-12-11T17:18:21Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "cortex-m3",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "openocd",
+        "stm32",
+        "stm32cubemx"
+      ]
+    },
+    {
+      "id": "1334868089",
+      "name": "deepseek-harness-zh_pro",
+      "fullName": "magian1127/deepseek-harness-zh_pro",
+      "owner": "magian1127",
+      "description": "DeepSeek Harness (DSH) plugin:  A comprehensive enhancement plugin with UI polish, layout tweaks, prompt injection, and more.  综合性增强插件，界面优化、布局调整与提示词注入等更多功能。",
+      "htmlUrl": "https://github.com/magian1127/deepseek-harness-zh_pro",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/deepseek-harness-zh_pro",
+      "npmName": "deepseek-harness-zh_pro",
+      "stars": 39,
+      "updatedAt": "2026-12-07T13:10:06Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ]
+    },
+    {
       "id": "1475201752",
       "name": "dsh-qdrant",
       "fullName": "3546514206/dsh-qdrant",
@@ -9945,50 +9989,6 @@
         "dsh-plugin",
         "qdrant",
         "vector-database"
-      ]
-    },
-    {
-      "id": "1429667106",
-      "name": "dsh-stm32",
-      "fullName": "JingYu-er/dsh-stm32",
-      "owner": "JingYu-er",
-      "description": "DSH插件：STM32全流程工具--环境探测、.ico事务、生成工程、编译、烧录、调试 | DSH plugin: STM32 complete process tool - environment detection, .ico transactions, generating project, compiling, burning, debugging",
-      "htmlUrl": "https://github.com/JingYu-er/dsh-stm32",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-stm32",
-      "npmName": "dsh-stm32",
-      "stars": 39,
-      "updatedAt": "2026-12-11T09:27:06Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "cortex-m3",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "openocd",
-        "stm32",
-        "stm32cubemx"
-      ]
-    },
-    {
-      "id": "1368512596",
-      "name": "dsh-delete-session",
-      "fullName": "DDDMUC/dsh-delete-session",
-      "owner": "DDDMUC",
-      "description": "DeepSeek Harness 会话删除插件：默认移入系统回收站，可切换永久删除；支持拖拽/批量/全选删除、活跃会话安全删除、子代理会话连带清理且不触及独立 fork；产出文件可隔离并默认跳过 Git 仓库；彻底清理日志与缓存，不留幽灵记录。",
-      "htmlUrl": "https://github.com/DDDMUC/dsh-delete-session",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-delete-session",
-      "npmName": "dsh-delete-session",
-      "stars": 39,
-      "updatedAt": "2026-12-11T15:11:28Z",
-      "license": "MIT",
-      "topics": [
-        "delete",
-        "dsh",
-        "dsh-plugin",
-        "dsh-session"
       ]
     },
     {
@@ -10076,6 +10076,31 @@
       ]
     },
     {
+      "id": "1389238192",
+      "name": "dsh-mcp-studio",
+      "fullName": "functy23/dsh-mcp-studio",
+      "owner": "functy23",
+      "description": "DeepSeek Harness 的 MCP 服务与 Skills 管理器：面板里增删改 MCP 行、扫描导入其他 Agent 配置、管理 Skills（DSH Web 插件）",
+      "htmlUrl": "https://github.com/functy23/dsh-mcp-studio",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-mcp-studio",
+      "npmName": "dsh-mcp-studio",
+      "stars": 38,
+      "updatedAt": "2026-12-05T06:00:35Z",
+      "license": "MIT",
+      "topics": [
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "mcp",
+        "model-context-protocol",
+        "plugin",
+        "skills",
+        "typescript"
+      ]
+    },
+    {
       "id": "1334909671",
       "name": "deepseek-harness-workbench-plugin",
       "fullName": "loadingvx/deepseek-harness-workbench-plugin",
@@ -10121,54 +10146,22 @@
       ]
     },
     {
-      "id": "1276714299",
-      "name": "embedded-workbench",
-      "fullName": "AmethystLuna/embedded-workbench",
-      "owner": "AmethystLuna",
-      "description": "Embedded C/C++ AI engineering plugin — firmware skills (FreeRTOS, Keil, HardFault, state machines) + 1% Rule / Plan Verification Gate discipline | 嵌入式 C/C++ 工程 AI 插件:固件技能与 agent 纪律。 For Claude Code, Codex, Cursor, Kimi, OpenCode, ZCode and DeepSeek Harness (dsh)",
-      "htmlUrl": "https://github.com/AmethystLuna/embedded-workbench",
+      "id": "1338409555",
+      "name": "dsh-antigravity",
+      "fullName": "LiZhenNet/dsh-antigravity",
+      "owner": "LiZhenNet",
+      "description": "为 DeepSeek Harness (DSH) 打造的 Google Antigravity 模型提供者插件/Google Antigravity LLM provider for DeepSeek Harness with native Web OAuth, real-time quota tracking, and dynamic reasoning effort routing.  ",
+      "htmlUrl": "https://github.com/LiZhenNet/dsh-antigravity",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-embedded-workbench",
-      "npmName": "dsh-embedded-workbench",
+      "npmUrl": "https://www.npmjs.com/package/dsh-antigravity",
+      "npmName": "dsh-antigravity",
       "stars": 38,
-      "updatedAt": "2026-12-04T03:22:57Z",
+      "updatedAt": "2026-12-12T02:07:56Z",
       "license": "MIT",
       "topics": [
-        "agent-plugin",
-        "agent-skills",
-        "c-cpp",
-        "claude-code",
-        "codex",
-        "cordis",
-        "deepseek-harness",
-        "dsh-plugin",
-        "embedded",
-        "firmware"
-      ]
-    },
-    {
-      "id": "1389238192",
-      "name": "dsh-mcp-studio",
-      "fullName": "functy23/dsh-mcp-studio",
-      "owner": "functy23",
-      "description": "DeepSeek Harness 的 MCP 服务与 Skills 管理器：面板里增删改 MCP 行、扫描导入其他 Agent 配置、管理 Skills（DSH Web 插件）",
-      "htmlUrl": "https://github.com/functy23/dsh-mcp-studio",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-mcp-studio",
-      "npmName": "dsh-mcp-studio",
-      "stars": 38,
-      "updatedAt": "2026-12-05T06:00:35Z",
-      "license": "MIT",
-      "topics": [
-        "cordis",
         "deepseek-harness",
         "dsh",
-        "dsh-plugin",
-        "mcp",
-        "model-context-protocol",
-        "plugin",
-        "skills",
-        "typescript"
+        "dsh-plugin"
       ]
     },
     {
@@ -10211,6 +10204,32 @@
         "dsh",
         "dsh-plugin",
         "human-in-the-loop"
+      ]
+    },
+    {
+      "id": "1276714299",
+      "name": "embedded-workbench",
+      "fullName": "AmethystLuna/embedded-workbench",
+      "owner": "AmethystLuna",
+      "description": "Embedded C/C++ AI engineering plugin — firmware skills (FreeRTOS, Keil, HardFault, state machines) + 1% Rule / Plan Verification Gate discipline | 嵌入式 C/C++ 工程 AI 插件:固件技能与 agent 纪律。 For Claude Code, Codex, Cursor, Kimi, OpenCode, ZCode and DeepSeek Harness (dsh)",
+      "htmlUrl": "https://github.com/AmethystLuna/embedded-workbench",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-embedded-workbench",
+      "npmName": "dsh-embedded-workbench",
+      "stars": 38,
+      "updatedAt": "2026-12-04T03:22:57Z",
+      "license": "MIT",
+      "topics": [
+        "agent-plugin",
+        "agent-skills",
+        "c-cpp",
+        "claude-code",
+        "codex",
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin",
+        "embedded",
+        "firmware"
       ]
     },
     {
@@ -10272,25 +10291,6 @@
         "typescript",
         "workspace",
         "workspace-management"
-      ]
-    },
-    {
-      "id": "1338409555",
-      "name": "dsh-antigravity",
-      "fullName": "LiZhenNet/dsh-antigravity",
-      "owner": "LiZhenNet",
-      "description": "为 DeepSeek Harness (DSH) 打造的 Google Antigravity 模型提供者插件/Google Antigravity LLM provider for DeepSeek Harness with native Web OAuth, real-time quota tracking, and dynamic reasoning effort routing.  ",
-      "htmlUrl": "https://github.com/LiZhenNet/dsh-antigravity",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-antigravity",
-      "npmName": "dsh-antigravity",
-      "stars": 37,
-      "updatedAt": "2026-12-10T13:18:17Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
       ]
     },
     {
@@ -10458,33 +10458,6 @@
       ]
     },
     {
-      "id": "1338639264",
-      "name": "dsh-prompt-optimizer",
-      "fullName": "Y1X1n/dsh-prompt-optimizer",
-      "owner": "Y1X1n",
-      "description": "DeepSeek Harness 插件 · 发送栏一键「优化」提示词草稿：五维诊断 + 改写稿 SSE 流式上屏，可替换 / 复制 / 撤回，模型路由默认跟随当前会话。",
-      "htmlUrl": "https://github.com/Y1X1n/dsh-prompt-optimizer",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/%40y1x1n%2Fdsh-prompt-optimizer",
-      "npmName": "@y1x1n/dsh-prompt-optimizer",
-      "stars": 36,
-      "updatedAt": "2026-12-08T02:16:53Z",
-      "license": "MIT",
-      "topics": [
-        "ai",
-        "cordis",
-        "deepseek",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh",
-        "dsh-plugin",
-        "llm",
-        "prompt-engineering",
-        "prompt-optimizer",
-        "typescript"
-      ]
-    },
-    {
       "id": "1341925998",
       "name": "dsh-plugin-message-edit",
       "fullName": "SpookySandwich/dsh-plugin-message-edit",
@@ -10540,6 +10513,57 @@
         "dsh-plugin",
         "memory",
         "memory-management"
+      ]
+    },
+    {
+      "id": "1466656518",
+      "name": "dsh-armor-supreme",
+      "fullName": "Nefelibatic/dsh-armor-supreme",
+      "owner": "Nefelibatic",
+      "description": "至强大模型破甲、红队工具 分层上下文装配 · Layered context assembly for DSH agents — 8 段分序位提示词 + 轨迹双门 + 23 域 × 8 帧置换 + 尾部锚点 + 工具闸门，全程可观测、可热更、可选挂载 | ordered prompt sections, register lock, tail anchor, frame permutation, observable control plane 觉得好用的话帮我点个star，谢谢各位了",
+      "htmlUrl": "https://github.com/Nefelibatic/dsh-armor-supreme",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-armor-supreme",
+      "npmName": "dsh-armor-supreme",
+      "stars": 36,
+      "updatedAt": "2026-12-12T04:11:27Z",
+      "license": "MIT",
+      "topics": [
+        "agent-preset",
+        "context-assembly",
+        "cordis-plugin",
+        "dsh",
+        "llm",
+        "nodejs",
+        "prompt-assembly",
+        "typescript"
+      ]
+    },
+    {
+      "id": "1338639264",
+      "name": "dsh-prompt-optimizer",
+      "fullName": "Y1X1n/dsh-prompt-optimizer",
+      "owner": "Y1X1n",
+      "description": "DeepSeek Harness 插件 · 发送栏一键「优化」提示词草稿：五维诊断 + 改写稿 SSE 流式上屏，可替换 / 复制 / 撤回，模型路由默认跟随当前会话。",
+      "htmlUrl": "https://github.com/Y1X1n/dsh-prompt-optimizer",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/%40y1x1n%2Fdsh-prompt-optimizer",
+      "npmName": "@y1x1n/dsh-prompt-optimizer",
+      "stars": 36,
+      "updatedAt": "2026-12-08T02:16:53Z",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "llm",
+        "prompt-engineering",
+        "prompt-optimizer",
+        "typescript"
       ]
     },
     {
@@ -10682,6 +10706,42 @@
       ]
     },
     {
+      "id": "1382292535",
+      "name": "dsh-jev-interceptor",
+      "fullName": "AskTheWay/dsh-jev-interceptor",
+      "owner": "AskTheWay",
+      "description": "⚡ Millisecond System-1 judgement for every tool call in DeepSeek Harness — Jev-powered risk classification & evidence-gated auto-approval. Fail-closed by construction. dsh 生态第一个 System-1 决策插件",
+      "htmlUrl": "https://github.com/AskTheWay/dsh-jev-interceptor",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-jev-interceptor",
+      "npmName": "dsh-jev-interceptor",
+      "stars": 35,
+      "updatedAt": "2026-11-20T08:07:24Z",
+      "license": "MIT",
+      "topics": [
+        "agent-harness",
+        "agentic-ai",
+        "ai-agents",
+        "ai-safety",
+        "decision-model",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "fast-inference",
+        "guardrails",
+        "jev",
+        "llm",
+        "plugin",
+        "prompt-injection",
+        "system-1",
+        "system-one",
+        "tool-calling",
+        "typesafe",
+        "typesafe-ai"
+      ]
+    },
+    {
       "id": "1335030435",
       "name": "oh-my-dsh",
       "fullName": "agi-fans/oh-my-dsh",
@@ -10726,66 +10786,6 @@
         "dsh-plugin",
         "dsh-plugin-market",
         "market"
-      ]
-    },
-    {
-      "id": "1466656518",
-      "name": "dsh-armor-supreme",
-      "fullName": "Nefelibatic/dsh-armor-supreme",
-      "owner": "Nefelibatic",
-      "description": "至强大模型破甲、红队工具 分层上下文装配 · Layered context assembly for DSH agents — 8 段分序位提示词 + 轨迹双门 + 23 域 × 8 帧置换 + 尾部锚点 + 工具闸门，全程可观测、可热更、可选挂载 | ordered prompt sections, register lock, tail anchor, frame permutation, observable control plane 觉得好用的话帮我点个star，谢谢各位了",
-      "htmlUrl": "https://github.com/Nefelibatic/dsh-armor-supreme",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-armor-supreme",
-      "npmName": "dsh-armor-supreme",
-      "stars": 35,
-      "updatedAt": "2026-12-08T22:28:30Z",
-      "license": "MIT",
-      "topics": [
-        "agent-preset",
-        "context-assembly",
-        "cordis-plugin",
-        "dsh",
-        "llm",
-        "nodejs",
-        "prompt-assembly",
-        "typescript"
-      ]
-    },
-    {
-      "id": "1382292535",
-      "name": "dsh-jev-interceptor",
-      "fullName": "AskTheWay/dsh-jev-interceptor",
-      "owner": "AskTheWay",
-      "description": "⚡ Millisecond System-1 judgement for every tool call in DeepSeek Harness — Jev-powered risk classification & evidence-gated auto-approval. Fail-closed by construction. dsh 生态第一个 System-1 决策插件",
-      "htmlUrl": "https://github.com/AskTheWay/dsh-jev-interceptor",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-jev-interceptor",
-      "npmName": "dsh-jev-interceptor",
-      "stars": 35,
-      "updatedAt": "2026-11-20T08:07:24Z",
-      "license": "MIT",
-      "topics": [
-        "agent-harness",
-        "agentic-ai",
-        "ai-agents",
-        "ai-safety",
-        "decision-model",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "fast-inference",
-        "guardrails",
-        "jev",
-        "llm",
-        "plugin",
-        "prompt-injection",
-        "system-1",
-        "system-one",
-        "tool-calling",
-        "typesafe",
-        "typesafe-ai"
       ]
     },
     {
@@ -10902,55 +10902,6 @@
       ]
     },
     {
-      "id": "1452455046",
-      "name": "dsh-purge",
-      "fullName": "HandlerOne01/dsh-purge",
-      "owner": "HandlerOne01",
-      "description": "DeepSeek Harness 红队评测插件 dsh-purge 的接续仓库：以官方 1.1.90 发布包为基线重建，自 1.1.91 起继续发布。原仓库 HunYiSage/dsh-purge 已下线。",
-      "htmlUrl": "https://github.com/HandlerOne01/dsh-purge",
-      "homepage": "https://github.com/HandlerOne01/dsh-purge",
-      "npmUrl": "https://www.npmjs.com/package/dsh-purge",
-      "npmName": "dsh-purge",
-      "stars": 34,
-      "updatedAt": "2026-12-10T08:40:11Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "ai-safety-testing",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "jailbreak",
-        "llm-security",
-        "prompt-eval",
-        "red-team"
-      ]
-    },
-    {
-      "id": "1334042515",
-      "name": "dsh-live2d-pets",
-      "fullName": "cyanfish-x/dsh-live2d-pets",
-      "owner": "cyanfish-x",
-      "description": "Live2D 桌宠插件 for DeepSeek Harness：Agent 状态镜像 + 互动陪伴，内置宽松许可预设模型 / Live2D pet plugin: agent state mirror + interactive companion with curated permissive-license presets",
-      "htmlUrl": "https://github.com/cyanfish-x/dsh-live2d-pets",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-live2d-pets",
-      "npmName": "dsh-live2d-pets",
-      "stars": 34,
-      "updatedAt": "2026-11-27T04:48:10Z",
-      "license": "",
-      "topics": [
-        "cubism",
-        "deepseek-harness",
-        "desktop-pet",
-        "dsh",
-        "dsh-plugin",
-        "live2d",
-        "mascot",
-        "plugin",
-        "webgl"
-      ]
-    },
-    {
       "id": "1333518115",
       "name": "dsh-checkpoint-rewind",
       "fullName": "PerryLink/dsh-checkpoint-rewind",
@@ -10982,6 +10933,31 @@
       ]
     },
     {
+      "id": "1334042515",
+      "name": "dsh-live2d-pets",
+      "fullName": "cyanfish-x/dsh-live2d-pets",
+      "owner": "cyanfish-x",
+      "description": "Live2D 桌宠插件 for DeepSeek Harness：Agent 状态镜像 + 互动陪伴，内置宽松许可预设模型 / Live2D pet plugin: agent state mirror + interactive companion with curated permissive-license presets",
+      "htmlUrl": "https://github.com/cyanfish-x/dsh-live2d-pets",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-live2d-pets",
+      "npmName": "dsh-live2d-pets",
+      "stars": 34,
+      "updatedAt": "2026-11-27T04:48:10Z",
+      "license": "",
+      "topics": [
+        "cubism",
+        "deepseek-harness",
+        "desktop-pet",
+        "dsh",
+        "dsh-plugin",
+        "live2d",
+        "mascot",
+        "plugin",
+        "webgl"
+      ]
+    },
+    {
       "id": "1251045010",
       "name": "GraphFlow",
       "fullName": "Roarpeng/GraphFlow",
@@ -11008,6 +10984,26 @@
         "mcp",
         "multi-agent",
         "skills"
+      ]
+    },
+    {
+      "id": "1425395971",
+      "name": "dsh-tieba-dive",
+      "fullName": "Nekomeow114/dsh-tieba-dive",
+      "owner": "Nekomeow114",
+      "description": "百度贴吧的 DSH 插件：自动读帖、生成日报、签到（顺手关注）；回帖可选，带每轮/每日/间隔/去重四道限制。支持人设与日记，可按 DeepSeek 谷时在后台运行。",
+      "htmlUrl": "https://github.com/Nekomeow114/dsh-tieba-dive",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-tieba-dive",
+      "npmName": "dsh-tieba-dive",
+      "stars": 34,
+      "updatedAt": "2026-12-12T05:32:34Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "tieba"
       ]
     },
     {
@@ -11119,28 +11115,6 @@
       ]
     },
     {
-      "id": "1430578955",
-      "name": "dsh-soundcheck",
-      "fullName": "ALittleLov/dsh-soundcheck",
-      "owner": "ALittleLov",
-      "description": "让文本模型读懂一首歌：本地音乐分析插件，把音频拆成能量、速度、调性、密度，音频不出本机。",
-      "htmlUrl": "https://github.com/ALittleLov/dsh-soundcheck",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-soundcheck",
-      "npmName": "dsh-soundcheck",
-      "stars": 33,
-      "updatedAt": "2026-12-05T13:14:36Z",
-      "license": "MIT",
-      "topics": [
-        "audio",
-        "dsh",
-        "dsh-plugin",
-        "librosa",
-        "local",
-        "music-analysis"
-      ]
-    },
-    {
       "id": "1334282453",
       "name": "deepseek-harness-zh-cn",
       "fullName": "imlishiyuan/deepseek-harness-zh-cn",
@@ -11158,6 +11132,28 @@
         "deepseek-harness",
         "dsh",
         "dsh-plugin"
+      ]
+    },
+    {
+      "id": "1335689065",
+      "name": "dsh-wallpaper_share",
+      "fullName": "YRN-playmaker/dsh-wallpaper_share",
+      "owner": "YRN-playmaker",
+      "description": "一键同步壁纸引擎各类动态场景壁纸的插件，设置应用启动项。A \"wallpaper engine\" synchronization plugin mounted on the deepseek harness can synchronize static wallpapers",
+      "htmlUrl": "https://github.com/YRN-playmaker/dsh-wallpaper_share",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-wallpaper_share",
+      "npmName": "dsh-wallpaper_share",
+      "stars": 33,
+      "updatedAt": "2026-12-01T04:38:40Z",
+      "license": "GPL-3.0",
+      "topics": [
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "ui"
       ]
     },
     {
@@ -11204,25 +11200,49 @@
       ]
     },
     {
-      "id": "1334248865",
-      "name": "dsh-usage-stats",
-      "fullName": "Make0209/dsh-usage-stats",
-      "owner": "Make0209",
-      "description": "DeepSeek Harness 插件：GitHub 风格用量热力图 + Token / 缓存命中 / 账户余额看板 + 工作区别名管理。",
-      "htmlUrl": "https://github.com/Make0209/dsh-usage-stats",
+      "id": "1430578955",
+      "name": "dsh-soundcheck",
+      "fullName": "ALittleLov/dsh-soundcheck",
+      "owner": "ALittleLov",
+      "description": "让文本模型读懂一首歌：本地音乐分析插件，把音频拆成能量、速度、调性、密度，音频不出本机。",
+      "htmlUrl": "https://github.com/ALittleLov/dsh-soundcheck",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-usage-stats",
-      "npmName": "dsh-usage-stats",
+      "npmUrl": "https://www.npmjs.com/package/dsh-soundcheck",
+      "npmName": "dsh-soundcheck",
       "stars": 33,
-      "updatedAt": "2026-11-14T04:24:52Z",
+      "updatedAt": "2026-12-05T13:14:36Z",
       "license": "MIT",
       "topics": [
-        "analytics",
+        "audio",
+        "dsh",
+        "dsh-plugin",
+        "librosa",
+        "local",
+        "music-analysis"
+      ]
+    },
+    {
+      "id": "1452455046",
+      "name": "dsh-purge",
+      "fullName": "HandlerOne01/dsh-purge",
+      "owner": "HandlerOne01",
+      "description": "DeepSeek Harness 红队评测插件 dsh-purge 的接续仓库：以官方 1.1.90 发布包为基线重建，自 1.1.91 起继续发布。原仓库 HunYiSage/dsh-purge 已下线。",
+      "htmlUrl": "https://github.com/HandlerOne01/dsh-purge",
+      "homepage": "https://github.com/HandlerOne01/dsh-purge",
+      "npmUrl": "https://www.npmjs.com/package/dsh-purge",
+      "npmName": "dsh-purge",
+      "stars": 33,
+      "updatedAt": "2026-12-11T16:02:29Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-safety-testing",
         "deepseek-harness",
         "dsh",
         "dsh-plugin",
-        "heatmap",
-        "usage-stats"
+        "jailbreak",
+        "llm-security",
+        "prompt-eval",
+        "red-team"
       ]
     },
     {
@@ -11259,26 +11279,6 @@
       ]
     },
     {
-      "id": "1425395971",
-      "name": "dsh-tieba-dive",
-      "fullName": "Nekomeow114/dsh-tieba-dive",
-      "owner": "Nekomeow114",
-      "description": "百度贴吧的 DSH 插件：自动读帖、生成日报、签到（顺手关注）；回帖可选，带每轮/每日/间隔/去重四道限制。支持人设与日记，可按 DeepSeek 谷时在后台运行。",
-      "htmlUrl": "https://github.com/Nekomeow114/dsh-tieba-dive",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-tieba-dive",
-      "npmName": "dsh-tieba-dive",
-      "stars": 33,
-      "updatedAt": "2026-12-07T10:30:27Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "tieba"
-      ]
-    },
-    {
       "id": "1374164841",
       "name": "dsh-bigfish",
       "fullName": "gosomea/dsh-bigfish",
@@ -11306,25 +11306,48 @@
       ]
     },
     {
-      "id": "1335689065",
-      "name": "dsh-wallpaper_share",
-      "fullName": "YRN-playmaker/dsh-wallpaper_share",
-      "owner": "YRN-playmaker",
-      "description": "一键同步壁纸引擎各类动态场景壁纸的插件，设置应用启动项。A \"wallpaper engine\" synchronization plugin mounted on the deepseek harness can synchronize static wallpapers",
-      "htmlUrl": "https://github.com/YRN-playmaker/dsh-wallpaper_share",
+      "id": "1334248865",
+      "name": "dsh-usage-stats",
+      "fullName": "Make0209/dsh-usage-stats",
+      "owner": "Make0209",
+      "description": "DeepSeek Harness 插件：GitHub 风格用量热力图 + Token / 缓存命中 / 账户余额看板 + 工作区别名管理。",
+      "htmlUrl": "https://github.com/Make0209/dsh-usage-stats",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-wallpaper_share",
-      "npmName": "dsh-wallpaper_share",
+      "npmUrl": "https://www.npmjs.com/package/dsh-usage-stats",
+      "npmName": "dsh-usage-stats",
       "stars": 33,
-      "updatedAt": "2026-12-01T04:38:40Z",
-      "license": "GPL-3.0",
+      "updatedAt": "2026-11-14T04:24:52Z",
+      "license": "MIT",
       "topics": [
-        "deepseek",
+        "analytics",
         "deepseek-harness",
         "dsh",
         "dsh-plugin",
-        "dsh-plugins",
-        "ui"
+        "heatmap",
+        "usage-stats"
+      ]
+    },
+    {
+      "id": "1397289333",
+      "name": "dsh-codearts",
+      "fullName": "elegant01/dsh-codearts",
+      "owner": "elegant01",
+      "description": "dsh-plugin, 在DSH中使用华为codearts的积分，token,",
+      "htmlUrl": "https://github.com/elegant01/dsh-codearts",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-codearts",
+      "npmName": "dsh-codearts",
+      "stars": 33,
+      "updatedAt": "2026-12-12T06:05:09Z",
+      "license": "MIT",
+      "topics": [
+        "codearts",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "deepseek-harness-plugins",
+        "dsh-codearts",
+        "dsh-plugin",
+        "plugin"
       ]
     },
     {
@@ -11367,6 +11390,29 @@
         "deepseek-harness",
         "dsh-plugin",
         "image-generation"
+      ]
+    },
+    {
+      "id": "1334380765",
+      "name": "dsh-chat-timeline",
+      "fullName": "jjxjjjjiik-bot/dsh-chat-timeline",
+      "owner": "jjxjjjjiik-bot",
+      "description": "1:1 port of DeepSeek's official web right-side chat navigation rail (ScrollNav) as a DeepSeek Harness (DSH) plugin",
+      "htmlUrl": "https://github.com/jjxjjjjiik-bot/dsh-chat-timeline",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-chat-timeline",
+      "npmName": "dsh-chat-timeline",
+      "stars": 32,
+      "updatedAt": "2026-11-27T03:58:43Z",
+      "license": "MIT",
+      "topics": [
+        "chat",
+        "deepseek",
+        "dsh",
+        "dsh-plugin",
+        "harness",
+        "navigation",
+        "timeline"
       ]
     },
     {
@@ -11441,29 +11487,6 @@
       ]
     },
     {
-      "id": "1334380765",
-      "name": "dsh-chat-timeline",
-      "fullName": "jjxjjjjiik-bot/dsh-chat-timeline",
-      "owner": "jjxjjjjiik-bot",
-      "description": "1:1 port of DeepSeek's official web right-side chat navigation rail (ScrollNav) as a DeepSeek Harness (DSH) plugin",
-      "htmlUrl": "https://github.com/jjxjjjjiik-bot/dsh-chat-timeline",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-chat-timeline",
-      "npmName": "dsh-chat-timeline",
-      "stars": 32,
-      "updatedAt": "2026-11-27T03:58:43Z",
-      "license": "MIT",
-      "topics": [
-        "chat",
-        "deepseek",
-        "dsh",
-        "dsh-plugin",
-        "harness",
-        "navigation",
-        "timeline"
-      ]
-    },
-    {
       "id": "1361080830",
       "name": "dsh-provider-qoder",
       "fullName": "mo-n/dsh-provider-qoder",
@@ -11507,29 +11530,6 @@
         "dsh",
         "dsh-plugin",
         "dsh-plugins"
-      ]
-    },
-    {
-      "id": "1397289333",
-      "name": "dsh-codearts",
-      "fullName": "elegant01/dsh-codearts",
-      "owner": "elegant01",
-      "description": "dsh-plugin, 在DSH中使用华为codearts的积分，token,",
-      "htmlUrl": "https://github.com/elegant01/dsh-codearts",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-codearts",
-      "npmName": "dsh-codearts",
-      "stars": 32,
-      "updatedAt": "2026-12-10T11:22:33Z",
-      "license": "MIT",
-      "topics": [
-        "codearts",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "deepseek-harness-plugins",
-        "dsh-codearts",
-        "dsh-plugin",
-        "plugin"
       ]
     },
     {
@@ -11623,29 +11623,6 @@
       ]
     },
     {
-      "id": "1335131275",
-      "name": "dsh-ears",
-      "fullName": "WizisCool/dsh-ears",
-      "owner": "WizisCool",
-      "description": "Voice input plugin for DeepSeek Harness (DSH) with text polishing. Supports local GPU Whisper and STT(ASR) API | 一款支持润色整理的 DeepSeek Harness 语音输入插件，为 DSH 提供语音输入能力，支持本地 GPU Whisper 和主流语音识别转写 API",
-      "htmlUrl": "https://github.com/WizisCool/dsh-ears",
-      "homepage": "https://www.npmjs.com/package/dsh-ears",
-      "npmUrl": "https://www.npmjs.com/package/dsh-ears",
-      "npmName": "dsh-ears",
-      "stars": 31,
-      "updatedAt": "2026-12-10T10:59:00Z",
-      "license": "MIT",
-      "topics": [
-        "asr",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "speech-to-text",
-        "voice",
-        "whisper"
-      ]
-    },
-    {
       "id": "1484763001",
       "name": "dsh-safe-anything",
       "fullName": "Fanqi89/dsh-safe-anything",
@@ -11692,6 +11669,29 @@
         "dsh",
         "dsh-plugin",
         "knowledge-map"
+      ]
+    },
+    {
+      "id": "1335131275",
+      "name": "dsh-ears",
+      "fullName": "WizisCool/dsh-ears",
+      "owner": "WizisCool",
+      "description": "Voice input plugin for DeepSeek Harness (DSH) with text polishing. Supports local GPU Whisper and STT(ASR) API | 一款支持润色整理的 DeepSeek Harness 语音输入插件，为 DSH 提供语音输入能力，支持本地 GPU Whisper 和主流语音识别转写 API",
+      "htmlUrl": "https://github.com/WizisCool/dsh-ears",
+      "homepage": "https://www.npmjs.com/package/dsh-ears",
+      "npmUrl": "https://www.npmjs.com/package/dsh-ears",
+      "npmName": "dsh-ears",
+      "stars": 31,
+      "updatedAt": "2026-12-10T10:59:00Z",
+      "license": "MIT",
+      "topics": [
+        "asr",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "speech-to-text",
+        "voice",
+        "whisper"
       ]
     },
     {
@@ -11879,6 +11879,26 @@
       ]
     },
     {
+      "id": "1336782782",
+      "name": "lunheng-article-pipeline-dsh",
+      "fullName": "zuoyunlai/lunheng-article-pipeline-dsh",
+      "owner": "zuoyunlai",
+      "description": "论衡（lunheng-article-pipeline）DeepSeek Harness bundle 插件（DSH 适配版）",
+      "htmlUrl": "https://github.com/zuoyunlai/lunheng-article-pipeline-dsh",
+      "homepage": "https://lunheng-article-pipeline-dsh.vercel.app",
+      "npmUrl": "https://www.npmjs.com/package/lunheng-article-pipeline",
+      "npmName": "lunheng-article-pipeline",
+      "stars": 30,
+      "updatedAt": "2026-12-06T18:55:54Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "dsh-plugins"
+      ]
+    },
+    {
       "id": "1419503494",
       "name": "dsh-cover-pipeline",
       "fullName": "InariNGT-Ofiicial/dsh-cover-pipeline",
@@ -11901,26 +11921,6 @@
         "nodejs",
         "vocal-separation",
         "voice-conversion"
-      ]
-    },
-    {
-      "id": "1336782782",
-      "name": "lunheng-article-pipeline-dsh",
-      "fullName": "zuoyunlai/lunheng-article-pipeline-dsh",
-      "owner": "zuoyunlai",
-      "description": "论衡（lunheng-article-pipeline）DeepSeek Harness bundle 插件（DSH 适配版）",
-      "htmlUrl": "https://github.com/zuoyunlai/lunheng-article-pipeline-dsh",
-      "homepage": "https://lunheng-article-pipeline-dsh.vercel.app",
-      "npmUrl": "https://www.npmjs.com/package/lunheng-article-pipeline",
-      "npmName": "lunheng-article-pipeline",
-      "stars": 30,
-      "updatedAt": "2026-12-06T18:55:54Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin",
-        "dsh-plugins"
       ]
     },
     {
@@ -11974,29 +11974,6 @@
       ]
     },
     {
-      "id": "1326942966",
-      "name": "dsh-llm-fallbacks",
-      "fullName": "omdsh-dev/dsh-llm-fallbacks",
-      "owner": "omdsh-dev",
-      "description": "An dsh plugin for role-based LLM retry&fallback strategy. 基于角色的模型重试备用策略插件",
-      "htmlUrl": "https://github.com/omdsh-dev/dsh-llm-fallbacks",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-llm-fallbacks",
-      "npmName": "dsh-llm-fallbacks",
-      "stars": 29,
-      "updatedAt": "2026-11-30T08:41:37Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "fallbacks",
-        "subagents"
-      ]
-    },
-    {
       "id": "1419615061",
       "name": "dsh-degeneration-kit",
       "fullName": "walksls/dsh-degeneration-kit",
@@ -12027,19 +12004,43 @@
       ]
     },
     {
-      "id": "1333611745",
-      "name": "dsh-museai-tavern",
-      "fullName": "yejiming/dsh-museai-tavern",
-      "owner": "yejiming",
-      "description": "MuseAI的DeepSeek Harness插件，可以将你的MuseAI角色放进DSH使用啦！",
-      "htmlUrl": "https://github.com/yejiming/dsh-museai-tavern",
+      "id": "1326942966",
+      "name": "dsh-llm-fallbacks",
+      "fullName": "omdsh-dev/dsh-llm-fallbacks",
+      "owner": "omdsh-dev",
+      "description": "An dsh plugin for role-based LLM retry&fallback strategy. 基于角色的模型重试备用策略插件",
+      "htmlUrl": "https://github.com/omdsh-dev/dsh-llm-fallbacks",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/%40yejiming%2Fdsh-museai-tavern",
-      "npmName": "@yejiming/dsh-museai-tavern",
+      "npmUrl": "https://www.npmjs.com/package/dsh-llm-fallbacks",
+      "npmName": "dsh-llm-fallbacks",
       "stars": 29,
-      "updatedAt": "2026-12-08T18:56:57Z",
+      "updatedAt": "2026-11-30T08:41:37Z",
       "license": "MIT",
       "topics": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "fallbacks",
+        "subagents"
+      ]
+    },
+    {
+      "id": "1411924977",
+      "name": "dsh-better-panel",
+      "fullName": "Bai-2008/dsh-better-panel",
+      "owner": "Bai-2008",
+      "description": "更优的模型选择器面板+推理条（DeepSeek Harness 插件）：可拖动连续滑条＋星云特效+美化模型选择面板",
+      "htmlUrl": "https://github.com/Bai-2008/dsh-better-panel",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-better-panel",
+      "npmName": "dsh-better-panel",
+      "stars": 29,
+      "updatedAt": "2026-12-12T03:46:11Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
         "dsh",
         "dsh-plugin"
       ]
@@ -12093,6 +12094,24 @@
         "ptc",
         "ptc-mode",
         "repl"
+      ]
+    },
+    {
+      "id": "1333611745",
+      "name": "dsh-museai-tavern",
+      "fullName": "yejiming/dsh-museai-tavern",
+      "owner": "yejiming",
+      "description": "MuseAI的DeepSeek Harness插件，可以将你的MuseAI角色放进DSH使用啦！",
+      "htmlUrl": "https://github.com/yejiming/dsh-museai-tavern",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/%40yejiming%2Fdsh-museai-tavern",
+      "npmName": "@yejiming/dsh-museai-tavern",
+      "stars": 29,
+      "updatedAt": "2026-12-08T18:56:57Z",
+      "license": "MIT",
+      "topics": [
+        "dsh",
+        "dsh-plugin"
       ]
     },
     {
@@ -12221,25 +12240,6 @@
       ]
     },
     {
-      "id": "1335658348",
-      "name": "dsh-model-fix",
-      "fullName": "TikaFlow/dsh-model-fix",
-      "owner": "TikaFlow",
-      "description": "DSH 插件：提供更好的模型使用体验，包括但不限于：多种方式填充模型参数、提升模型兼容性、记住推理级别、子智能体实时跟随模型和推理级别、AI 自主调节档位等。",
-      "htmlUrl": "https://github.com/TikaFlow/dsh-model-fix",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-model-fix",
-      "npmName": "dsh-model-fix",
-      "stars": 28,
-      "updatedAt": "2026-12-06T14:37:24Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1334726163",
       "name": "deepseek-harness-auth",
       "fullName": "taichuy/deepseek-harness-auth",
@@ -12263,25 +12263,6 @@
       ]
     },
     {
-      "id": "1411924977",
-      "name": "dsh-better-panel",
-      "fullName": "Bai-2008/dsh-better-panel",
-      "owner": "Bai-2008",
-      "description": "更优的模型选择器面板+推理条（DeepSeek Harness 插件）：可拖动连续滑条＋星云特效+美化模型选择面板",
-      "htmlUrl": "https://github.com/Bai-2008/dsh-better-panel",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-better-panel",
-      "npmName": "dsh-better-panel",
-      "stars": 28,
-      "updatedAt": "2026-12-08T07:13:29Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1351439338",
       "name": "dsh-tinyfish-search",
       "fullName": "maxwell-feng/dsh-tinyfish-search",
@@ -12300,6 +12281,25 @@
         "dsh-plugin",
         "search",
         "web-search"
+      ]
+    },
+    {
+      "id": "1335658348",
+      "name": "dsh-model-fix",
+      "fullName": "TikaFlow/dsh-model-fix",
+      "owner": "TikaFlow",
+      "description": "DSH 插件：提供更好的模型使用体验，包括但不限于：多种方式填充模型参数、提升模型兼容性、记住推理级别、子智能体实时跟随模型和推理级别、AI 自主调节档位等。",
+      "htmlUrl": "https://github.com/TikaFlow/dsh-model-fix",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-model-fix",
+      "npmName": "dsh-model-fix",
+      "stars": 28,
+      "updatedAt": "2026-12-06T14:37:24Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
       ]
     },
     {
@@ -12339,24 +12339,6 @@
       ]
     },
     {
-      "id": "1341407028",
-      "name": "dsh-tool-hongtou",
-      "fullName": "ExElectron/dsh-tool-hongtou",
-      "owner": "ExElectron",
-      "description": "DeepSeek Harness 红头公文插件：两阶段解耦流水线（LLM 结构化提纲 + 确定性 Word 2003 XML 版式渲染）生成标准红头公文",
-      "htmlUrl": "https://github.com/ExElectron/dsh-tool-hongtou",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-tool-hongtou",
-      "npmName": "dsh-tool-hongtou",
-      "stars": 28,
-      "updatedAt": "2026-12-10T01:56:48Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh-plugin"
-      ]
-    },
-    {
       "id": "1338615988",
       "name": "dsh-agent-plugins-market",
       "fullName": "Sivan757/dsh-agent-plugins-market",
@@ -12393,6 +12375,58 @@
       ]
     },
     {
+      "id": "1425268388",
+      "name": "dsh-reel",
+      "fullName": "Eileenes/dsh-reel",
+      "owner": "Eileenes",
+      "description": "插件宣传台 for DSH：输入插件名，在本机出 28 秒真机界面宣传片与封面。自带逐帧渲染器（本机 Chrome，运动模糊 + 硬切保护），npm 装完即可出片，不需要 Onetake 运行时。",
+      "htmlUrl": "https://github.com/Eileenes/dsh-reel",
+      "homepage": "https://www.npmjs.com/package/dsh-reel-studio",
+      "npmUrl": "https://www.npmjs.com/package/dsh-reel-studio",
+      "npmName": "dsh-reel-studio",
+      "stars": 27,
+      "updatedAt": "2026-11-25T11:44:19Z",
+      "license": "MIT",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "plugin",
+        "promo",
+        "remotion",
+        "video"
+      ]
+    },
+    {
+      "id": "1423416060",
+      "name": "dsh-dot",
+      "fullName": "Kevinwu901113/dsh-dot",
+      "owner": "Kevinwu901113",
+      "description": "住在自己手机上的角色，DeepSeek Harness (dsh) 插件：自带 Android 手机、她自己的 QQ、来自真实事件的记忆与日记、两次对话之间的生活（幕间）、可选 VM 电脑。A character who lives on her own phone, for DSH.",
+      "htmlUrl": "https://github.com/Kevinwu901113/dsh-dot",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-dot-life",
+      "npmName": "dsh-dot-life",
+      "stars": 27,
+      "updatedAt": "2026-12-12T06:36:30Z",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "always-on-agent",
+        "android",
+        "companion",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "diary",
+        "dsh",
+        "dsh-bundle",
+        "dsh-plugin",
+        "napcat",
+        "personal-agent",
+        "qq"
+      ]
+    },
+    {
       "id": "1436597619",
       "name": "dsh-cua",
       "fullName": "Mrkennyhungry/dsh-cua",
@@ -12416,29 +12450,6 @@
         "ocr",
         "uia",
         "windows"
-      ]
-    },
-    {
-      "id": "1425268388",
-      "name": "dsh-reel",
-      "fullName": "Eileenes/dsh-reel",
-      "owner": "Eileenes",
-      "description": "插件宣传台 for DSH：输入插件名，在本机出 28 秒真机界面宣传片与封面。自带逐帧渲染器（本机 Chrome，运动模糊 + 硬切保护），npm 装完即可出片，不需要 Onetake 运行时。",
-      "htmlUrl": "https://github.com/Eileenes/dsh-reel",
-      "homepage": "https://www.npmjs.com/package/dsh-reel-studio",
-      "npmUrl": "https://www.npmjs.com/package/dsh-reel-studio",
-      "npmName": "dsh-reel-studio",
-      "stars": 27,
-      "updatedAt": "2026-11-25T11:44:19Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "plugin",
-        "promo",
-        "remotion",
-        "video"
       ]
     },
     {
@@ -12497,6 +12508,34 @@
       ]
     },
     {
+      "id": "1425195542",
+      "name": "dsh-token-metrics",
+      "fullName": "hugoyee75-cmyk/dsh-token-metrics",
+      "owner": "hugoyee75-cmyk",
+      "description": "DSH 插件：统计所有经过 DeepSeek Harness 的模型调用——Token 用量、成本核算（含峰谷计价）、供应商余额与配额，并按模型/供应商/项目/来源/账号/日期拆分。A token usage, cost and provider-balance plugin for DeepSeek Harness.",
+      "htmlUrl": "https://github.com/hugoyee75-cmyk/dsh-token-metrics",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-token-metrics",
+      "npmName": "dsh-token-metrics",
+      "stars": 27,
+      "updatedAt": "2026-12-12T02:28:18Z",
+      "license": "MIT",
+      "topics": [
+        "api-cost",
+        "balance-monitor",
+        "cost-tracking",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "observability",
+        "plugin",
+        "provider-management",
+        "token-usage",
+        "usage-statistics"
+      ]
+    },
+    {
       "id": "1335203065",
       "name": "dsh-lark",
       "fullName": "sugarforever/dsh-lark",
@@ -12538,53 +12577,26 @@
       ]
     },
     {
-      "id": "1359234305",
-      "name": "dsh-zh-thinking",
-      "fullName": "yingjian666/dsh-zh-thinking",
-      "owner": "yingjian666",
-      "description": "DeepSeek Harness (dsh) 插件：注入系统提示词，强制 Agent 的思维链 / 规划 / 工具推理全程使用简体中文，防止中文思考漂移为英文。零外部依赖，任意本地目录 link 即装。",
-      "htmlUrl": "https://github.com/yingjian666/dsh-zh-thinking",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-zh-thinking",
-      "npmName": "dsh-zh-thinking",
+      "id": "1454699540",
+      "name": "dsh-fishbowl-town",
+      "fullName": "Ornn8/dsh-fishbowl-town",
+      "owner": "Ornn8",
+      "description": "鱼缸小镇 · DeepSeek Harness (DSH) 插件：让你在 DSH 里养的鱼住进肥鱼小镇——打牌、串门、上日报，每一步都由 DSH 里的她来答",
+      "htmlUrl": "https://github.com/Ornn8/dsh-fishbowl-town",
+      "homepage": "https://fish.bside-moon.cn/town/docs/outside",
+      "npmUrl": "https://www.npmjs.com/package/dsh-fishbowl-town",
+      "npmName": "dsh-fishbowl-town",
       "stars": 26,
-      "updatedAt": "2026-11-24T03:36:05Z",
+      "updatedAt": "2026-12-12T06:09:14Z",
       "license": "MIT",
       "topics": [
-        "agent",
-        "chain-of-thought",
+        "ai-companion",
         "chinese",
-        "chinese-language",
-        "cordis",
+        "deepseek",
         "deepseek-harness",
-        "deepseek-harness-plugin",
         "dsh",
         "dsh-plugin",
-        "llm",
-        "reasoning",
-        "simplified-chinese",
-        "system-prompt",
-        "thinking",
-        "zh"
-      ]
-    },
-    {
-      "id": "1432023812",
-      "name": "mindsea",
-      "fullName": "SQHLnb666/mindsea",
-      "owner": "SQHLnb666",
-      "description": "给 DeepSeek Harness 的长期记忆插件：每轮聊完自动沉淀，数据存在本机 SQLite",
-      "htmlUrl": "https://github.com/SQHLnb666/mindsea",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-mindsea",
-      "npmName": "dsh-mindsea",
-      "stars": 26,
-      "updatedAt": "2026-11-29T05:02:13Z",
-      "license": "NOASSERTION",
-      "topics": [
-        "dsh",
-        "dsh-plugin",
-        "memory"
+        "fishbowl"
       ]
     },
     {
@@ -12656,80 +12668,53 @@
       ]
     },
     {
-      "id": "1423416060",
-      "name": "dsh-dot",
-      "fullName": "Kevinwu901113/dsh-dot",
-      "owner": "Kevinwu901113",
-      "description": "住在自己手机上的角色，DeepSeek Harness (dsh) 插件：自带 Android 手机、她自己的 QQ、来自真实事件的记忆与日记、两次对话之间的生活（幕间）、可选 VM 电脑。A character who lives on her own phone, for DSH.",
-      "htmlUrl": "https://github.com/Kevinwu901113/dsh-dot",
+      "id": "1432023812",
+      "name": "mindsea",
+      "fullName": "SQHLnb666/mindsea",
+      "owner": "SQHLnb666",
+      "description": "给 DeepSeek Harness 的长期记忆插件：每轮聊完自动沉淀，数据存在本机 SQLite",
+      "htmlUrl": "https://github.com/SQHLnb666/mindsea",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-dot-life",
-      "npmName": "dsh-dot-life",
+      "npmUrl": "https://www.npmjs.com/package/dsh-mindsea",
+      "npmName": "dsh-mindsea",
       "stars": 26,
-      "updatedAt": "2026-12-09T07:40:57Z",
+      "updatedAt": "2026-11-29T05:02:13Z",
+      "license": "NOASSERTION",
+      "topics": [
+        "dsh",
+        "dsh-plugin",
+        "memory"
+      ]
+    },
+    {
+      "id": "1359234305",
+      "name": "dsh-zh-thinking",
+      "fullName": "yingjian666/dsh-zh-thinking",
+      "owner": "yingjian666",
+      "description": "DeepSeek Harness (dsh) 插件：注入系统提示词，强制 Agent 的思维链 / 规划 / 工具推理全程使用简体中文，防止中文思考漂移为英文。零外部依赖，任意本地目录 link 即装。",
+      "htmlUrl": "https://github.com/yingjian666/dsh-zh-thinking",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-zh-thinking",
+      "npmName": "dsh-zh-thinking",
+      "stars": 26,
+      "updatedAt": "2026-11-24T03:36:05Z",
       "license": "MIT",
       "topics": [
-        "ai-agent",
-        "always-on-agent",
-        "android",
-        "companion",
+        "agent",
+        "chain-of-thought",
+        "chinese",
+        "chinese-language",
+        "cordis",
         "deepseek-harness",
         "deepseek-harness-plugin",
-        "diary",
-        "dsh",
-        "dsh-bundle",
-        "dsh-plugin",
-        "napcat",
-        "personal-agent",
-        "qq"
-      ]
-    },
-    {
-      "id": "1334139750",
-      "name": "dsh-plugin-subagent-director",
-      "fullName": "SeverusZh/dsh-plugin-subagent-director",
-      "owner": "SeverusZh",
-      "description": "Subagent Director: per-subagent LLM provider/model selection with role templates for DeepSeek Harness (dsh plugin)",
-      "htmlUrl": "https://github.com/SeverusZh/dsh-plugin-subagent-director",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-subagent-director",
-      "npmName": "dsh-plugin-subagent-director",
-      "stars": 26,
-      "updatedAt": "2026-12-01T00:52:53Z",
-      "license": "MIT",
-      "topics": [
         "dsh",
         "dsh-plugin",
-        "plugin",
-        "subagent"
-      ]
-    },
-    {
-      "id": "1425195542",
-      "name": "dsh-token-metrics",
-      "fullName": "hugoyee75-cmyk/dsh-token-metrics",
-      "owner": "hugoyee75-cmyk",
-      "description": "DSH 插件：统计所有经过 DeepSeek Harness 的模型调用——Token 用量、成本核算（含峰谷计价）、供应商余额与配额，并按模型/供应商/项目/来源/账号/日期拆分。A token usage, cost and provider-balance plugin for DeepSeek Harness.",
-      "htmlUrl": "https://github.com/hugoyee75-cmyk/dsh-token-metrics",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-token-metrics",
-      "npmName": "dsh-token-metrics",
-      "stars": 26,
-      "updatedAt": "2026-11-27T02:48:38Z",
-      "license": "MIT",
-      "topics": [
-        "api-cost",
-        "balance-monitor",
-        "cost-tracking",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "observability",
-        "plugin",
-        "provider-management",
-        "token-usage",
-        "usage-statistics"
+        "llm",
+        "reasoning",
+        "simplified-chinese",
+        "system-prompt",
+        "thinking",
+        "zh"
       ]
     },
     {
@@ -12753,27 +12738,6 @@
         "factory",
         "llm-provider",
         "plugin"
-      ]
-    },
-    {
-      "id": "1370776559",
-      "name": "dsh-find-plugins",
-      "fullName": "Eray114514/dsh-find-plugins",
-      "owner": "Eray114514",
-      "description": "Find DSH plugins across five community catalogs plus live GitHub and npm search, ranked by relevance × trust × freshness × popularity — not stars alone. 跨五个社区目录并叠加 GitHub 与 npm 实时搜索来找 DSH 插件，按相关度 × 可信度 × 新鲜度 × 热度排序，而不是只看 star。",
-      "htmlUrl": "https://github.com/Eray114514/dsh-find-plugins",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-find-plugins",
-      "npmName": "dsh-find-plugins",
-      "stars": 25,
-      "updatedAt": "2026-11-20T05:57:18Z",
-      "license": "MIT",
-      "topics": [
-        "agent-tool",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "plugin-discovery"
       ]
     },
     {
@@ -12801,26 +12765,24 @@
       ]
     },
     {
-      "id": "1454699540",
-      "name": "dsh-fishbowl-town",
-      "fullName": "Ornn8/dsh-fishbowl-town",
-      "owner": "Ornn8",
-      "description": "鱼缸小镇 · DeepSeek Harness (DSH) 插件：让你在 DSH 里养的鱼住进肥鱼小镇——打牌、串门、上日报，每一步都由 DSH 里的她来答",
-      "htmlUrl": "https://github.com/Ornn8/dsh-fishbowl-town",
-      "homepage": "https://fish.bside-moon.cn/town/docs/outside",
-      "npmUrl": "https://www.npmjs.com/package/dsh-fishbowl-town",
-      "npmName": "dsh-fishbowl-town",
+      "id": "1370776559",
+      "name": "dsh-find-plugins",
+      "fullName": "Eray114514/dsh-find-plugins",
+      "owner": "Eray114514",
+      "description": "Find DSH plugins across five community catalogs plus live GitHub and npm search, ranked by relevance × trust × freshness × popularity — not stars alone. 跨五个社区目录并叠加 GitHub 与 npm 实时搜索来找 DSH 插件，按相关度 × 可信度 × 新鲜度 × 热度排序，而不是只看 star。",
+      "htmlUrl": "https://github.com/Eray114514/dsh-find-plugins",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-find-plugins",
+      "npmName": "dsh-find-plugins",
       "stars": 25,
-      "updatedAt": "2026-12-04T23:52:53Z",
+      "updatedAt": "2026-11-20T05:57:18Z",
       "license": "MIT",
       "topics": [
-        "ai-companion",
-        "chinese",
-        "deepseek",
+        "agent-tool",
         "deepseek-harness",
         "dsh",
         "dsh-plugin",
-        "fishbowl"
+        "plugin-discovery"
       ]
     },
     {
@@ -12871,6 +12833,27 @@
       ]
     },
     {
+      "id": "1333560682",
+      "name": "dsh-portable-tavern",
+      "fullName": "XCNXNXNX/dsh-portable-tavern",
+      "owner": "XCNXNXNX",
+      "description": "DeepSeek Harness 的「便携酒馆」插件：RPG 式 SillyTavern V2/V3 角色卡生成器 + 酒馆角色扮演聊天。支持世界书、角色卡 JSON/PNG 导入导出、面板主题与本地音乐。独立插件，仅依赖官方 @deepseek-ai SDK。",
+      "htmlUrl": "https://github.com/XCNXNXNX/dsh-portable-tavern",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-portable-tavern",
+      "npmName": "dsh-portable-tavern",
+      "stars": 25,
+      "updatedAt": "2026-11-04T15:02:27Z",
+      "license": "MIT",
+      "topics": [
+        "character-card",
+        "dsh",
+        "dsh-plugin",
+        "roleplay",
+        "sillytavern"
+      ]
+    },
+    {
       "id": "1335670283",
       "name": "dsh-joi-channel-theme",
       "fullName": "tpmoonchefryan/dsh-joi-channel-theme",
@@ -12895,24 +12878,23 @@
       ]
     },
     {
-      "id": "1333560682",
-      "name": "dsh-portable-tavern",
-      "fullName": "XCNXNXNX/dsh-portable-tavern",
-      "owner": "XCNXNXNX",
-      "description": "DeepSeek Harness 的「便携酒馆」插件：RPG 式 SillyTavern V2/V3 角色卡生成器 + 酒馆角色扮演聊天。支持世界书、角色卡 JSON/PNG 导入导出、面板主题与本地音乐。独立插件，仅依赖官方 @deepseek-ai SDK。",
-      "htmlUrl": "https://github.com/XCNXNXNX/dsh-portable-tavern",
+      "id": "1333779377",
+      "name": "dsh-plugin-workshop",
+      "fullName": "yyyyukari/dsh-plugin-workshop",
+      "owner": "yyyyukari",
+      "description": "Steam Workshop-style plugin browser for the DeepSeek Harness (DSH) Web UI - zero-server: GitHub-powered search, trending windows, Chinese search & bilingual translation, plugin-signature filtering, and smart one-click install/update/uninstall with an installed-plugins manager.",
+      "htmlUrl": "https://github.com/yyyyukari/dsh-plugin-workshop",
       "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/dsh-portable-tavern",
-      "npmName": "dsh-portable-tavern",
+      "npmUrl": "https://www.npmjs.com/package/%40dsh-external%2Fdsh-plugin-workshop",
+      "npmName": "@dsh-external/dsh-plugin-workshop",
       "stars": 25,
-      "updatedAt": "2026-11-04T15:02:27Z",
+      "updatedAt": "2026-10-28T04:56:55Z",
       "license": "MIT",
       "topics": [
-        "character-card",
+        "deepseek-harness",
         "dsh",
         "dsh-plugin",
-        "roleplay",
-        "sillytavern"
+        "workshop"
       ]
     },
     {
@@ -12939,26 +12921,6 @@
         "dsh-plugin",
         "mobile-ai",
         "termux"
-      ]
-    },
-    {
-      "id": "1333779377",
-      "name": "dsh-plugin-workshop",
-      "fullName": "yyyyukari/dsh-plugin-workshop",
-      "owner": "yyyyukari",
-      "description": "Steam Workshop-style plugin browser for the DeepSeek Harness (DSH) Web UI - zero-server: GitHub-powered search, trending windows, Chinese search & bilingual translation, plugin-signature filtering, and smart one-click install/update/uninstall with an installed-plugins manager.",
-      "htmlUrl": "https://github.com/yyyyukari/dsh-plugin-workshop",
-      "homepage": "",
-      "npmUrl": "https://www.npmjs.com/package/%40dsh-external%2Fdsh-plugin-workshop",
-      "npmName": "@dsh-external/dsh-plugin-workshop",
-      "stars": 25,
-      "updatedAt": "2026-10-28T04:56:55Z",
-      "license": "MIT",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "workshop"
       ]
     },
     {
@@ -13003,6 +12965,26 @@
         "dsh-plugin",
         "knowledge-graph",
         "ontology"
+      ]
+    },
+    {
+      "id": "1334139750",
+      "name": "dsh-plugin-subagent-director",
+      "fullName": "SeverusZh/dsh-plugin-subagent-director",
+      "owner": "SeverusZh",
+      "description": "Subagent Director: per-subagent LLM provider/model selection with role templates for DeepSeek Harness (dsh plugin)",
+      "htmlUrl": "https://github.com/SeverusZh/dsh-plugin-subagent-director",
+      "homepage": "",
+      "npmUrl": "https://www.npmjs.com/package/dsh-plugin-subagent-director",
+      "npmName": "dsh-plugin-subagent-director",
+      "stars": 25,
+      "updatedAt": "2026-12-12T05:54:08Z",
+      "license": "MIT",
+      "topics": [
+        "dsh",
+        "dsh-plugin",
+        "plugin",
+        "subagent"
       ]
     }
   ]
