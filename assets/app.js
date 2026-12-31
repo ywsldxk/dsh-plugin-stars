@@ -220,8 +220,18 @@ function renderPlugins() {
   updatePagination(total, totalPages);
 }
 
+// Accept spaced topic names and optional spacing between Latin text and Han characters.
+function searchKey(value) {
+  return value.toLowerCase()
+    .replace(/[\s_-]+/g, " ")
+    .replace(/([a-z0-9]) (?=\p{Script=Han})/gu, "$1")
+    .replace(/(\p{Script=Han}) (?=[a-z0-9])/gu, "$1");
+}
+
 function filterAndSort() {
   const query = els.search.value.trim().toLowerCase();
+  const key = searchKey(query);
+  const hasKey = key.trim().length > 0;
   const minStars = Number(els.minStars.value);
   const sortMode = els.sort.value;
 
@@ -229,16 +239,16 @@ function filterAndSort() {
     const starsOk = Number.isFinite(minStars) ? (plugin.stars || 0) >= minStars : true;
     if (!starsOk) return false;
     if (!query) return true;
-    const hay = [
+    const fields = [
       plugin.name,
       plugin.fullName,
       plugin.description,
       plugin.owner,
-      Array.isArray(plugin.topics) ? plugin.topics.join(" ") : "",
-    ]
-      .join(" ")
-      .toLowerCase();
-    return hay.includes(query);
+      ...(Array.isArray(plugin.topics) ? plugin.topics : []),
+    ];
+    if (fields.join(" ").toLowerCase().includes(query)) return true;
+    if (!hasKey) return false;
+    return fields.some((field) => typeof field === "string" && searchKey(field).includes(key));
   });
 
   result.sort((a, b) => {
