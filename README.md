@@ -65,3 +65,8 @@ DeepSeek Harness（DSH）插件排行榜 / Plugin Leaderboard。
 
 > 数据更新时间：2027/01/01 10:02 · 收录数：572 · 最低 Star：25 · [打开完整榜单](https://ywsldxk.github.io/dsh-plugin-stars/)
 <!-- RANKING:END -->
+
+## 作者插件 / Author's Plugin
+
+- **[DSH Cerebellum（小脑）](https://github.com/ywsldxk/dsh-cerebellum)**（[v0.8.1 Release](https://github.com/ywsldxk/dsh-cerebellum/releases/tag/v0.8.1)）：面向 DeepSeek Harness（DSH）长上下文任务的可选后台记忆与增量上下文压缩插件（非官方，MIT，默认关闭）。平时不改写主对话前缀以保缓存，后台通过 `cache-fork` 整理任务依赖与因果账本，在官方压缩前注入纯 Markdown 记忆备忘。TB4.1 最长 24 题实测：通过 `12/24 → 13/24`、总耗时 `-17.0%`、总 Token `-7.0%`、离峰费用 `-3.6%`（单套结果，非普适保证）。
+
